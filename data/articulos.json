@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-11-29T12:28:58-03:00",
+    "actualizado": "2026-11-29T12:52:03-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-11-29-tarjeta-credito-costo-anual-bancos",
+      "titulo": "La misma tarjeta de crédito cuesta casi el doble según el banco",
+      "bajada": "Antes de comprar nada, una Visa internacional cuesta $510.625 por año a precio de lista en el Banco Macro y $253.401 en el Banco Ciudad. Entre doce bancos grandes, la mitad cobra $350.600 o más. En Ualá y Mercado Pago la tarjeta no tiene costo fijo, pero financiar el resumen en Ualá sale hasta 166% anual, contra 84% a 139% en esos bancos. Y en Macro y Provincia la renovación se perdona solo a quien gasta más de $5 millones por año.",
+      "titulo_busqueda": "¿Cuánto cuesta por año una tarjeta de crédito en cada banco?",
+      "seccion": "MERCADOS",
+      "formato": "Anatomía de un dato",
+      "numero": "$510.625",
+      "numero_label": "cuesta por año, a precio de lista, una Visa internacional del Banco Macro: casi el doble que la misma tarjeta en el Banco Provincia",
+      "fecha": "2026-11-29",
+      "hora": "12:29",
+      "archivo": "articulos/2026-11-29-tarjeta-credito-costo-anual-bancos.html",
+      "verificacion": "verificada",
+      "fuentes": 4,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "BCRA api transparencia/v1.0/TarjetasCredito (29/11/2026), Banco Macro VISA INTERNACIONAL fechaInformacion 2026-11-05: comisionMaximaAdministracionMantenimiento 21122.97, comisionMaximaRenovacion 257149.20 -> 12x21122,97+257149,20 = 510624,84. Tarifario completo Macro (macro.com.ar/tarifario_b, CL-0033, vigencia 01/11/2026): Renovación Visa Classic Internacional $257.149,20, Administración y mantenimiento Visa Classic Internacional $21.122,97 (M), 'comisiones y cargos ... poseen el I.V.A. incluido'; renovación bonificada con 5.000 puntos anuales ($1.000 = 1 punto) o en paquete. Provincia: BCRA 9.500 + 145.000 = 259.000 (16/11/2026) = cuadro tarifario BP0512 vigencia 01/06/2026 (renovación Visa Classic/Mastercard Internacional $145.000, mantenimiento $9.500 mensual, 100% bonificación con más de 5.000 puntos). Macro/Provincia 1,97; Macro/Ciudad (BCRA 8.839 + 147.333 = 253.401, 27/11) 2,02. Mediana 12 bancos 350.568,5 (ICBC 350.537, Supervielle 350.600). Ualá: BCRA 0/0, TEA 166,31 = uala.com.ar/costos (renovación $10.500 y mantenimiento $2.100 con 100% bonificación, costo final $0; TEA 166,31%). TEA 12 bancos 84,21 (Credicoop) a 139,27 (Hipotecario). Scripts _privado/tarjetas/bajar.py, calc.py."
+    },
     {
       "id": "2026-11-29-trabajadores-pobres-uno-de-cada-cuatro",
       "titulo": "Casi uno de cada cuatro trabajadores es pobre, no siete de cada diez",
