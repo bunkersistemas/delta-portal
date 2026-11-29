@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Sat, 28 Nov 2026 17:59:00 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 21:12:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>Estudiantes perdió la final ante un club que ingresa más de cinco veces lo que él</title>
+      <link>https://coninteres.com/articulos/2026-11-28-palmeiras-estudiantes-ingresos-final-libertadores.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-11-28-palmeiras-estudiantes-ingresos-final-libertadores.html</guid>
+      <pubDate>Sat, 28 Nov 2026 21:30:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>DEPORTES</category>
+      <description>Palmeiras le ganó 1 a 0 a Estudiantes en Montevideo: en la cancha la diferencia fue un gol; en los balances, de 5,6 veces. Entre julio de 2025 y junio de 2026, Palmeiras ingresó unos US$242 millones y Estudiantes, unos US$43,5 millones; el campeón ingresó también 1,5 veces lo que Boca en el mismo año. Medida contra ese tamaño, la misma final pesa distinto: para Estudiantes, perderla vale más de un tercio de su año; para Palmeiras, el título es la séptima parte del suyo. Y Brasil suma ocho Libertadores seguidas.</description>
+      <ci:numero>5,6 veces</ci:numero>
+      <ci:numeroEtiqueta>lo que ingresó Palmeiras entre julio de 2025 y junio de 2026 en relación con Estudiantes, en dólares</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-11-28-palmeiras-estudiantes-ingresos-final-libertadores.png" length="56485" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-11-28-palmeiras-estudiantes-ingresos-final-libertadores.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>La cuota de la prepaga subió 34,6% en un año, más que la inflación</title>
       <link>https://coninteres.com/articulos/2026-11-28-prepagas-aumento-anual-diciembre-superintendencia.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>lo que cinco empresas gastaron en comprar sus propias acciones en la bolsa entre el 28/10 y el 20/11/2026</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-11-22-recompras-acciones-propias-macro-byma-69141-millones.png" length="73206" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-11-22-recompras-acciones-propias-macro-byma-69141-millones.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>China compra 12 de cada 100 dólares de la soja que exporta la Argentina, pero 86 de cada 100 del litio y uno de cada cuatro de la pesca</title>
-      <link>https://coninteres.com/articulos/2026-11-22-china-soja-12-litio-86-pesca-exportaciones.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-11-22-china-soja-12-litio-86-pesca-exportaciones.html</guid>
-      <pubDate>Sun, 22 Nov 2026 20:30:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>MUNDO</category>
-      <description>Un informe para el Congreso de Estados Unidos habla de la presencia china en el litio, la soja y la pesca de la Argentina. Los registros del INDEC muestran tres historias distintas. Entre enero y octubre, China pagó al menos el 86,1% del carbonato de litio exportado y el 24,3% de la pesca, casi lo mismo que España. En la soja, solo el 11,7% del complejo: compra el grano y no la harina ni el aceite, que son el 83% de lo que exporta el complejo.</description>
-      <ci:numero>11,7%</ci:numero>
-      <ci:numeroEtiqueta>parte de las exportaciones del complejo soja que compró China entre enero y octubre de 2026; en el litio, 86,1%</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-11-22-china-soja-12-litio-86-pesca-exportaciones.png" length="67511" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-11-22-china-soja-12-litio-86-pesca-exportaciones.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>

@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-11-28T17:59:29-03:00",
+    "actualizado": "2026-11-28T21:12:03-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-11-28-palmeiras-estudiantes-ingresos-final-libertadores",
+      "titulo": "Estudiantes perdió la final ante un club que ingresa más de cinco veces lo que él",
+      "bajada": "Palmeiras le ganó 1 a 0 a Estudiantes en Montevideo: en la cancha la diferencia fue un gol; en los balances, de 5,6 veces. Entre julio de 2025 y junio de 2026, Palmeiras ingresó unos US$242 millones y Estudiantes, unos US$43,5 millones; el campeón ingresó también 1,5 veces lo que Boca en el mismo año. Medida contra ese tamaño, la misma final pesa distinto: para Estudiantes, perderla vale más de un tercio de su año; para Palmeiras, el título es la séptima parte del suyo. Y Brasil suma ocho Libertadores seguidas.",
+      "titulo_busqueda": "Palmeiras vs Estudiantes: la plata detrás de la final de la Libertadores 2026",
+      "seccion": "DEPORTES",
+      "formato": "Investigación",
+      "numero": "5,6 veces",
+      "numero_label": "lo que ingresó Palmeiras entre julio de 2025 y junio de 2026 en relación con Estudiantes, en dólares",
+      "fecha": "2026-11-28",
+      "hora": "21:30",
+      "archivo": "articulos/2026-11-28-palmeiras-estudiantes-ingresos-final-libertadores.html",
+      "verificacion": "verificada",
+      "fuentes": 13,
+      "lectura": "30 seg → 7 min",
+      "numero_fuente": "Palmeiras balancetes acumulados (R$ mil): dez-25 1.628.486 (= DF 2025 auditada BDO RCS 27/02/2026), jun-25 771.077, jun-26 432.351 (suma de secciones 358.218+37.450+35.853+829). Jul25-Jun26 = 857.409 + 432.351 = 1.289.760. PTAX venta SGS 1 promedio 2S25 5,4226 -> US$158,12 M; 1S26 5,1543 -> US$83,88 M; total US$242,00 M. Estudiantes EECC 30/06/2026 (BDO): recursos 78.231.957.311 - revaluación jugadores 13.771.722.519 = 64.460.234.792 / A3500 30/06/2026 1.483,02 = US$43,47 M. 242,00/43,47 = 5,57; con revaluación 52,75 -> 4,59. Boca 233.946 M / 1.483,02 = 157,75 (1,53). Contraste: Sports Value (CNN Brasil 24/03/2026) R$1,7 bi 2025. CONMEBOL 28/11/2026: 1-0, Brasil 26 vs Argentina 25. Premios: Palmeiras 34,27 = 14,2%; Estudiantes 15,93 = 36,6%. TV: Palmeiras 193.262 R$ mil = US$36,66 M; Estudiantes 7.196,0 M$ = US$4,85 M (7,56)."
+    },
     {
       "id": "2026-11-28-prepagas-aumento-anual-diciembre-superintendencia",
       "titulo": "La cuota de la prepaga subió 34,6% en un año, más que la inflación",
