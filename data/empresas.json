@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-28T21:00",
+  "generado": "2026-11-29T07:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
@@ -1681,51 +1681,6 @@
       "tipo": "balance",
       "descripcion": "20-F memoria y balance anual",
       "url": "https://www.sec.gov/Archives/edgar/data/1769484/000110465926120726/biox-20260630x20f.htm"
-    },
-    {
-      "id": "cnv-3586530",
-      "fuente": "CNV",
-      "fecha": "2026-10-29T18:04",
-      "entidad": "BANCO COMAFI S.A",
-      "tipo": "hecho",
-      "descripcion": "HECHO RELEVANTE",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/FA0A7E20-0C14-46E1-8733-B85FE375004F"
-    },
-    {
-      "id": "cnv-3586524",
-      "fuente": "CNV",
-      "fecha": "2026-10-29T17:51",
-      "entidad": "BANCO DEL SOL SA",
-      "tipo": "hecho",
-      "descripcion": "HECHO RELEVANTE",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/F9F01353-EB2B-40F6-A8D4-8B30D7C16A66"
-    },
-    {
-      "id": "cnv-3586504",
-      "fuente": "CNV",
-      "fecha": "2026-10-29T17:27",
-      "entidad": "CENTRAL PUERTO",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - CEPU - HR - INFORMA ADQUISICIÓN DE ACCIONES (29 10 26)",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/03D96D42-235B-45B6-A111-6ED199EC01A2"
-    },
-    {
-      "id": "cnv-3586497",
-      "fuente": "CNV",
-      "fecha": "2026-10-29T17:21",
-      "entidad": "IRSA INVERSIONES Y REPRESENTACIONES S.A",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - TIPO DE CAMBIO APLICABLE AL PAGO DE DIVIDENDO EN EFECTIVO PARA LOS ACCIONISTAS DEL EXTERIOR QUE EJERCIERON LA OPCIÓN",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/3AFD00CA-995D-4F1B-A9EE-4AF1C3CC6DAF"
-    },
-    {
-      "id": "cnv-3585111",
-      "fuente": "CNV",
-      "fecha": "2026-10-29T11:03",
-      "entidad": "CAJA DE VALORES S.A",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8571",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/DDC59A07-DA7F-47F8-BFE9-199FBABBC36C"
     }
   ],
   "anuncios": [
@@ -1751,18 +1706,13 @@
     }
   ],
   "sec_vistos": {
-    "sec-0000931427-26-000013": "2026-10-29",
-    "sec-0000931427-26-000014": "2026-10-29",
     "sec-0000931427-26-000015": "2026-11-05",
     "sec-0000931427-26-000016": "2026-11-13",
-    "sec-0000933267-26-000073": "2026-10-29",
-    "sec-0000933267-26-000075": "2026-10-29",
     "sec-0000933267-26-000077": "2026-11-03",
     "sec-0001034957-26-000077": "2026-10-30",
     "sec-0001034957-26-000080": "2026-11-05",
     "sec-0001034957-26-000082": "2026-11-09",
     "sec-0001034957-26-000085": "2026-11-20",
-    "sec-0001104659-26-120214": "2026-10-29",
     "sec-0001104659-26-120635": "2026-10-30",
     "sec-0001104659-26-120754": "2026-11-02",
     "sec-0001104659-26-121483": "2026-11-02",
@@ -1795,7 +1745,6 @@
     "sec-0001104659-26-132522": "2026-11-27",
     "sec-0001114700-26-000085": "2026-11-16",
     "sec-0001114700-26-000087": "2026-11-24",
-    "sec-0001193125-26-436947": "2026-10-29",
     "sec-0001193125-26-452609": "2026-11-09",
     "sec-0001193125-26-454388": "2026-11-10",
     "sec-0001193125-26-455705": "2026-11-10",
@@ -1809,7 +1758,6 @@
     "sec-0001193125-26-473127": "2026-11-24",
     "sec-0001193125-26-476775": "2026-11-25",
     "sec-0001193125-26-478694": "2026-11-25",
-    "sec-0001292814-26-005042": "2026-10-29",
     "sec-0001292814-26-005068": "2026-10-30",
     "sec-0001292814-26-005072": "2026-10-30",
     "sec-0001292814-26-005114": "2026-11-02",

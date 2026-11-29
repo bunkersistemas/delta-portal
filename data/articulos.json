@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-11-28T21:12:03-03:00",
+    "actualizado": "2026-11-29T07:24:49-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-11-29-trabajadores-pobres-uno-de-cada-cuatro",
+      "titulo": "Casi uno de cada cuatro trabajadores es pobre, no siete de cada diez",
+      "bajada": "Casi uno de cada cuatro trabajadores vive en un hogar pobre: el 23,5%, 3,2 millones de personas en las 31 ciudades que mide el INDEC, en el segundo trimestre de 2026. El dato que circula hoy es otro: siete de cada diez personas que trabajan no ganan, solas, lo que necesita una familia de cuatro para no ser pobre. La diferencia está en la vara: la pobreza se mide con el ingreso de todo el hogar. Con esa vara, los trabajadores pobres son menos que hace dos años, cuando eran 41,3%, y más que en el tercer trimestre de 2025, cuando eran 18,1%.",
+      "titulo_busqueda": "¿Cuántos trabajadores son pobres en Argentina?",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "23,5%",
+      "numero_label": "de las personas que trabajan vive en un hogar bajo la línea de pobreza, segundo trimestre de 2026 (31 aglomerados urbanos)",
+      "fecha": "2026-11-29",
+      "hora": "07:00",
+      "archivo": "articulos/2026-11-29-trabajadores-pobres-uno-de-cada-cuatro.html",
+      "verificacion": "verificada",
+      "fuentes": 7,
+      "lectura": "30 seg → 7 min",
+      "numero_fuente": "Cálculo propio con microdatos EPH INDEC (usu_individual 1T24-2T26), método INDEC: AE x CBT regional (promedio trimestral de las canastas mensuales del anexo de los informes de pobreza) contra ITF, PONDIH; ocupado = ESTADO 1. 2T26 3.190.881/13.568.830 = 23,52% (IC90 21,7-25,4, SE conglomerado hogar x1,15 calibrado con IC INDEC 1S26); 2T25 2.994.897/13.304.332 = 22,51%, dif +1,01 IC90 [-1,6;+3,6]; 2T24 41,27%; 3T25 18,1; 4T25 19,9; 1T26 20,7. Pobres totales 2T26 10.367.459 (34,38%); ocupados = 30,8% de los pobres. Validación: semestres 52,9/38,1/31,6/28,4/32,2 contra INDEC 52,9/38,1/31,6/28,2/32,3. Medida UBA-IIGG (Infobae 29/11/2026): P21+TOT_P12 < CBT hogar 2 (3,09 AE) de la región, PONDIIO: 73,0% (UBA 72%), asal. registrados 59,4% (59%), no registrados 90,1% (89%), cuentaprop 81,6%; de los que están debajo, 25,7% en hogar pobre; debajo de media CBT h2 37,3%. Contraste independiente: UCA-ODSA Escenario laboral 2010-2025, fig. DE 4.1 pág. 38, trabajadores pobres 2025 19,7% (18,3-21,1), 2024 31,0, 2023 32,5. CBT oct-26 AE $546.925,70, hogar 2 $1.690.000,41 (serie_cba_cbt.xls). Scripts _privado/ocup_serie.py, ocup_extra.py, ocup_cat.py."
+    },
     {
       "id": "2026-11-28-palmeiras-estudiantes-ingresos-final-libertadores",
       "titulo": "Estudiantes perdió la final ante un club que ingresa más de cinco veces lo que él",

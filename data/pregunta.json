@@ -1,14 +1,14 @@
 {
  "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
- "fecha": "2026-11-28",
- "pregunta": "En octubre de 2026, el informe cambiario del Banco Central trae tres cifras para los dólares de las personas: US$3.505 millones, US$3.020 millones y US$2.548 millones. ¿Cuál sirve para comparar el ahorro en billetes mes a mes y año a año?",
+ "fecha": "2026-11-29",
+ "pregunta": "Según los precios que las prepagas declararon ante la Superintendencia de Servicios de Salud, la cuota quedó en diciembre de 2026 un 34,6% más cara que en diciembre de 2025, en promedio. Si tu cuota era de $100.000 en diciembre de 2025, ¿cuánto pagás aproximadamente en diciembre de 2026?",
  "opciones": [
-  "US$2.548 millones: lo que compraron en billetes menos lo que vendieron, la compra neta.",
-  "US$3.020 millones: todo lo que compraron en billetes, porque las ventas son de otras personas y no cuentan.",
-  "US$3.505 millones: es el total de moneda extranjera que compraron las personas, y por eso es la medida más completa del ahorro."
+  "Unos $134.600: el 34,6% ya acumula todos los aumentos mensuales del año.",
+  "Unos $133.100: la cuota sigue a la inflación, que fue de 33,1% en esos doce meses.",
+  "Unos $102.480: el aumento de diciembre fue de 2,48%."
  ],
  "correcta": 0,
- "explicacion": "Las tres cifras son ciertas, pero miden cosas distintas. US$3.020 millones son las compras brutas de billetes: no descuentan a las 812 mil personas que vendieron US$472 millones. US$3.505 millones suman además giros al exterior y pagos de servicios, que no son ahorro en billetes. La compra neta, US$2.548 millones, es la que se puede acumular: sumando los diez meses, 2026 llega a US$22.563 millones, a US$154 millones del récord de 2025. Antes de comparar dos números, conviene preguntarse si miden lo mismo.",
- "nota": "articulos/2026-11-27-dolares-billete-2026-casi-record-2025.html",
- "leccion": "lecciones/pesos-o-dolares.html"
+ "explicacion": "La variación de un año compara el precio de diciembre de 2026 con el de diciembre de 2025, así que ya incluye los doce aumentos mensuales: por eso $100.000 pasan a unos $134.600. El 2,48% es solo el aumento de diciembre, uno de los doce eslabones. Y aunque las prepagas tomaron la inflación como referencia, la cuota promedio subió más que el IPC, que acumuló 33,1% en esos doce meses. Para saber cuánto subió algo en el año, hay que comparar el mismo mes contra el mismo mes, no sumar ni mirar un solo aumento.",
+ "nota": "articulos/2026-11-28-prepagas-aumento-anual-diciembre-superintendencia.html",
+ "leccion": ""
 }
