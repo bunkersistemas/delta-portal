@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-11-29T12:52:03-03:00",
+    "actualizado": "2026-11-29T17:21:22-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-11-29-salario-minimo-poder-de-compra-minimo-2016",
+      "titulo": "El salario mínimo compra menos que en cualquier mes desde 2016",
+      "bajada": "En un año, el salario mínimo subió 21,5% y la canasta de pobreza, 39,2%. Por eso, en octubre de 2026, sus $391.200 cubrieron el 71,5% de lo que necesita una persona para no ser pobre, según el INDEC: la proporción más baja desde que empieza la serie, en 2016. Descontada la inflación, también es el valor más bajo de la serie: 8,7% menos que hace un año y 41% menos que en noviembre de 2023.",
+      "titulo_busqueda": "Salario mínimo de diciembre de 2026: monto y poder de compra",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "71,5%",
+      "numero_label": "de la línea de pobreza de una persona cubrió el salario mínimo en octubre de 2026, lo menos desde que empieza la serie en 2016",
+      "fecha": "2026-11-29",
+      "hora": "17:45",
+      "archivo": "articulos/2026-11-29-salario-minimo-poder-de-compra-minimo-2016.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "SMVM oct-26 $391.200: Res. CNEPYSMVM 4/2026 art. 1 inc. b (BO 02/09/2026, aviso 346775) = serie datos.gob.ar 57.1_SMVMM_0_M_34 (2026-10 391200). CBT adulto equivalente oct-26 $546.925,70: INDEC serie_cba_cbt.xls hoja CBA-CBT; recalculo CBA 246.362,93 x inversa Engel 2,22 = 546.925,70. 391.200/546.925,70 = 71,53%. Serie abr-2016 a oct-2026 (127 meses): minimo = oct-26; previo ago-26 72,48%; antes de 2026 dic-25 79,05%; oct-25 81,97% (322.000/392.815,15); nov-23 115,54%; sep-26 72,65% (unica suba en 13 meses). Variacion oct-25/oct-26: SMVM +21,49%, CBT +39,23%, IPC nacional 148.3_INIVELNAL_DICI_M_26 9.603,8623 -> 12.785,9321 +33,13%. SMVM real (pesos oct-26 por IPC): oct-26 391.200 = minimo de la serie desde dic-2016 (966.616); sep-26 392.135, ago-26 392.219; oct-25 428.689 (-8,7%); nov-23 662.892 (-41,0%). Contraste IDECBA IR 2070 cuadro C.1, hogar unipersonal varon 25 activo propietario: LP oct-26 $630.549, oct-25 $456.896 (+38,0%); SMVM/LP 70,5% -> 62,0% (-8,4 pp vs -10,4 pp INDEC). Res 4/2026: dic-26 $406.400 ($2.032/h), abr-27 $437.000 = 79,9% de la CBT oct-26; desempleo min 50%/max 100% SMVM (art. 2). Scripts _privado/smvm_cbt2.py, smvm_ipc.py, smvm_js.py."
+    },
     {
       "id": "2026-11-29-tarjeta-credito-costo-anual-bancos",
       "titulo": "La misma tarjeta de crédito cuesta casi el doble según el banco",
