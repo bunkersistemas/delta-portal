@@ -1,11 +1,47 @@
 {
-  "generado": "2026-11-30T07:00",
+  "generado": "2026-11-30T12:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3597363",
+      "fuente": "CNV",
+      "fecha": "2026-11-30T10:30",
+      "entidad": "BANCO MACRO SA",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/E7E52284-5C92-4041-A5A3-CB35318215D4"
+    },
+    {
+      "id": "cnv-3597331",
+      "fuente": "CNV",
+      "fecha": "2026-11-30T09:54",
+      "entidad": "ECOGAS INVERSIONES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - ECOGAS INVERSIONES S.A._HECHO RELEVANTE. RENUNCIA DIRECTOR TITULAR",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/4FF9E8C3-E052-4093-B27D-CBF612301D7B"
+    },
+    {
+      "id": "cnv-3597327",
+      "fuente": "CNV",
+      "fecha": "2026-11-30T09:52",
+      "entidad": "YPF S.A",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - YPF - HECHO RELEVANTE - ARGENTINA LNG FID - 20261130",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/AB50AC0B-D61F-4536-9EAE-7195F8FF44BB"
+    },
+    {
+      "id": "cnv-3597311",
+      "fuente": "CNV",
+      "fecha": "2026-11-30T09:24",
+      "entidad": "LOMA NEGRA CIASA",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - HECHO RELEVANTE - RECOMPRA DE ACCIONES PROPIAS",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/B6F25D01-0B48-4C4C-9E9B-4F14D266F849"
+    },
     {
       "id": "cnv-3597256",
       "fuente": "CNV",
@@ -1629,6 +1665,7 @@
     "sec-0001193125-26-473127": "2026-11-24",
     "sec-0001193125-26-476775": "2026-11-25",
     "sec-0001193125-26-478694": "2026-11-25",
+    "sec-0001193125-26-480828": "2026-11-30",
     "sec-0001292814-26-005114": "2026-11-02",
     "sec-0001292814-26-005118": "2026-11-02",
     "sec-0001292814-26-005120": "2026-11-02",
@@ -1651,11 +1688,14 @@
     "sec-0001292814-26-005396": "2026-11-25",
     "sec-0001342874-26-000050": "2026-11-03",
     "sec-0001342874-26-000052": "2026-11-04",
+    "sec-0001517399-26-000036": "2026-11-30",
+    "sec-0001554855-26-002449": "2026-11-30",
     "sec-0001711375-26-000051": "2026-11-04",
     "sec-0001711375-26-000053": "2026-11-05",
     "sec-0001711375-26-000055": "2026-11-05",
     "sec-0001711375-26-000057": "2026-11-12",
     "sec-0001711375-26-000063": "2026-11-17",
-    "sec-0001711375-26-000066": "2026-11-23"
+    "sec-0001711375-26-000066": "2026-11-23",
+    "sec-0001711375-26-000069": "2026-11-30"
   }
 }
