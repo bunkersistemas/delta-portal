@@ -1,11 +1,38 @@
 {
-  "generado": "2026-11-30T12:00",
+  "generado": "2026-11-30T17:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3597736",
+      "fuente": "CNV",
+      "fecha": "2026-11-30T16:32",
+      "entidad": "TANGO ENERGY ARGENTINA S.A",
+      "tipo": "financiamiento",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - SE INFORMA AL PÚBLICO INVERSOR COMO HECHO RELEVANTE QUE LA COMPAÑÍA NO EFECTUARÁ EL PAGO DE (I) EL SERVICIO DE RENTA N° 11 DE LAS OBLIGACIONES NEGOCIABLES CLASE VIII (LAS “OBLIGACIONES NEGOCIABLES”),",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/7DD88F49-CAB3-4598-8C73-6616409F08F7"
+    },
+    {
+      "id": "cnv-3597538",
+      "fuente": "CNV",
+      "fecha": "2026-11-30T14:03",
+      "entidad": "FIPLASTO S.A",
+      "tipo": "financiamiento",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - HECHO RELEVANTE INFORMANDO CIERRE DE PERÍODO DE CONVERSION - OBLIGACIONES NEGOCIABLES CONVERTIBLES CLASE I",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/2FCC1464-5D04-4C75-B40B-E4024C56B6F4"
+    },
+    {
+      "id": "cnv-3597530",
+      "fuente": "CNV",
+      "fecha": "2026-11-30T13:28",
+      "entidad": "ROMBO COMPAÑÍA FINANCIERA S.A",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - AUTORIZACIÓN DEL BCRA A DISTRIBUIR DIVIDENDOS",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/8EBBB150-849B-49C8-A377-8F9295FA27A7"
+    },
     {
       "id": "cnv-3597363",
       "fuente": "CNV",
@@ -1618,6 +1645,7 @@
     "sec-0000931427-26-000015": "2026-11-05",
     "sec-0000931427-26-000016": "2026-11-13",
     "sec-0000933267-26-000077": "2026-11-03",
+    "sec-0000933267-26-000088": "2026-11-30",
     "sec-0001034957-26-000080": "2026-11-05",
     "sec-0001034957-26-000082": "2026-11-09",
     "sec-0001034957-26-000085": "2026-11-20",
