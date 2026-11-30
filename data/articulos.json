@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-11-29T21:19:47-03:00",
+    "actualizado": "2026-11-30T07:12:41-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-11-30-heladeras-45-menos-sueldo-se-venden-menos",
+      "titulo": "Las heladeras cuestan 45% menos sueldo que en 2024, pero se venden 17% menos",
+      "bajada": "Medidas en sueldos, las heladeras están más baratas que en 2024, y aun así se venden menos que hace un año. En el tercer trimestre de 2026, cada heladera vendida en los comercios costó en promedio $1.014.139 sin IVA: el 51% de un sueldo formal promedio, contra el 92% en 2024. Los lavarropas, los aires y los televisores también se abarataron medidos en sueldos. Pero en un año las heladeras vendidas cayeron 17,4%, según el INDEC.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "−45%",
+      "numero_label": "bajó el precio de una heladera medido en sueldos: tercer trimestre de 2026 contra el promedio de 2024",
+      "fecha": "2026-11-30",
+      "hora": "08:30",
+      "archivo": "articulos/2026-11-30-heladeras-45-menos-sueldo-se-venden-menos.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "INDEC Encuesta de comercios de electrodomesticos 3T-2026 (electro_11_265443C13A2C.pdf, 25/11/2026): cuadro 2.1 Heladeras y freezers $138.727,1 M; cuadro 2.2 heladeras 136.793 u (-17,4% i.a.; 3T25 165.555); lavarropas 211.745 (-9,4%), TV 297.838 (-25,8%), aires 131.350 (-14,2%), celulares 329.088 (-20,1%); total $1.220.644,9 M (-5,2%); tarjeta de credito 58,2%. Serie mensual sh_electro_11_26.xls (ene-2020 a sep-2026), totales 3T iguales al PDF. Precio prom heladera 3T26 = 138.727,1 M / 136.793 = $1.014.139. RIPTE (ripte_septiembre_2026-mdch.pdf): jul 1.946.028,12, ago 1.982.518,19, sep 2.022.244,09 (prom 1.983.597). Sueldos por unidad = sum(ventas_m/RIPTE_m)/sum(unidades): heladera 2024 0,924 -> 3T26 0,511 (-44,7%); 2020-2023 0,820 (-37,7%); pico 1T24 1,180; ultimos 4 trimestres los 4 mas bajos desde 1T20 (4T25 0,509, 1T26 0,510, 2T26 0,517, 3T26 0,511; previo 3T25 0,561). Lavarropas+secarropas+lavavajillas (grupo / unidades lavarropas+secarropas) 0,548 -> 0,299 (-45,5%); aires -52,6%; TV -36,2%; telefonia -28,7%. Real IPC nacional (serie_ipc_divisiones.csv cod 0, a pesos de sep-26): heladera 2024 $1.698.295 -> 3T26 $1.032.037 (-39,2%); lavarropas -40,0%. Unidades heladeras ene-sep 2026 463.244 vs 2025 533.342 (-13,1%) vs 2024 322.274 (+43,7%); 4T25 241.807 = maximo trimestral desde 2020. Contraste: IPIM INDEC (indice_ipim.csv) 293 otros aparatos de uso domestico, 3T26 vs 2024: -40,9% en sueldos RIPTE, -33,5% real. Nota: Clarin 30/11 reporto la caida como 52% y 174% (son 5,2% y 17,4%). Scripts _privado/electro_calc.py, electro_ripte.py, electro_contraste.py, electro_final.py."
+    },
     {
       "id": "2026-11-29-zapallo-mas-caro-desde-2016-yerba-casi-mas-barata",
       "titulo": "El zapallo no estaba tan caro desde 2016 y la yerba está casi en su precio más bajo",

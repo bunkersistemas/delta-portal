@@ -10517,6 +10517,20 @@
       "estado": "descartada",
       "tema": "descartes de la corrida de redacción del 29/11/2026 21:02 (modo reserva, corrida 2 del turno; pasó la segunda candidata probada: precios del súper de octubre, zapallo y almacén). No se barrieron portadas (modo reserva). agenda.py: mañana dotación INDEC; sin publicaciones hoy (domingo).",
       "angulo": "Lista: (1) costo de cocinar con garrafa contra gas de red (40,5% de las personas de las ciudades sin red, nota del 05/11): FRENÓ antes de investigar a fondo porque no hay precio oficial vigente de la garrafa de 10 kg (la Res. SE 216/2024 reemplazó los precios máximos por precios de referencia de $8.500 que no se actualizaron en lo encontrado); retomable si Energía publica un precio de referencia 2026 o si el IPCBA o el INDEC publican el precio del gas envasado. (2) precios promedio INDEC de octubre deflactados desde 2016 con el contraste del Mercado Central: ELEGIDA, APTA."
+    },
+    {
+      "fecha": "2026-11-30",
+      "estado": "en_cola",
+      "id": "2026-11-30-heladeras-45-menos-sueldo-se-venden-menos",
+      "seccion": "ECONOMÍA",
+      "tema": "precio de las heladeras y los lavarropas medido en sueldos (Clarín 30/11/2026 'Cayó la venta de electrodomésticos pese a que bajaron los precios'; encuesta de comercios de electrodomésticos INDEC 3T-2026, 25/11) / heladera 3T26 $1.014.139 sin IVA = 0,511 RIPTE contra 0,924 en 2024 (-44,7%) y 0,820 en 2020-2023; pico 1T24 1,18; los 4 trimestres más baratos desde 2020 son los últimos 4; lavarropas 0,548 -> 0,299 (-45,5%); real IPC -39,2%; unidades heladeras -17,4% i.a. (ene-sep -13,1% vs 2025, +43,7% vs 2024); contraste IPIM 293 aparatos de uso doméstico -40,9% en sueldos",
+      "angulo": "Cálculo propio: precio promedio por unidad (ventas del grupo / unidades) en serie mensual desde 2020, expresado en sueldos RIPTE y deflactado por IPC; el informe del INDEC no publica precios. Distinto de la nota del Mundial y los televisores (23/07) y de la de producción de electrodomésticos (26/09). Retomable con el 4T-2026 (febrero de 2027)."
+    },
+    {
+      "fecha": "2026-11-30",
+      "estado": "descartada",
+      "tema": "descartes de la corrida de redacción del 30/11/2026 07:00 (primera del día; pasó la primera candidata probada: heladeras y lavarropas en sueldos). Portadas: las ocho con _privado/portadas8.py. agenda.py: hoy 16 h dotación de personal APN (INDEC); HOY NO HAY NOTA DE EMPRESAS. build_empresas: 0 hechos nuevos.",
+      "angulo": "Lista: (1) HELADERAS Y LAVARROPAS EN SUELDOS [Clarín; Black Friday/Cyber]: ELEGIDA, APTA. (2) postergación del impuesto a los combustibles al 01/01/2027, Decreto 1434/2026 [infobae, TN]: el decreto no fija montos por litro (solo cambia fechas), mismo motivo que los descartes del 25/09 y 01/10. (3) bonificación 50% + 25% extraordinaria a usuarios SEF en diciembre, Res. SE 327/2026 [infobae]: mismo esquema que la nota del 01/10 (50% + 24,25% = 74,25%); sin dato nuevo. (4) bono de $70.000 a jubilados en diciembre, Decreto 1432/2026 [Clarín, TN, infobae]: bono congelado publicado el 20/07; jubilación mínima, molde agotado. (5) Prestación Alimentar con extra, Res. MCH 431/2026 [infobae]: publicada el 01/11; filtro A dudoso. (6) FAL arranca el 01/12 [Cronista, con paywall]: publicado el 24/09 sin dato nuevo. (7) YPF Argentina LNG, firma hoy [Clarín, La Nación, TN, iProfesional, Cronista] y RIGI menos del 10% ingresado [TN, Clarín]: no le cambia nada al lector común (filtro A). (8) inflación de noviembre según consultoras [infobae]: estimaciones privadas; el IPC sale en diciembre. (9) 72% de trabajadores bajo la canasta, corralito, plazo fijo, subte y colectivos, riesgo país, Puma, maquinaria agrícola: cubiertos el 28 y 29/11. (10) EMPRESAS (cupo): sin hechos nuevos desde el 27/11; recompras de Macro, BYMA y Transener, fusiones de 360 Energy y Pluspetrol, BST, Banco Patagonia, IEB, dividendo de Nuevo Continente y Oldelval ya evaluados sin cifra que le llegue al lector. Razón del cupo: ninguna pasa el filtro 2b (A)."
     }
   ]
 }

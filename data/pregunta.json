@@ -1,14 +1,14 @@
 {
  "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
- "fecha": "2026-11-29",
- "pregunta": "Según los precios que las prepagas declararon ante la Superintendencia de Servicios de Salud, la cuota quedó en diciembre de 2026 un 34,6% más cara que en diciembre de 2025, en promedio. Si tu cuota era de $100.000 en diciembre de 2025, ¿cuánto pagás aproximadamente en diciembre de 2026?",
+ "fecha": "2026-11-30",
+ "pregunta": "Con los datos del INDEC del segundo trimestre de 2026, el 73,0% de las personas que trabajan gana menos que la canasta de pobreza de una familia de cuatro. Pero solo el 23,5% de los que trabajan vive en un hogar pobre. ¿Por qué las dos cifras son tan distintas?",
  "opciones": [
-  "Unos $134.600: el 34,6% ya acumula todos los aumentos mensuales del año.",
-  "Unos $133.100: la cuota sigue a la inflación, que fue de 33,1% en esos doce meses.",
-  "Unos $102.480: el aumento de diciembre fue de 2,48%."
+  "Porque la pobreza se mide con todo lo que entra al hogar y con la canasta del hogar real, no con el sueldo de una sola persona contra la canasta de cuatro.",
+  "Porque el 23,5% deja afuera a los trabajadores informales, que son los que menos ganan.",
+  "Porque una de las cifras es de 2024 y la otra de 2026, y en el medio bajó la pobreza."
  ],
  "correcta": 0,
- "explicacion": "La variación de un año compara el precio de diciembre de 2026 con el de diciembre de 2025, así que ya incluye los doce aumentos mensuales: por eso $100.000 pasan a unos $134.600. El 2,48% es solo el aumento de diciembre, uno de los doce eslabones. Y aunque las prepagas tomaron la inflación como referencia, la cuota promedio subió más que el IPC, que acumuló 33,1% en esos doce meses. Para saber cuánto subió algo en el año, hay que comparar el mismo mes contra el mismo mes, no sumar ni mirar un solo aumento.",
- "nota": "articulos/2026-11-28-prepagas-aumento-anual-diciembre-superintendencia.html",
+ "explicacion": "Las dos cifras salen de la misma encuesta y del mismo trimestre, y las dos incluyen a los trabajadores informales. La diferencia está en la vara. El 73,0% compara el ingreso de cada trabajador, solo, con lo que necesita una familia de dos adultos y dos chicos. La pobreza, en cambio, suma todos los ingresos del hogar (otros sueldos, jubilaciones, asignaciones) y los compara con la canasta de las personas que viven ahí de verdad. Un sueldo que no alcanza para cuatro puede alcanzar para dos, o sumarse a otro. Por eso, antes de comparar dos porcentajes de pobreza, conviene preguntar: ¿ingreso de quién, contra la canasta de quién?",
+ "nota": "articulos/2026-11-29-trabajadores-pobres-uno-de-cada-cuatro.html",
  "leccion": ""
 }
