@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-11-30T12:28:36-03:00",
+    "actualizado": "2026-11-30T17:16:51-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-11-30-mercado-pago-rinde-menos-que-inflacion-2026",
+      "titulo": "La plata que rinde en Mercado Pago perdió 6% contra la inflación en lo que va de 2026",
+      "bajada": "En 2025, la plata que rinde en Mercado Pago le ganó a la inflación por 1,1%. En 2026 perdió: entre enero y octubre creció 18,4% y los precios subieron 26,3%, una pérdida de 6,3% de poder de compra. Ninguno de los 175 fondos de dinero en pesos que informan a la CAFCI le ganó a la inflación en ese período, y un plazo fijo renovado mes a mes tampoco.",
+      "titulo_busqueda": "¿Cuánto rinde la plata en Mercado Pago contra la inflación?",
+      "seccion": "MERCADOS",
+      "formato": "Anatomía de un dato",
+      "numero": "−6,3%",
+      "numero_label": "poder de compra que perdió la plata invertida en el fondo de Mercado Pago entre enero y octubre de 2026",
+      "fecha": "2026-11-30",
+      "hora": "17:45",
+      "archivo": "articulos/2026-11-30-mercado-pago-rinde-menos-que-inflacion-2026.html",
+      "verificacion": "verificada",
+      "fuentes": 6,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "Mercado Fondo clase A: VCP 31/12/2025 22,150232 (EECC anual CNV publicview 55c7be0c..., estado de evolucion del PN, auditor Pistrelli Henry Martin); CAFCI pb_get 27/11/2026: VCP 26.605,944 por mil, var 30/10/26 1,471%, var 30/12/25 20,116%, var 31/10/25 22,279%, patrimonio $8.592.221.914.619 (15,596% market share). VCP implicito 30/12/25 22,150208 (dif -0,0001%). VCP 30/10/26 26,2202. Ene-oct +18,3746%. IPC nacional INDEC dic-25 10.121,3715, oct-26 12.785,9321 (+26,3261%). Real -6,2944%. $1M -> 1.183.746 vs 1.263.261 (faltan 79.515). 12m 31/10/25-30/10/26 +20,51% vs IPC 33,13% = -9,48%. 2025 real: 22,150232/21,905776 (inicio en moneda de cierre) = +1,116%. 175 fondos MM pesos con var mes y anio: max ene-oct 22,09%, promedio ponderado 18,48% (real -6,21%), ninguno > 26,33%. Ualintec A 18,97%. Plazo fijo personas BCRA var 1190, 10 renovaciones 30d desde 31/12/2025: +19,45% (real -5,44%). Contraste: mercadopago.com.ar/cuenta \"En pesos, 18,5% anual\"; CAFCI 28 dias 1,471% = 19,2% TNA, ultimo dia 0,05% = 18,25%. BCRA pagos minoristas oct-26: sep 16,3 M cuentas con saldo, $9,3 billones en FCI via PSPCP. Scripts _privado/mfondo_calc.py, mfondo_calc2.py."
+    },
     {
       "id": "2026-11-30-argentina-lng-gas-exportado-hogares",
       "titulo": "A pleno, Argentina LNG va a exportar una vez y media el gas que consumen los hogares",

@@ -10554,6 +10554,14 @@
       "estado": "descartada",
       "articulo_id": "",
       "motivo_descarte": "ninguna candidata pasó el filtro 2b; la única probada (impuesto a los combustibles) frenó por falta de montos oficiales por litro"
+    },
+    {
+      "fecha": "2026-11-30",
+      "estado": "en_cola",
+      "id": "2026-11-30-mercado-pago-rinde-menos-que-inflacion-2026",
+      "seccion": "MERCADOS",
+      "tema": "¿cuánto rinde la plata en Mercado Pago contra la inflación? (modo reserva, RETOMADA: frenada el 24/10/2026 por falta de fuente oficial de los rendimientos; Com. A 8497 rige desde el 01/11) / Mercado Fondo clase A 31/12/2025-30/10/2026 +18,4% contra IPC +26,3% = -6,3% real ($1M -> $1.183.746, faltan $79.515); 0 de 175 fondos de dinero en pesos le ganaron (máx 22,1%, promedio 18,5%); plazo fijo personas renovado +19,5% (-5,4%); 2025 +1,1% real; 12 meses -9,5%",
+      "angulo": "Cruce propio del balance auditado de Mercado Fondo ante la CNV (cuotaparte al 31/12/2025) con la planilla diaria de la CAFCI, el IPC del INDEC y la tasa de plazo fijo de personas del BCRA; contraste con el 18,5% anual que informa Mercado Pago. Distinto de la nota de FCI del 23/07 (industria), del plazo fijo contra la inflación del 24/09 y de la garantía de los depósitos del 30/10. Retomable con el cierre de 2026 (IPC de diciembre, enero de 2027)."
     }
   ]
 }
