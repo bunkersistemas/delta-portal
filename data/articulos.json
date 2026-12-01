@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-11-30T21:35:24-03:00",
+    "actualizado": "2026-12-01T07:15:24-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-01-ia-carreras-expuestas-ingresos-fed-dallas",
+      "titulo": "Cerca de 10% menos en el primer año: eso ganaron los recibidos de 2024 en Texas por cada 10 puntos más de exposición a la IA, según la Fed de Dallas",
+      "bajada": "En Texas, la inteligencia artificial ya se ve en el primer sueldo de los recién recibidos y en las carreras que eligen los que entran a la universidad. Tres economistas de la Reserva Federal de Dallas siguieron a los que se recibieron en las universidades públicas del estado entre 2016 y 2024: después de ChatGPT, por cada 10 puntos más de tareas que la IA puede automatizar en los trabajos a los que lleva una carrera, sus recién recibidos de 2024 ganaron cerca de 10% menos en su primer año, y los ingresantes empezaron a esquivarlas. Un estudio de la Oficina del Censo de EE.UU. va en la misma dirección. En la Argentina, los nuevos inscriptos en Informática cayeron 8,6% en 2024, pero Medicina, Derecho y las carreras paramédicas cayeron parecido o más: acá, el giro de Texas todavía no aparece.",
+      "titulo_busqueda": "¿Conviene estudiar programación con la inteligencia artificial? Lo que encontró la Fed de Dallas y lo que muestran las inscripciones en la Argentina",
+      "seccion": "IA",
+      "formato": "Investigación",
+      "numero": "10%",
+      "numero_label": "menos ingresos en el primer año para los recibidos en 2024 de carreras con 10 puntos más de tareas automatizables por la IA, en Texas",
+      "fecha": "2026-12-01",
+      "hora": "07:00",
+      "archivo": "articulos/2026-12-01-ia-carreras-expuestas-ingresos-fed-dallas.html",
+      "verificacion": "verificada",
+      "fuentes": 7,
+      "lectura": "30 seg → 8 min",
+      "numero_fuente": "Dodini, Smith y Xu, Fed de Dallas WP 2642 (nov-2026), resumen y p. 17: recibidos mayo-2024, +10 pp de exposicion (Claude/Anthropic, Handa et al.) -> >US$3.000 menos, 'nearly 10%' del ingreso promedio del primer ano pre-GenAI (media muestra US$31.273, cuadro 2); empleados 4 trim. -US$2.427 (5%); avisos -5%/-8% (p. 15); ingresantes -7% otono 2022-2025 (pp. 24-25); posgrado +0,9 pp (6%, p. 23); robusto con medida humana, 10/30 n.s. con GPT-4 (p. 19). Contraste: Orr, Tucker y Warren, Censo CES 26-56 (sep-2026), decil mas expuesto -5 pp empleo, -13% ingreso inicial, ~5% a dos anos. Argentina: DIU NI Informatica estatal+privada 2020 36.025; 2021 48.124; 2022 59.320; 2023 67.648 (56.923+10.725); 2024 61.837 (53.821+8.016, adelanto) = -8,59%; total NI 713.467 -> 705.454 (-1,12%); recalculo por institucion exacto; contraste UNLP anuario 2024 cuadro 16: 2.387 -> 1.948 (-18,4%) y UBA CBC 1er cuat. via Chequeado 3.865 -> 3.703 (-4,2%)."
+    },
     {
       "id": "2026-11-30-tarjeta-deuda-costo-real-doble-2019",
       "titulo": "Deber en la tarjeta cuesta 71,6% descontada la inflación, más del doble que en 2019",

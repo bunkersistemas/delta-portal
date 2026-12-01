@@ -10593,6 +10593,23 @@
       "id": "",
       "tema": "descartes de la corrida de redacción del 30/11/2026 21:11 (modo reserva, corrida 2 del turno; pasó la primera candidata probada: costo real de financiar la tarjeta). No se barrieron portadas (modo reserva). agenda.py: hoy dotación APN (evaluada); ya hay nota de EMPRESAS hoy (Argentina LNG).",
       "angulo": "Lista: (1) COSTO REAL DE LA TARJETA, IMM de octubre del BCRA + IPC: ELEGIDA, APTA. (2) recaudación de noviembre (ARCA publica el 01/12): retomable mañana. (3) jubilación mínima, aguinaldo y bono de diciembre: molde agotado y ya hay hoy notas de precio/rendimiento contra la inflación. (4) garrafa contra gas de red: sigue sin precio oficial vigente. (5) cuadros de luz de diciembre de Edenor/Edesur: no están en el BO del 30/11; retomable."
+    },
+    {
+      "fecha": "2026-12-01",
+      "estado": "en_cola",
+      "id": "2026-12-01-ia-carreras-expuestas-ingresos-fed-dallas",
+      "seccion": "IA",
+      "tema": "¿conviene estudiar programación con la IA? / Dodini, Smith y Xu, \"Degrees for GPTs: The Effects of Generative AI on Skill Demand and Supply\", Reserva Federal de Dallas, WP 2642 (24/11/2026; registros de universidades públicas de Texas + seguro de desempleo, recibidos 2016-2024): +10 pp de tareas automatizables -> recibidos 2024 cerca de 10% menos de ingreso en el primer año, avisos -8% a mediados de 2026, ingresantes -7% otoño 2022-2025, posgrado +6%; contraste Orr, Tucker y Warren, Oficina del Censo CES 26-56 (sep-2026): decil más expuesto -5 pp empleo y -13% ingreso inicial; en contra para desempleo Fairlie y Wu (UCLA, NBER 35796). Argentina: DIU nuevos inscriptos en Informática 2023 67.648 -> 2024 61.837 (-8,6%, adelanto), total -1,1%; Medicina -11,4%, paramédicas -8,6%, Derecho -8,1%, Letras e Idiomas +6,7%: sin patrón por exposición.",
+      "angulo": "Corrida de La economía de la IA del 01/12/2026 07:00, primera candidata probada: pasó las cinco condiciones de NEWSROOM 2 quinquies (atribuida; leída en el original, págs. 2, 15, 17, 19, 23-25, 27-28 y cuadros 4-5; método y límites: supuesto de tendencias paralelas, solo Texas y empleo asalariado, ingresos hasta 2025S1, sin referato, medida principal de exposición con datos de Anthropic declarada; otro estudio al lado leído en el original, Censo CES 26-56, misma dirección; dato argentino como estadística oficial recalculada por institución, contraste UNLP anuario 2024 y UBA vía Chequeado). Ángulo nuevo frente a 10-11 (empleo joven Stanford), 10-13 (brecha educativa), 11-10 (desempleo de recién recibidos UCLA): ingresos por carrera y elección de carrera, con inscripciones argentinas por disciplina. Retomable: anuario DIU 2025 (ver si sigue la baja de Informática).",
+      "archivo": "cola/2026-12-01-ia-carreras-expuestas-ingresos-fed-dallas.html"
+    },
+    {
+      "fecha": "2026-12-01",
+      "estado": "descartada",
+      "articulo_id": null,
+      "tema": "candidatas de la corrida de La economía de la IA del 01/12/2026 07:00, no probadas porque pasó la primera (Fed de Dallas, carreras expuestas): Carollo, Crane, Garcia Molina y Nichols, \"Artificial Intelligence and the U.S. Economy: Current Evidence\", FEDS 2026-074 (12/11/2026; efectos chicos en productividad y empleo); Ahn y Carollo, \"Artificial Intelligence and Labor Market Reallocation\" (Board/FRBSF, 17/11/2026; caen las tasas de conseguir y cambiar de empleo de los más expuestos) con flujos OEDE; Fed de Cleveland, Economic Commentary 2026-26 \"Job Finding and Unemployment in the Age of AI\" (09/11/2026); Baslandze y otros, NBER w34984 (encuesta a 750 ejecutivos; ángulo cercano a la nota del 03/11); UdeSA, Cátedra Forteza, \"Una estrategia de competitividad en IA para la Argentina\" (Katz; 36.115 especialistas hoy, 160.181 en 2030 y US$17.714 M = proyecciones, no ancla); CAF/IIEP-UBA avisos con IA (3,1%; original en scioteca sigue bloqueado).",
+      "angulo": "Registro de candidatas de la corrida (rastreo: NBER, Reserva Federal (Board, Dallas, Cleveland, San Francisco), Oficina del Censo de EE.UU., UCLA, Banco Mundial, CAF, IIEP-UBA, UdeSA, DIU-Ministerio de Capital Humano, UNLP, UBA).",
+      "motivo_descarte": "no probadas: pasó la primera candidata"
     }
   ]
 }

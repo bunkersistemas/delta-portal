@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 21:35:00 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:15:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>Cerca de 10% menos en el primer año: eso ganaron los recibidos de 2024 en Texas por cada 10 puntos más de exposición a la IA, según la Fed de Dallas</title>
+      <link>https://coninteres.com/articulos/2026-12-01-ia-carreras-expuestas-ingresos-fed-dallas.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-01-ia-carreras-expuestas-ingresos-fed-dallas.html</guid>
+      <pubDate>Tue, 01 Dec 2026 07:00:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>IA</category>
+      <description>En Texas, la inteligencia artificial ya se ve en el primer sueldo de los recién recibidos y en las carreras que eligen los que entran a la universidad. Tres economistas de la Reserva Federal de Dallas siguieron a los que se recibieron en las universidades públicas del estado entre 2016 y 2024: después de ChatGPT, por cada 10 puntos más de tareas que la IA puede automatizar en los trabajos a los que lleva una carrera, sus recién recibidos de 2024 ganaron cerca de 10% menos en su primer año, y los ingresantes empezaron a esquivarlas. Un estudio de la Oficina del Censo de EE.UU. va en la misma dirección. En la Argentina, los nuevos inscriptos en Informática cayeron 8,6% en 2024, pero Medicina, Derecho y las carreras paramédicas cayeron parecido o más: acá, el giro de Texas todavía no aparece.</description>
+      <ci:numero>10%</ci:numero>
+      <ci:numeroEtiqueta>menos ingresos en el primer año para los recibidos en 2024 de carreras con 10 puntos más de tareas automatizables por la IA, en Texas</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-01-ia-carreras-expuestas-ingresos-fed-dallas.png" length="74640" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-01-ia-carreras-expuestas-ingresos-fed-dallas.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>Deber en la tarjeta cuesta 71,6% descontada la inflación, más del doble que en 2019</title>
       <link>https://coninteres.com/articulos/2026-11-30-tarjeta-deuda-costo-real-doble-2019.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>de los intereses que cobraron bancos y financieras entre enero y septiembre de 2026 se fue a cubrir préstamos incobrables (10,9% en 2024)</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-11-23-bancos-incobrables-31-de-cada-100-intereses.png" length="73106" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-11-23-bancos-incobrables-31-de-cada-100-intereses.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>Los turistas que se alojan en hoteles de Mar del Plata se quedan 4,6 noches en enero, 0,6 menos que en 2007: lo que se achicó es cuántos van</title>
-      <link>https://coninteres.com/articulos/2026-11-23-mar-del-plata-hoteles-estadia-4-6-noches-menos-turistas.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-11-23-mar-del-plata-hoteles-estadia-4-6-noches-menos-turistas.html</guid>
-      <pubDate>Mon, 23 Nov 2026 16:30:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>En los hoteles de Mar del Plata, la estadía por turista se movió poco; lo que se achicó es cuántos turistas van. En enero de 2025, el último que midió el INDEC, cada turista alojado en un hotel o parahotel de la ciudad se quedó 4,6 noches; en 2007, 5,2. Los viajeros, en cambio, fueron 182.570: 27,8% menos que en 2007 y el enero con menos viajeros de la serie fuera de la pandemia. El municipio marca lo mismo. El verano de 2026 ya no tiene dato oficial: el INDEC dejó de publicar la encuesta.</description>
-      <ci:numero>4,6 noches</ci:numero>
-      <ci:numeroEtiqueta>estadía promedio de cada turista en hoteles y parahoteles de Mar del Plata, enero de 2025 (5,2 noches en enero de 2007)</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-11-23-mar-del-plata-hoteles-estadia-4-6-noches-menos-turistas.png" length="70234" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-11-23-mar-del-plata-hoteles-estadia-4-6-noches-menos-turistas.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>
