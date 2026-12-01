@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 12:14:00 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:16:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>La luz baja en diciembre solo para quien tiene subsidio y consume más de 200 kWh</title>
+      <link>https://coninteres.com/articulos/2026-12-01-luz-diciembre-bloque-300-kwh-subsidio.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-01-luz-diciembre-bloque-300-kwh-subsidio.html</guid>
+      <pubDate>Tue, 01 Dec 2026 17:30:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>La luz de diciembre baja, pero no para todos: el hogar de Edenor con subsidio que consume 300 kWh paga 23,9% menos que en noviembre, antes de impuestos. No bajó la tarifa, que sube: lo que cambió es el bloque de consumo con descuento, que pasa de 200 a 300 kWh. Para el resto la luz sube: 7,3% para el hogar con subsidio que consume 200 kWh y 3,1% para el que no tiene subsidio. Y el alivio tiene fecha: en marzo el bloque vuelve a 150 kWh.</description>
+      <ci:numero>−23,9%</ci:numero>
+      <ci:numeroEtiqueta>baja de diciembre de la factura de luz de un hogar con subsidio de Edenor que consume 300 kWh, sin impuestos</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-01-luz-diciembre-bloque-300-kwh-subsidio.png" length="60127" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-01-luz-diciembre-bloque-300-kwh-subsidio.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>El fondo para despidos también le saca plata al PAMI y a las asignaciones familiares</title>
       <link>https://coninteres.com/articulos/2026-12-01-fondo-despidos-fal-pami-asignaciones-jubilaciones.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>lo que la Copa Sudamericana 2026 le dejó a Boca en premios de la CONMEBOL, del repechaje a la final</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-11-23-boca-campeon-sudamericana-premio-cuentas.png" length="74708" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-11-23-boca-campeon-sudamericana-premio-cuentas.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>El crudo caro les dio 8% más de regalías a las provincias petroleras fuera de Neuquén, pero cobran 39% menos que en 2012 porque sacan 46% menos petróleo</title>
-      <link>https://coninteres.com/articulos/2026-11-23-regalias-petroleo-provincias-fuera-de-neuquen-39-menos-2012.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-11-23-regalias-petroleo-provincias-fuera-de-neuquen-39-menos-2012.html</guid>
-      <pubDate>Mon, 23 Nov 2026 20:30:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA PROVINCIAL</category>
-      <description>El barril caro alivió a Chubut, Santa Cruz, Mendoza, Río Negro y las demás provincias petroleras fuera de Neuquén, pero no les devolvió lo que perdieron. Entre enero y septiembre de 2026 cobraron US$609,5 millones de regalías por petróleo crudo: 8,3% más que un año antes y 38,8% menos que en los mismos meses de 2012, el máximo de la serie. No es el precio: cada metro cúbico deja hoy más regalías que entonces. Lo que se perdió es el petróleo. Neuquén sola cobró 2,4 veces más que todas ellas juntas.</description>
-      <ci:numero>−39%</ci:numero>
-      <ci:numeroEtiqueta>regalías por petróleo de las provincias petroleras sin Neuquén, enero a septiembre de 2026 contra el mismo período de 2012</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-11-23-regalias-petroleo-provincias-fuera-de-neuquen-39-menos-2012.png" length="78708" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-11-23-regalias-petroleo-provincias-fuera-de-neuquen-39-menos-2012.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>

@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-01T12:14:19-03:00",
+    "actualizado": "2026-12-01T17:15:55-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-01-luz-diciembre-bloque-300-kwh-subsidio",
+      "titulo": "La luz baja en diciembre solo para quien tiene subsidio y consume más de 200 kWh",
+      "bajada": "La luz de diciembre baja, pero no para todos: el hogar de Edenor con subsidio que consume 300 kWh paga 23,9% menos que en noviembre, antes de impuestos. No bajó la tarifa, que sube: lo que cambió es el bloque de consumo con descuento, que pasa de 200 a 300 kWh. Para el resto la luz sube: 7,3% para el hogar con subsidio que consume 200 kWh y 3,1% para el que no tiene subsidio. Y el alivio tiene fecha: en marzo el bloque vuelve a 150 kWh.",
+      "titulo_busqueda": "¿Cuánto aumenta la luz en diciembre de 2026?",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "−23,9%",
+      "numero_label": "baja de diciembre de la factura de luz de un hogar con subsidio de Edenor que consume 300 kWh, sin impuestos",
+      "fecha": "2026-12-01",
+      "hora": "17:30",
+      "archivo": "articulos/2026-12-01-luz-diciembre-bloque-300-kwh-subsidio.html",
+      "verificacion": "verificada",
+      "fuentes": 8,
+      "lectura": "30 seg → 7 min",
+      "numero_fuente": "ENREGE Res. 1035/2026 (BO 01/12/2026, anexos 2 y 3) Edenor R2 dic: fijo 4.077,62, var sin subsidio 169,465, con subsidio 71,604 'por los primeros 300 kWh'; Res. 886/2026 (BO 30/10/2026) nov: 3.989,51 / 164,279 / 65,754 con bloque 200. 300 kWh con subsidio: nov 3.989,51 + 200x65,754 + 100x164,279 = 33.568,21; dic 4.077,62 + 300x71,604 = 25.558,82; -23,86%. Contraste Edesur Res. 1036/2026 y 887/2026: 32.690,67 -> 25.136,91 (-23,11%). Bloque: Decreto 943/2025 art. 4 (300 kWh en dic-feb, citado en Res. SE 327/2026 BO 30/11) y Res. SE 300/2026 anexo I tabla B (resto: 300 dic-feb, 150 mar/abr/nov); Res. SE 304/2026 nov 200. CPD Edenor 2,21% = (0,67x1,58 + 0,33x2,17) y x1,0042; fijo 3.989,51 x 1,0221 = 4.077,68 vs 4.077,62. PEE residencial resto Res. SE 305 86.528 -> Res. SE 328 85.384 $/MWh. Marzo: 4.077,62 + 150x71,604 + 150x169,465 = 40.237,97 (+57,43%). Script _privado/dic26/calc.py"
+    },
     {
       "id": "2026-12-01-fondo-despidos-fal-pami-asignaciones-jubilaciones",
       "titulo": "El fondo para despidos también le saca plata al PAMI y a las asignaciones familiares",

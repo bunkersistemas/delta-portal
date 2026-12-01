@@ -1,11 +1,38 @@
 {
-  "generado": "2026-12-01T12:00",
+  "generado": "2026-12-01T17:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3598388",
+      "fuente": "CNV",
+      "fecha": "2026-12-01T14:55",
+      "entidad": "BANCO MARIVA S.A",
+      "tipo": "judicial",
+      "descripcion": "INFORMACIÓN JUDICIAL - “BANCO MARIVA S.A. Y OTROS S/ INFRACCIÓN LEY 24.144” (EXPTE. N° 832/2024) Y LOS HECHOS RELEVANTES PUBLICADOS POR LA SOCIEDAD CON FECHAS 27 DE MARZO DE 2026 Y 1 DE ABRIL DE 2026",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/6433A0B4-3477-4749-AA7C-E8B7E11C616F"
+    },
+    {
+      "id": "cnv-3598245",
+      "fuente": "CNV",
+      "fecha": "2026-12-01T12:19",
+      "entidad": "DOMEC CIA. DE ARTEFACTOS DOMESTICOS",
+      "tipo": "hecho",
+      "descripcion": "HECHO RELEVANTE",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/242B0BD7-73C7-4988-81B4-2520105FDC9D"
+    },
+    {
+      "id": "cnv-3598238",
+      "fuente": "CNV",
+      "fecha": "2026-12-01T12:16",
+      "entidad": "CIA. DE TRANSPORTE DE ENERGIA ELECTRICA",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - HECHO RELEVANTE – MODIFICACIÓN DE LOS TÉRMINOS DEL PROGRAMA DE ADQUISICIÓN DE ACCIONES PROPIAS",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/A31C76BC-B54F-420E-A502-8DAB0B70A66A"
+    },
     {
       "id": "cnv-3598015",
       "fuente": "CNV",
