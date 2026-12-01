@@ -10578,6 +10578,21 @@
       "estado": "descartada",
       "articulo_id": "",
       "motivo_descarte": "no probadas: pasó la primera candidata"
+    },
+    {
+      "fecha": "2026-11-30",
+      "estado": "en_cola",
+      "id": "2026-11-30-tarjeta-deuda-costo-real-doble-2019",
+      "seccion": "ECONOMÍA",
+      "tema": "costo real de financiar el saldo de la tarjeta de crédito (modo reserva: dato oficial del mes que toca el crédito del lector; BCRA Informe Monetario Mensual de octubre de 2026, publicado en noviembre) / $100.000 financiados nov-25 a oct-26 -> $228.459 (TNA promedio de cada mes, var 1215) contra IPC +33,1% ($133.133) = 71,6% real; 2019 31,1%, 2025 74,7%, máximo abr-26 76,0%; los 16 períodos de 12 meses más caros desde 2017 terminan entre jul-25 y oct-26; TNA oct-26 77,3% (dic-25 96,5%); plazo fijo renovado +24,6%",
+      "angulo": "Nota NUEVA que retoma la del 25/09 (tasas nominales de agosto) con otro ángulo: la tasa nominal bajó 19 puntos desde diciembre pero el costo real de deber en la tarjeta casi no se movió, porque la inflación no bajó; serie propia 2017-2026 del costo real a 12 meses. Camino estadística oficial recalculada (IMM + API 1215 + IPC INDEC) con contraste del régimen de transparencia (mediana TEA 115,0% vs 111,6%)."
+    },
+    {
+      "fecha": "2026-11-30",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redacción del 30/11/2026 21:11 (modo reserva, corrida 2 del turno; pasó la primera candidata probada: costo real de financiar la tarjeta). No se barrieron portadas (modo reserva). agenda.py: hoy dotación APN (evaluada); ya hay nota de EMPRESAS hoy (Argentina LNG).",
+      "angulo": "Lista: (1) COSTO REAL DE LA TARJETA, IMM de octubre del BCRA + IPC: ELEGIDA, APTA. (2) recaudación de noviembre (ARCA publica el 01/12): retomable mañana. (3) jubilación mínima, aguinaldo y bono de diciembre: molde agotado y ya hay hoy notas de precio/rendimiento contra la inflación. (4) garrafa contra gas de red: sigue sin precio oficial vigente. (5) cuadros de luz de diciembre de Edenor/Edesur: no están en el BO del 30/11; retomable."
     }
   ]
 }

@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-11-30T21:10:53-03:00",
+    "actualizado": "2026-11-30T21:35:24-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-11-30-tarjeta-deuda-costo-real-doble-2019",
+      "titulo": "Deber en la tarjeta cuesta 71,6% descontada la inflación, más del doble que en 2019",
+      "bajada": "La tasa de la tarjeta bajó de 96,5% a 77,3% anual desde diciembre, pero la inflación no bajó, y deber en la tarjeta, medido contra los precios, cuesta casi lo mismo que hace un año. Quien dejó $100.000 del resumen sin pagar en noviembre de 2025 y lo fue financiando mes a mes debía en octubre de 2026 $228.459, antes de IVA, mientras lo que costaba $100.000 pasó a costar $133.133. Descontada la inflación, la deuda creció 71,6%. En 2019, ese costo fue de 31,1%.",
+      "titulo_busqueda": "¿Cuánto interés cobra la tarjeta si pago el mínimo?",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "71,6%",
+      "numero_label": "lo que creció una deuda de tarjeta financiada 12 meses (nov-25 a oct-26) descontada la inflación",
+      "fecha": "2026-11-30",
+      "hora": "21:45",
+      "archivo": "articulos/2026-11-30-tarjeta-deuda-costo-real-doble-2019.html",
+      "verificacion": "verificada",
+      "fuentes": 6,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "BCRA IMM oct-2026 p.10: tarjetas TNA oct-26 77,3 (TEA 111,6), sep 77,7, ago 79,2, dic-25 96,5, oct-25 84,6. API v4.0 var 1215: nov-25 87,38; dic 96,52; ene-26 90,35; feb 89,05; mar 88,25; abr 87,04; may 87,39; jun 84,36; jul 81,80; ago 78,57; sep 78,59; oct 77,19 -> prod(1+TNA/1200) = 2,28459. IPC nacional INDEC serie_ipc_divisiones.csv: oct-25 9603,8623, oct-26 12785,9321 (+33,13%, v_i_a 33,1). Real 2,28459/1,33133-1 = 71,6%. 2019: 101,6 vs 53,8 = 31,1; 2025: 129,8 vs 31,5 = 74,7; max abr-26 76,0; 16 ventanas jul-25..oct-26 todas >=71,6, previa max jun-25 68,5; 2017-2020 max abr-20 37,5. Serie 1215 sin datos may-20 a jul-22. Contraste transparencia TarjetasCredito (332 productos fechaInformacion >= 01/10/2026): mediana TEA max 114,99; Credicoop 82,2-84,21, Ciudad 90,83, Nacion 93,16, Macro 98,22, Santander 104,24, Galicia 105,81, BBVA 115,14, Supervielle 116,71, Hipotecario 139,27. Plazo fijo var 1190 promedio mensual x30/365, 12 renovaciones: +24,6% ($124.630). Scripts _privado/tarjeta_real.py, tarjeta_real2.py, tarjeta_real3.py, imm_oct.py, ipc_oct.py."
+    },
     {
       "id": "2026-11-30-mercado-pago-rinde-menos-que-inflacion-2026",
       "titulo": "La plata que rinde en Mercado Pago perdió 6% contra la inflación en lo que va de 2026",
