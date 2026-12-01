@@ -10610,6 +10610,20 @@
       "tema": "candidatas de la corrida de La economía de la IA del 01/12/2026 07:00, no probadas porque pasó la primera (Fed de Dallas, carreras expuestas): Carollo, Crane, Garcia Molina y Nichols, \"Artificial Intelligence and the U.S. Economy: Current Evidence\", FEDS 2026-074 (12/11/2026; efectos chicos en productividad y empleo); Ahn y Carollo, \"Artificial Intelligence and Labor Market Reallocation\" (Board/FRBSF, 17/11/2026; caen las tasas de conseguir y cambiar de empleo de los más expuestos) con flujos OEDE; Fed de Cleveland, Economic Commentary 2026-26 \"Job Finding and Unemployment in the Age of AI\" (09/11/2026); Baslandze y otros, NBER w34984 (encuesta a 750 ejecutivos; ángulo cercano a la nota del 03/11); UdeSA, Cátedra Forteza, \"Una estrategia de competitividad en IA para la Argentina\" (Katz; 36.115 especialistas hoy, 160.181 en 2030 y US$17.714 M = proyecciones, no ancla); CAF/IIEP-UBA avisos con IA (3,1%; original en scioteca sigue bloqueado).",
       "angulo": "Registro de candidatas de la corrida (rastreo: NBER, Reserva Federal (Board, Dallas, Cleveland, San Francisco), Oficina del Censo de EE.UU., UCLA, Banco Mundial, CAF, IIEP-UBA, UdeSA, DIU-Ministerio de Capital Humano, UNLP, UBA).",
       "motivo_descarte": "no probadas: pasó la primera candidata"
+    },
+    {
+      "fecha": "2026-12-01",
+      "estado": "en_cola",
+      "id": "2026-12-01-fondo-despidos-fal-pami-asignaciones-jubilaciones",
+      "tema": "fondo para despidos (FAL) en vigencia desde el 01/12/2026 (las ocho portadas: infobae, La Nación, Clarín, ámbito, iProfesional, Cronista, TN, Página12 'reduce los recursos que financian las jubilaciones') / de dónde sale la plata: RG ARCA 5907/2026 anexo + Decreto 408/2026 art. 24 + CLEISS",
+      "angulo": "ángulo nuevo frente a la nota del 24/09/2026 (cuánto de la indemnización cubre): el reparto del descuento entre los cuatro destinos. De los 2,5 puntos de una pyme, 1,50 salen de jubilaciones (60%), 0,65 de asignaciones familiares (26%), 0,22 del PAMI (8,8%) y 0,13 del Fondo Nacional de Empleo (5,2%): 40% no sale de jubilaciones. Estimación CEPA del primer año ($4,3 billones) repartida: ~$1,7 billones fuera de las jubilaciones. Ojo: la nota del 24/09 quedó con datos viejos (arranque 01/11 y carencia de seis meses; ahora 01/12 y doce meses, Decreto 1228/2026): candidata a ACTUALIZAR."
+    },
+    {
+      "fecha": "2026-12-01",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redacción del 01/12/2026 12:00 (pasó la primera candidata probada: FAL, de dónde sale la plata). Portadas: las ocho con _privado/portadas8.py. agenda.py: hoy sin publicaciones INDEC/BCRA; HOY NO HAY NOTA DE EMPRESAS. build_empresas: 1 hecho CNV nuevo.",
+      "angulo": "Lista: (1) FAL en vigencia [8 portadas]: ELEGIDA, APTA. (2) tarifas de luz y gas de diciembre y bonificación extraordinaria de 25% para usuarios con subsidio, Res. SE 327/2026 [infobae, Clarín, ámbito, TN, Página12, Cronista]: no probada; retomable con los cuadros del ENRE. (3) jubilación mínima, bono y aguinaldo de diciembre [infobae, ámbito, Cronista, TN]: molde agotado. (4) riesgo país arriba de 1.000 y dólar en máximo [todas]: cubierto el 30/11 (dólar contra el techo de la banda). (5) liquidación del agro US$1.976 M en noviembre [infobae, La Nación, Clarín, ámbito, TN]: no le cambia nada al lector común. (6) EMPRESAS Telecom toma el control de Telefónica [infobae, La Nación]: cubierto el 10/10 y el 14/10 sin ángulo nuevo. (7) EMPRESAS Banco de Valores vende su participación en Valores AFI, fusiones de Pluspetrol y 360 Energy Solar, recompras de Macro, BYMA y Loma Negra (CNV 27-30/11): no pasan el filtro (A), no le cambian nada al lector común; motivo del cupo de empresas. (8) industria -1,9% en octubre según la UIA [infobae, ámbito, iProfesional]: el IPI del INDEC sale el 09/12. (9) transporte +4,2% [ámbito]: molde agotado. (10) ANSES paga 838.000 asignaciones familiares menos que hace tres años [iProfesional]: retomable. (11) Ingresos Brutos y saldos a favor [Cronista]: sin documento leído."
     }
   ]
 }

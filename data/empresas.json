@@ -1,11 +1,20 @@
 {
-  "generado": "2026-11-30T21:00",
+  "generado": "2026-12-01T12:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3598015",
+      "fuente": "CNV",
+      "fecha": "2026-12-01T10:04",
+      "entidad": "A3 MERCADOS S.A",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - 01.12.2026 - INFORME DIARIO PROGRAMA RECOMPRA DE ACCIONES PROPIAS",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/F88B6011-0344-429E-8811-BB21C3AFDE37"
+    },
     {
       "id": "cnv-3597857",
       "fuente": "CNV",
@@ -1707,6 +1716,7 @@
     "sec-0001104659-26-132522": "2026-11-27",
     "sec-0001104659-26-132784": "2026-11-30",
     "sec-0001104659-26-132861": "2026-11-30",
+    "sec-0001104659-26-133118": "2026-12-01",
     "sec-0001114700-26-000085": "2026-11-16",
     "sec-0001114700-26-000087": "2026-11-24",
     "sec-0001193125-26-452609": "2026-11-09",
@@ -1723,6 +1733,7 @@
     "sec-0001193125-26-476775": "2026-11-25",
     "sec-0001193125-26-478694": "2026-11-25",
     "sec-0001193125-26-480828": "2026-11-30",
+    "sec-0001193125-26-482854": "2026-12-01",
     "sec-0001292814-26-005114": "2026-11-02",
     "sec-0001292814-26-005118": "2026-11-02",
     "sec-0001292814-26-005120": "2026-11-02",

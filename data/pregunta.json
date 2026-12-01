@@ -1,14 +1,14 @@
 {
- "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
- "fecha": "2026-11-30",
- "pregunta": "Con los datos del INDEC del segundo trimestre de 2026, el 73,0% de las personas que trabajan gana menos que la canasta de pobreza de una familia de cuatro. Pero solo el 23,5% de los que trabajan vive en un hogar pobre. ¿Por qué las dos cifras son tan distintas?",
- "opciones": [
-  "Porque la pobreza se mide con todo lo que entra al hogar y con la canasta del hogar real, no con el sueldo de una sola persona contra la canasta de cuatro.",
-  "Porque el 23,5% deja afuera a los trabajadores informales, que son los que menos ganan.",
-  "Porque una de las cifras es de 2024 y la otra de 2026, y en el medio bajó la pobreza."
- ],
- "correcta": 0,
- "explicacion": "Las dos cifras salen de la misma encuesta y del mismo trimestre, y las dos incluyen a los trabajadores informales. La diferencia está en la vara. El 73,0% compara el ingreso de cada trabajador, solo, con lo que necesita una familia de dos adultos y dos chicos. La pobreza, en cambio, suma todos los ingresos del hogar (otros sueldos, jubilaciones, asignaciones) y los compara con la canasta de las personas que viven ahí de verdad. Un sueldo que no alcanza para cuatro puede alcanzar para dos, o sumarse a otro. Por eso, antes de comparar dos porcentajes de pobreza, conviene preguntar: ¿ingreso de quién, contra la canasta de quién?",
- "nota": "articulos/2026-11-29-trabajadores-pobres-uno-de-cada-cuatro.html",
- "leccion": ""
+  "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
+  "fecha": "2026-12-01",
+  "pregunta": "Una deuda de $100.000 en la tarjeta, financiada mes a mes de noviembre de 2025 a octubre de 2026, llegó a $228.459 (subió 128,5%). En esos doce meses los precios subieron 33,1%. ¿Cuánto creció la deuda descontada la inflación?",
+  "opciones": [
+    "71,6%: se divide la deuda final por lo que subieron los precios (2,28459 / 1,331) y se le resta 1.",
+    "95,4%: se le resta a la suba de la deuda la suba de los precios (128,5% − 33,1%).",
+    "128,5%: la inflación no cambia lo que se debe en pesos."
+  ],
+  "correcta": 0,
+  "explicacion": "Descontar la inflación es preguntarse cuántas cosas se pueden comprar con la deuda, no cuántos pesos son. Los $228.459 de octubre de 2026 compran lo mismo que $171.600 de noviembre de 2025, porque lo que costaba $100.000 pasó a costar $133.100. Por eso se divide: 2,28459 / 1,331 = 1,716, o sea 71,6% más. Restar los porcentajes (128,5 − 33,1) da 95,4% y exagera el resultado: el atajo solo funciona cuando las dos subas son chicas. Y la cuenta sigue siendo dura: en 2019 el mismo cálculo daba 31,1%.",
+  "nota": "articulos/2026-11-30-tarjeta-deuda-costo-real-doble-2019.html",
+  "leccion": ""
 }
