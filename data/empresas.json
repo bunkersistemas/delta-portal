@@ -1,11 +1,38 @@
 {
-  "generado": "2026-11-30T17:00",
+  "generado": "2026-11-30T21:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3597857",
+      "fuente": "CNV",
+      "fecha": "2026-11-30T18:35",
+      "entidad": "BANCO MACRO SA",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/3367A915-511C-45F6-8E07-A1C605978B19"
+    },
+    {
+      "id": "cnv-3597831",
+      "fuente": "CNV",
+      "fecha": "2026-11-30T17:55",
+      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS.",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/55255AC3-ED3E-4A0E-859F-AC79A7997811"
+    },
+    {
+      "id": "cnv-3597787",
+      "fuente": "CNV",
+      "fecha": "2026-11-30T17:18",
+      "entidad": "BANCO DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - VENTA DE LA PARTICIPACIÓN EN VALORES ADMINISTRADORA DE FONDOS DE INVERSIÓN Y FIDEICOMISOS S.A.",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/8C9F1CFC-D60F-455F-AC97-5DDD7786552D"
+    },
     {
       "id": "cnv-3597736",
       "fuente": "CNV",
@@ -1678,6 +1705,8 @@
     "sec-0001104659-26-132171": "2026-11-25",
     "sec-0001104659-26-132187": "2026-11-27",
     "sec-0001104659-26-132522": "2026-11-27",
+    "sec-0001104659-26-132784": "2026-11-30",
+    "sec-0001104659-26-132861": "2026-11-30",
     "sec-0001114700-26-000085": "2026-11-16",
     "sec-0001114700-26-000087": "2026-11-24",
     "sec-0001193125-26-452609": "2026-11-09",

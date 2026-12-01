@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-11-30T17:16:51-03:00",
+    "actualizado": "2026-11-30T21:10:53-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -5798,20 +5798,23 @@
     },
     {
       "id": "2026-10-24-dolar-seis-subas-techo-banda-mas-lejos",
-      "titulo": "Al dólar le falta 27,2% para tocar el techo de la banda: más que hace un mes, pese a seis subas seguidas",
-      "bajada": "El dólar mayorista subió seis días seguidos y aun así está más lejos del techo de la banda que hace un mes: le falta 27,2% para tocarlo, contra 25,9% el 24 de septiembre. Cerró el 23 de octubre en $1.528,26, a 49 centavos de su máximo del año. Pero el techo del BCRA, que sube con la inflación, avanzó más. En noviembre sube otro 1,9%.",
+      "titulo": "En noviembre el dólar subió más del doble que el techo de la banda: le falta 23,7%",
+      "bajada": "De julio a octubre, el techo de la banda del BCRA se alejó del dólar. En noviembre pasó lo contrario: el dólar mayorista subió 4,6%, la mayor suba mensual desde junio, y el techo, 2,0%. Por eso la distancia para tocarlo se achicó de 26,9% a 23,7%. El 25 de noviembre, cuando pasó por primera vez los $1.600, llegó a estar a 23,3%, lo más cerca desde fines de julio. En diciembre el techo sube 2,2%: si el dólar sube menos, la distancia vuelve a crecer.",
       "titulo_busqueda": "¿Cuánto le falta al dólar para llegar al techo de la banda?",
       "seccion": "MERCADOS",
       "formato": "Anatomía de un dato",
-      "numero": "27,2%",
-      "numero_label": "lo que tendría que subir el dólar mayorista para tocar el techo de la banda cambiaria del BCRA",
+      "numero": "23,7%",
+      "numero_label": "lo que tendría que subir el dólar mayorista para tocar el techo de la banda cambiaria del BCRA, 30 de noviembre de 2026",
       "fecha": "2026-10-24",
       "hora": "06:30",
       "archivo": "articulos/2026-10-24-dolar-seis-subas-techo-banda-mas-lejos.html",
       "verificacion": "verificada",
       "fuentes": 6,
       "lectura": "30 seg → 5 min",
-      "numero_fuente": "lo que tendría que subir el dólar mayorista ($1.528,2630, Com. A 3500, 23/10/2026) para tocar el techo de la banda cambiaria del BCRA ($1.943,56 ese día); 24/09/2026: 25,86%. Techo recalculado con el IPC INDEC (30/09 $1.919,40 x 1,017^(23/31) = $1.943,56). Contraste BNA divisa venta $1.529,50 (27,07%)"
+      "numero_fuente": "BCRA serie completa bandas: techo 30/11/2026 $1.989,12 (30/10 1.950,97; 31/12 2.032,88); Com. A 3500 30/11 $1.608,4695 (30/10 1.537,3487; 25/11 1.608,6204, primer cierre >1.600 desde 2002, previo 1.592,0227 el 24/11) -> 23,665%; 30/10 26,90%; 25/11 23,27% (menor desde 29/07 23,13%); 30/11 menor desde 07/08 23,64% salvo 25/11. Nov dolar +4,63% (+$71,12), mayor desde jun-26 5,16%; techo +1,96% (+$38,15). Recalculo techo: 1.919,40 x 1,017 x 1,019 = 1.989,12; x 1,022 (IPC oct INDEC) = 2.032,88. Contraste BNA divisa venta $1.610 -> 23,55%. API BCRA v4 var 5 y 1188 iguales. Scripts _privado/banda_nov*.py",
+      "publicada_original": "2026-10-24",
+      "actualizaciones": 1,
+      "actualizada": "2026-11-30"
     },
     {
       "id": "2026-10-24-billete-200-diez-anos-cuanto-vale-hoy",

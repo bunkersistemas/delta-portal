@@ -10562,6 +10562,22 @@
       "seccion": "MERCADOS",
       "tema": "¿cuánto rinde la plata en Mercado Pago contra la inflación? (modo reserva, RETOMADA: frenada el 24/10/2026 por falta de fuente oficial de los rendimientos; Com. A 8497 rige desde el 01/11) / Mercado Fondo clase A 31/12/2025-30/10/2026 +18,4% contra IPC +26,3% = -6,3% real ($1M -> $1.183.746, faltan $79.515); 0 de 175 fondos de dinero en pesos le ganaron (máx 22,1%, promedio 18,5%); plazo fijo personas renovado +19,5% (-5,4%); 2025 +1,1% real; 12 meses -9,5%",
       "angulo": "Cruce propio del balance auditado de Mercado Fondo ante la CNV (cuotaparte al 31/12/2025) con la planilla diaria de la CAFCI, el IPC del INDEC y la tasa de plazo fijo de personas del BCRA; contraste con el 18,5% anual que informa Mercado Pago. Distinto de la nota de FCI del 23/07 (industria), del plazo fijo contra la inflación del 24/09 y de la garantía de los depósitos del 30/10. Retomable con el cierre de 2026 (IPC de diciembre, enero de 2027)."
+    },
+    {
+      "tema": "ACTUALIZACIÓN con el mismo id de la nota del 24/10/2026 sobre cuánto le falta al dólar para tocar el techo de la banda (tema del día: infobae \"El dólar subió 5% en noviembre y duplicó a la inflación proyectada\", Página12 \"El dólar subió el doble que la inflación\", La Nación y infobae riesgo país y compras del BCRA, Cronista \"dólar y Brasil\") / A3500 30/11/2026 $1.608,47 contra techo $1.989,12 = 23,7% (30/10 26,9%); noviembre dólar +4,6% (mayor desde junio, 5,2%) contra techo +2,0%; 25/11 primer cierre arriba de $1.600 desde 2002 y 23,3%, menor desde 29/07; diciembre techo +2,2% (IPC octubre) a $2.032,88",
+      "angulo": "La nota original (27,2%, \"más lejos pese a seis subas\") quedó desactualizada: en noviembre la distancia se achicó por segunda vez en el año (junio y noviembre). Camino estadística oficial recalculada (planilla de bandas + com3500 + recálculo del techo con IPC INDEC) con contraste BNA divisa $1.610 (23,55%). No afirmado: por qué subió el dólar. Retomable con el cierre de diciembre (techo $2.032,88).",
+      "fecha": "2026-11-30",
+      "estado": "en_cola",
+      "id": "2026-10-24-dolar-seis-subas-techo-banda-mas-lejos",
+      "archivo": "cola/2026-10-24-dolar-seis-subas-techo-banda-mas-lejos.html"
+    },
+    {
+      "tema": "descartes de la corrida de redacción del 30/11/2026 21:00 (pasó la primera candidata probada: actualización del dólar contra el techo de la banda). Portadas: infobae, La Nación, ámbito, iProfesional, Cronista y Página12 con WebFetch (Clarín y TN bloqueados). agenda.py: hoy dotación APN (INDEC, ya evaluada); ya hay nota de EMPRESAS hoy (Argentina LNG). build_empresas: 3 hechos CNV nuevos.",
+      "angulo": "Lista: (1) DÓLAR +4,6% EN NOVIEMBRE / TECHO DE LA BANDA [infobae, Página12, ámbito, La Nación, Cronista]: ELEGIDA como ACTUALIZACIÓN de la nota del 24/10 (el dato cambió de sentido). (2) patentamientos de autos de noviembre +9,3% y motos +36% [infobae, ámbito, Cronista, Página12]: ACARA, cámara privada; motos por auto publicada 08/11; no le cambia nada al lector común (filtro A). (3) morosidad de casas de electrodomésticos 51,3% [iProfesional]: informe BCRA de prestamistas no bancarios ya publicado (\"pedir prestado fuera del banco cuesta el doble\"), sin serie cruda. (4) alquileres que ajustan en diciembre [La Nación]: ICL publicada 01/11; molde agotado. (5) recaudación de noviembre, IVA 13 meses en baja [ámbito]: ARCA publica el 01/12; retomable. (6) inversión -8% en octubre [infobae, Página12]: índice privado sin serie oficial. (7) crédito bancario al agro +54% [La Nación]: filtro A. (8) asignaciones familiares 838.000 menos [iProfesional]: evaluada 17:00. (9) aumentos de diciembre, FAL, Sellos, bonificación de gas, BCRA compras, riesgo país, Argentina LNG: evaluados o publicados hoy. (10) EMPRESAS: recompras de Macro y BYMA, venta de la participación de Banco de Valores en su administradora de FCI: sin cifra que le llegue al lector.",
+      "fecha": "2026-11-30",
+      "estado": "descartada",
+      "articulo_id": "",
+      "motivo_descarte": "no probadas: pasó la primera candidata"
     }
   ]
 }
