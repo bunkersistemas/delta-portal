@@ -1,11 +1,20 @@
 {
-  "generado": "2026-12-02T12:00",
+  "generado": "2026-12-02T17:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3599163",
+      "fuente": "CNV",
+      "fecha": "2026-12-02T14:30",
+      "entidad": "LONGVIE",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - ACUERDO DE DISTRIBUCIÓN CON COMTRADE DISTRIBUTION",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/861D9C44-00CA-46D1-9695-C1947FA8DE83"
+    },
     {
       "id": "cnv-3598831",
       "fuente": "CNV",

@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-02T12:11:55-03:00",
+    "actualizado": "2026-12-02T17:16:57-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-02-patentar-moto-barata-registro-mas-caro",
+      "titulo": "Patentar una moto barata ahora cuesta más en el registro, aunque se haga por internet",
+      "bajada": "La resolución que abarató 20% los trámites digitales del registro automotor desde el 2 de diciembre también subió el mínimo que cobra un registro por inscribir una moto 0 km: de 21 a 30 módulos, 43% más. Para una moto que vale menos de unos $2,2 millones, como una Gilera Smash, las tres vías para inscribirla quedaron más caras, incluida la digital.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Antes/Después",
+      "numero": "+43%",
+      "numero_label": "suba del mínimo que cobra un registro del automotor por inscribir una moto 0 km, de 21 a 30 módulos, desde el 2 de diciembre de 2026",
+      "fecha": "2026-12-02",
+      "hora": "18:30",
+      "archivo": "articulos/2026-12-02-patentar-moto-barata-registro-mas-caro.html",
+      "verificacion": "verificada",
+      "fuentes": 7,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "Res. MJ 586/2026 (BO 02/12/2026) anexo II 1A: mínimo 30 MRPA; Res. MJ 412/2026 (BO 31/08/2026) anexo II 1A y anexo DNRPA aranceles motovehículos 01/09/2026: mínimo 21 MRPA; 30/21 = 1,4286. Contraste: tabla de valuación DNRPA 01/12/2026 (Gilera Smash $1.423.000, 1.076 modelos de moto con valor 0 km, 267 bajo 3.000 MRPA con MRPA $1.040)."
+    },
     {
       "id": "2026-12-02-dolar-record-pesos-abarato-14-por-ciento",
       "titulo": "El dólar toca récords en pesos, pero en diez meses se abarató 14% descontada la inflación",
