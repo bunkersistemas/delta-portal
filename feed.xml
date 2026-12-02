@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 21:29:00 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:20:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>Antes de ser banco, Mercado Pago ponía en los bancos 87 de cada 100 pesos de su fondo</title>
+      <link>https://coninteres.com/articulos/2026-12-02-mercado-pago-fondo-87-por-ciento-en-bancos.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-02-mercado-pago-fondo-87-por-ciento-en-bancos.html</guid>
+      <pubDate>Wed, 02 Dec 2026 08:30:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>EMPRESAS</category>
+      <description>Mercado Pago acaba de obtener la licencia para ser banco, pero la plata que rinde en su billetera ya estaba, en buena parte, depositada en bancos. Al 31 de diciembre de 2025, Mercado Fondo, el fondo donde rinde ese saldo, tenía 87,1% de lo invertido en plazos fijos y cuentas remuneradas de 15 bancos, según su balance auditado ante la CNV. El que más recibía era el Banco Nación: $1,23 billones. Hoy el fondo tiene $9,36 billones.</description>
+      <ci:numero>87,1%</ci:numero>
+      <ci:numeroEtiqueta>de lo invertido por Mercado Fondo, el fondo donde rinde el saldo de Mercado Pago, estaba en plazos fijos y cuentas de 15 bancos al 31/12/2025</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-02-mercado-pago-fondo-87-por-ciento-en-bancos.png" length="63493" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-02-mercado-pago-fondo-87-por-ciento-en-bancos.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>Un decreto quitó 810.000 asignaciones por hijo en un mes y la cifra nunca se recuperó</title>
       <link>https://coninteres.com/articulos/2026-12-01-asignacion-por-hijo-tope-decreto-810000.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>aumento que haría falta en octubre de 2026 para que el básico docente universitario compre lo mismo que en noviembre de 2023, como ordena la ley 27.795</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-09-27-cuanto-cobra-docente-universitario-ley-financiamiento.png" length="72290" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-09-27-cuanto-cobra-docente-universitario-ley-financiamiento.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>Los sectores de EE.UU. que más adoptaron IA no le compraron menos servicios al resto del mundo, según el Banco Mundial, y la Argentina le vendió 15% más en 2025</title>
-      <link>https://coninteres.com/articulos/2026-11-24-ia-servicios-eeuu-banco-mundial-exportaciones.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-11-24-ia-servicios-eeuu-banco-mundial-exportaciones.html</guid>
-      <pubDate>Tue, 24 Nov 2026 04:30:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>IA</category>
-      <description>Dos economistas del Banco Mundial siguieron el comercio de servicios de Estados Unidos con 78 países y regiones entre 2011 y 2024: los sectores donde más creció el uso de inteligencia artificial exportaron más y no compraron menos afuera. Las cifras argentinas van en esa dirección: en 2025 el país le vendió a Estados Unidos US$5.540 millones en servicios, 15% más que en 2024, según el INDEC; el registro de Estados Unidos marca 11,6%. La advertencia viene de otro estudio, todavía preliminar: después de ChatGPT, los contratos con trabajadores de países en desarrollo en una plataforma de trabajo a distancia cayeron 34%.</description>
-      <ci:numero>15%</ci:numero>
-      <ci:numeroEtiqueta>suba de las exportaciones argentinas de servicios a Estados Unidos en 2025, a US$5.540 millones, según el INDEC</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-11-24-ia-servicios-eeuu-banco-mundial-exportaciones.png" length="76330" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-11-24-ia-servicios-eeuu-banco-mundial-exportaciones.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>
