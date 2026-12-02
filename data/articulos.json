@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-02T17:16:57-03:00",
+    "actualizado": "2026-12-02T19:55:40-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-02-canasta-pobreza-sube-mas-que-sueldo-en-blanco",
+      "titulo": "La canasta que define la pobreza sube más que el sueldo en blanco desde enero",
+      "bajada": "Desde enero, la canasta básica total del INDEC, la que marca la línea de pobreza, sube más que el sueldo en blanco todos los meses. En septiembre costaba 38,7% más que un año antes; el sueldo registrado había subido 31,2%. Una familia de cuatro que en septiembre de 2025 estaba justo en la línea y cuyo ingreso subió como el sueldo registrado quedó, un año después, $88.987 por debajo. La UCA estimó que la pobreza llegó a 43,4% en el tercer trimestre de 2026: los datos oficiales no miden lo mismo, pero muestran por qué la cuenta empeoró.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "38,7%",
+      "numero_label": "cuánto subió en un año la canasta básica total del INDEC, la línea de pobreza, de septiembre de 2025 a septiembre de 2026",
+      "fecha": "2026-12-02",
+      "hora": "19:30",
+      "archivo": "articulos/2026-12-02-canasta-pobreza-sube-mas-que-sueldo-en-blanco.html",
+      "verificacion": "verificada",
+      "fuentes": 6,
+      "lectura": "30 seg → 5 min",
+      "numero_fuente": "INDEC serie_cba_cbt.xls: CBT adulto equivalente sep-26 $528.318,67 / sep-25 $380.858,27 = 1,3872 (38,7%, hoja Variaciones); informe técnico canastas oct-26 (12/11/2026) cuadro 2. Índice de salarios sep-26 (13/11/2026): registrado 31,2% (9.647,40/7.355,64), total 34,3%. IPC nacional sep-26 33,4% (12.514,1508/9.384,0922). Contraste: IDECBA ir_2026_2054 LP hogar 1 ago-26 $1.651.798 vs ago-25 $1.229.444 (+34,4%) contra CBT INDEC ago +38,3%; RIPTE sep-26 $2.022.244,09 vs $1.551.831,75 (+30,3%). Hogar 2 INDEC: $1.176.852,05 -> $1.632.504,69; x1,31157 = $1.543.517,97, falta $88.986,72."
+    },
     {
       "id": "2026-12-02-patentar-moto-barata-registro-mas-caro",
       "titulo": "Patentar una moto barata ahora cuesta más en el registro, aunque se haga por internet",

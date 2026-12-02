@@ -10715,6 +10715,20 @@
       "tema": "descartes de la corrida de redacción del 02/12/2026 17:00 (pasó la primera candidata probada: aranceles del registro automotor y motos 0 km). Portadas: infobae, La Nación, ámbito, iProfesional, Cronista y Página12 con WebFetch (Clarín y TN bloqueados). agenda.py: hoy SIES INDEC; nota de EMPRESAS ya publicada hoy (Mercado Pago). build_empresas: 1 hecho CNV nuevo (Longvie, acuerdo de distribución, sin cifras).",
       "angulo": "Lista: (1) REGISTRO AUTOMOTOR Res. 586/2026 [Cronista; BO de hoy]: ELEGIDA, APTA. (2) RIGI, Caputo \"82% de la inversión ejecutada es compra local\" y UIA [infobae x2, La Nación, Cronista x3, ámbito, Página12]: filtro B, la cifra es del discurso, sin documento oficial; nota del 16/11 sobre proveedores. (3) mora de las familias bajó en octubre [infobae; Página12 \"mora en alza\"]: estimación de Econviews/Analytica, el dato oficial del BCRA sale el 18/12; retomable ese día. (4) Aerolíneas, 4 de cada 10 vuelos con demora [La Nación]: dato de la consultora Adventus, ranking de ANAC no disponible. (5) \"Ley EE.UU.\" al Senado, Mensaje 319/2026 [Cronista, ámbito]: filtro A, sin efecto directo en precios al consumidor descripto. (6) aguinaldo [ámbito x2, iProfesional]: molde, sin aporte. (7) jubilaciones de diciembre Res. 327 [Cronista]: molde agotado. (8) riesgo país ~1.000 y dólar [infobae, La Nación, Página12]: cubierto (09/11, hoy 13:30). (9) Mercado Pago banco: publicada hoy. (10) recaudación de noviembre: cubierta 01/12. (11) BID US$6.000 M: filtro A. (12) EMPRESAS CNV 30/11-02/12: cupo cubierto hoy.",
       "motivo_descarte": "no probadas: pasó la primera candidata"
+    },
+    {
+      "fecha": "2026-12-02",
+      "estado": "en_cola",
+      "id": "2026-12-02-canasta-pobreza-sube-mas-que-sueldo-en-blanco",
+      "tema": "canasta básica total contra el sueldo registrado y el IPC (pregunta de plata detrás de la pobreza de la UCA, 43,4% en el 3T-2026: La Nación, infobae, ámbito, Cronista 02/12/2026)",
+      "angulo": "INDEC CBT adulto equivalente sep-26 $528.318,67, +38,7% interanual, contra índice de salarios registrado +31,2%, total +34,3% e IPC +33,4%; la CBT supera al sueldo registrado en variación interanual todos los meses desde ene-26 (dic-25 27,7 vs 28,8); un sueldo registrado compra 5,5% menos canastas que en sep-25; hogar 2 a $88.987 de la línea. Contraste IDECBA LP ago-26 +34,4% y RIPTE sep-26 +30,3%."
+    },
+    {
+      "fecha": "2026-12-02",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redacción del 02/12/2026 19:30 (pasó la primera candidata probada: canasta de pobreza contra el sueldo registrado, con la pobreza de la UCA como tema del día). Portadas: infobae, La Nación, ámbito, iProfesional, Cronista y Página12 con WebFetch (Clarín y TN bloqueados). agenda.py: SIES INDEC hoy; nota de EMPRESAS ya publicada hoy (Mercado Pago). build_empresas: 2 hechos CNV nuevos.",
+      "angulo": "Lista: (1) POBREZA UCA 43,4% en el 3T [La Nación, infobae, ámbito, Cronista]: ELEGIDA, APTA, con ancla oficial (CBT INDEC contra salarios); la cifra de la UCA solo se cita atribuida. (2) mora de las familias bajó en octubre [infobae, ámbito; Página12 'mora en alza']: estimación privada, el BCRA publica el 18/12. (3) RIGI y UIA, proveedores locales [infobae, La Nación, ámbito, Cronista]: filtro A. (4) 'Ley EE.UU.' al Congreso [iProfesional, Cronista]: filtro A. (5) Nissan deja de operar en la Argentina [iProfesional]: un portal, filtro A. (6) Brasil PBI -0,4% en el 3T [ámbito, iProfesional]: filtro A. (7) medicamentos, desaparece el troquel el 01/01 [Cronista]: filtro B, ya descartada el 01/12. (8) aranceles del registro automotor [Cronista]: publicada hoy 18:30. (9) jubilaciones de diciembre Res. 327 [Cronista]: molde agotado. (10) salario pretendido +6,38% (Bumeran) [La Nación]: fuente privada de un solo portal. (11) aguinaldo [ámbito]: molde, sin aporte. (12) EMPRESAS CNV 30/11-02/12 (recompras de Macro, BYMA, Loma Negra, Transener; Longvie distribución; Banco de Valores; Domec; Rombo; Reba; Tango Energy; Fiplasto): cupo ya cubierto hoy (Mercado Pago)."
     }
   ]
 }
