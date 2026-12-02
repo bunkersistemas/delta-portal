@@ -10652,6 +10652,23 @@
       "id": "",
       "tema": "descartes de la corrida de redacción del 01/12/2026 21:00 (pasó la primera candidata probada: recaudación de noviembre como ACTUALIZACIÓN de la nota del 10/11). Portadas: las ocho con _privado/portadas8.py. agenda.py: hoy sin publicaciones INDEC/BCRA; HOY NO HAY NOTA DE EMPRESAS. build_empresas: 6 hechos CNV nuevos.",
       "angulo": "Lista: (1) RECAUDACIÓN DE NOVIEMBRE [8 portadas]: ELEGIDA, APTA, como actualización (diciembre necesita 44,8%). (2) Mercado Pago obtuvo la licencia de banco [La Nación, Clarín, infobae, iProfesional, TN]: opera en 9-12 meses; seguro de depósitos publicado 30/10 y rendimiento 30/11, sin dato nuevo para el lector hoy. (3) impuesto a los combustibles +47,9% en noviembre (informe de recaudación): posible ángulo por litro con ventas de la SE, pero el monto por litro no figura en documento oficial (descartes 25/09, 01/10, 30/11); retomable como estimación con dos fuentes. (4) BID US$6.000 M para 2027 [infobae, LN, Clarín, ámbito, iProfesional, Cronista, TN]: no le cambia nada al lector común (A). (5) industria -1,9% en octubre según la UIA: IPI del INDEC el 09/12. (6) dólar en $1.640 y riesgo país: cubierto 30/11. (7) gas de diciembre: molde tarifa ya usado hoy por la luz. (8) alquileres, 70% de inquilinos recortó gastos [TN]: encuesta privada, un portal. (9) medicamentos: cambia el sistema de compra en farmacias el 01/01 [Clarín]: un portal, no probada; retomable. (10) depósitos privados récord [La Nación]: un portal. (11) EMPRESAS (cupo, hoy no hay nota de empresas): Camuzzi US$12 M en servicios para Vaca Muerta [infobae, LN] y RIGI de petrolera colombiana US$1.068 M [infobae, LN, iProfesional]: no le cambian nada al lector común (A); CNV del 01/12 (Domec aporte de capital, Transener recompra, Mariva judicial, YPF Energía Eléctrica renuncia, Reba ON privada, Central Dock Sud desafectación de reserva): sin cifra que le llegue al lector. La recaudación es EL tema del día y por eso le ganó al cupo."
+    },
+    {
+      "fecha": "2026-12-01",
+      "estado": "en_cola",
+      "id": "2026-12-01-asignacion-por-hijo-tope-decreto-810000",
+      "seccion": "ECONOMÍA",
+      "tema": "tope de ingresos de las asignaciones familiares (SUAF) y cuántos chicos cobran / Res. ANSES 328/2026 (BO 01/12/2026): tope por persona $3.342.813, grupo $6.685.626; DNU 194/2024 bajó el tope de $1.980.000 a $1.077.403 y en feb-2024 se pagaron 809.836 asignaciones por hijo menos a asalariados (BESS cuadro 6.2); sep-2026 2.687.970; tope en RIPTE 1,86 (sep-23), 4,09 (dic-23), 1,53 (mar-24), 1,56 (sep-26)",
+      "angulo": "Corrida de redacción del 01/12/2026 21:10 (MODO RESERVA, corrida 2 del turno), primera candidata probada: retomada de la lista del 01/12 12:00 ('ANSES paga 838.000 asignaciones familiares menos que hace tres años' [iProfesional]). Ángulo propio: el tope como palanca (Decreto 101/2023 +2,2 M en mar-23; DNU 194/2024 -810.000 en feb-24), cruce con RIPTE y contraste con el gasto de Presupuesto Abierto. Distinto de las notas del 03/09 (brecha AUH/SUAF), 23/10 (valor real desde 2016, tope del tramo 1 en canastas) y 01/12 (FAL). Retomable: BESS de diciembre (dato de oct-dic 2026).",
+      "archivo": "cola/2026-12-01-asignacion-por-hijo-tope-decreto-810000.html"
+    },
+    {
+      "fecha": "2026-12-01",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redacción del 01/12/2026 21:10 (MODO RESERVA, corrida 2 del turno; pasó la primera candidata probada: tope de las asignaciones familiares y el DNU 194/2024). No se barrieron portadas (modo reserva). agenda.py: hoy sin publicaciones INDEC/BCRA; HOY NO HAY NOTA DE EMPRESAS.",
+      "angulo": "Lista (retomables de hoy y datos oficiales del mes): (1) ASIGNACIONES FAMILIARES, tope y beneficiarios (BESS + Res. ANSES 328/2026 del BO de hoy): ELEGIDA, APTA. (2) medicamentos, nuevo sistema de dispensa en farmacias (Res. MS 638/2026, plazo de 180 días): sin cuenta de plata para el lector (filtro B). (3) 17,5% de los mayores de 65 trabaja [infobae]: no probada; retomable con microdatos EPH. (4) impuesto a los combustibles por litro: sigue sin monto por litro en documento oficial. (5) gas de diciembre: molde tarifa ya usado hoy por la luz. (6) EMPRESAS (cupo, hoy no hay nota de empresas): CNV 01/12 (Domec aporte de capital, Transener recompra, Mariva judicial, YPF Energía Eléctrica renuncia, Reba ON privada, Central Dock Sud reserva, BYMA y Macro recompras): sin cifra que le llegue al lector común (filtro A); la asignación por hijo le toca a 2,7 millones de chicos y a sus familias.",
+      "motivo_descarte": "no probadas: pasó la primera candidata"
     }
   ]
 }
