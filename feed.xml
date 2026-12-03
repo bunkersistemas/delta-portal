@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 19:55:00 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:18:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>Hay 27% más jubilados trabajando en blanco que en 2023, y esos aportes no les suben el haber</title>
+      <link>https://coninteres.com/articulos/2026-12-02-jubilados-trabajan-en-blanco-27-por-ciento-mas.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-02-jubilados-trabajan-en-blanco-27-por-ciento-mas.html</guid>
+      <pubDate>Wed, 02 Dec 2026 22:00:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>El sistema previsional tiene menos aportantes que hace tres años, pero más jubilados entre ellos. En marzo de 2026, 435.629 jubilados aportaban porque tenían un trabajo registrado: 27,1% más que en marzo de 2023, mientras el total de aportantes bajaba 2,5%. La ley manda esos aportes al Fondo Nacional de Empleo y dice que no dan derecho a mejorar la jubilación. La encuesta de hogares del INDEC cuenta lo mismo desde otro lado: casi uno de cada cinco jubilados y pensionados trabaja, y a más de la mitad de ellos el trabajo le deja más plata que el haber.</description>
+      <ci:numero>27,1%</ci:numero>
+      <ci:numeroEtiqueta>cuánto aumentaron los jubilados que aportan al sistema previsional porque trabajan en blanco, de marzo de 2023 a marzo de 2026</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-02-jubilados-trabajan-en-blanco-27-por-ciento-mas.png" length="63641" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-02-jubilados-trabajan-en-blanco-27-por-ciento-mas.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>La canasta que define la pobreza sube más que el sueldo en blanco desde enero</title>
       <link>https://coninteres.com/articulos/2026-12-02-canasta-pobreza-sube-mas-que-sueldo-en-blanco.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>cobertura mensual por celiaquía que deben pagar obras sociales, prepagas y PAMI desde el 26/10/2026</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-10-11-celiaquia-cobertura-obra-social-pami-monto.png" length="79555" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-10-11-celiaquia-cobertura-obra-social-pami-monto.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>Un juez federal de primera instancia cobra $7.668.205 brutos por mes sin antigüedad, 2,8% más que hace un año descontada la inflación</title>
-      <link>https://coninteres.com/articulos/2026-10-06-cuanto-cobra-juez-federal-sueldo-inflacion.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-10-06-cuanto-cobra-juez-federal-sueldo-inflacion.html</guid>
-      <pubDate>Wed, 25 Nov 2026 04:30:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>Desde diciembre, cada aumento fue igual a la inflación de su mes y el sueldo quedó quieto en pesos de hoy, en $7,67 millones. Es lo que fija para octubre de 2026 la escala del Consejo de la Magistratura, con el aumento de 2,2% de la Acordada 37/2026: $7.668.205 antes de descuentos y sin antigüedad. En un año el sueldo subió 36,8% y los precios 33,1%.</description>
-      <ci:numero>$7.668.205</ci:numero>
-      <ci:numeroEtiqueta>sueldo bruto mensual de un juez federal de primera instancia sin antigüedad, octubre de 2026</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-10-06-cuanto-cobra-juez-federal-sueldo-inflacion.png" length="76333" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-10-06-cuanto-cobra-juez-federal-sueldo-inflacion.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>

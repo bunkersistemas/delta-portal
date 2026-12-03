@@ -10737,6 +10737,22 @@
       "tema": "descartes de la corrida de redacción del 02/12/2026 21:00 (SIN_TEMA: ninguna candidata nueva pasa el filtro 2b; la agenda del día ya la agotaron las corridas de 08:30, 13:30, 17:00 y 19:30). Portadas: infobae, La Nación, ámbito, iProfesional, Cronista y Página12 con WebFetch (Clarín y TN bloqueados). agenda.py: SIES INDEC hoy, cuentas por sectores mañana, REM el 04/12; nota de EMPRESAS ya publicada hoy (Mercado Pago). build_empresas: 0 hechos nuevos.",
       "angulo": "Lista: (1) riesgo país ~1.000 y bonos [infobae x2, La Nación, Cronista, ámbito, iProfesional, Página12]: cubierto 09/11 y hoy 13:30 (dólar), sin ángulo nuevo. (2) pobreza UCA 43,4% [infobae, La Nación, ámbito, Cronista]: publicada hoy 19:30 (canasta contra sueldo). (3) RIGI, UIA y proveedores locales [infobae, La Nación, ámbito, Cronista, iProfesional]: filtro A/B, ya descartada hoy. (4) mora de las familias en octubre [infobae, ámbito, Página12]: estimación privada; el BCRA publica el 18/12, retomable ese día. (5) Mercado Pago banco [infobae, La Nación, iProfesional, Página12]: publicada hoy. (6) récord de compra de dólares en noviembre por home banking [Cronista]: sin dato oficial de noviembre (el BCRA publica a fin de diciembre); octubre en cola desde el 27/11. (7) arancel del registro automotor [Cronista]: publicada hoy 18:30. (8) jóvenes que no pueden irse de la casa familiar [Página12]: un portal, ya descartada el 18/10, filtro A. (9) acuerdo de seguridad social con Canadá [Cronista]: filtro A (le toca solo a quien emigra). (10) embargo de cuentas por deudas de impuestos bonaerenses, Ley 13.406 [Cronista]: filtro B, norma vieja sin hecho nuevo documentado. (11) salario mínimo de diciembre [ámbito] y jubilaciones Res. 327 [Cronista]: molde agotado, SMVM en cola desde el 29/11. (12) crédito al agro récord [infobae], Nissan [ámbito, iProfesional], Brasil PBI [ámbito, iProfesional]: filtro A. (13) EMPRESAS CNV 30/11-02/12: cupo cubierto hoy (Mercado Pago); recompras y hechos sin cifra.",
       "motivo_descarte": "SIN_TEMA: ninguna candidata nueva pasa el filtro 2b (le importa a la gente + aporte propio con documento original)"
+    },
+    {
+      "fecha": "2026-12-02",
+      "estado": "en_cola",
+      "id": "2026-12-02-jubilados-trabajan-en-blanco-27-por-ciento-mas",
+      "seccion": "ECONOMÍA",
+      "tema": "jubilados que trabajan (modo reserva, RETOMADA de la lista del 01/12 12:00 y 21:10: '17,5% de los mayores de 65 trabaja [infobae], retomable con microdatos EPH') / aportantes jubilados al SIPA (BESS 1.1.1.d) mar-23 342.630 -> mar-26 435.629 (+27,1%) con el total de aportantes -2,5%; jun-26 442.688, 1 de cada 23 aportantes; ley 24.241 art. 34: los aportes van al Fondo Nacional de Empleo y no mejoran el haber ($66.000 por mes sobre $600.000 brutos); EPH 2T26 19,3% de jubilados y pensionados trabaja (2T23 15,8%), 56 de cada 100 ganan más con el trabajo que con la jubilación (2T23 47)",
+      "angulo": "Cruce propio del registro (BESS, aportantes jubilados vs total) con la EPH (microdatos 2017-2026) y la ley: lo que el dato de prensa no dice es que el trabajo en blanco de los jubilados crece mientras cae el total de aportantes, que esos aportes no les suben la jubilación y que para la mayoría el trabajo ya deja más que el haber. Validación exacta del dosier INDEC con la EPH total urbano 3T23-3T25."
+    },
+    {
+      "fecha": "2026-12-02",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redacción del 02/12/2026 21:02 (MODO RESERVA, corrida 2 del turno; pasó la primera candidata probada: jubilados que trabajan en blanco). No se barrieron portadas (modo reserva). agenda.py: SIES INDEC hoy, cuentas por sectores mañana, REM el 04/12; nota de EMPRESAS ya publicada hoy (Mercado Pago).",
+      "angulo": "Lista (retomables y datos oficiales del mes): (1) JUBILADOS QUE TRABAJAN, BESS + EPH + ley 24.241: ELEGIDA, APTA. (2) gas de diciembre de Metrogas y bonificación de 25% (Res. SE 327): no probada; molde tarifa ya hecho en octubre y noviembre (notas del 01/10 y 31/10). (3) mora de las familias: el BCRA publica el 18/12, retomable ese día. (4) demoras de Aerolíneas: retomable con datos de ANAC. (5) medicamentos sin troquel desde el 01/01: filtro B. (6) garrafa contra gas de red: sigue sin precio oficial vigente.",
+      "motivo_descarte": "no probadas: pasó la primera candidata"
     }
   ]
 }

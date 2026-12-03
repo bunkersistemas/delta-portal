@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-02T19:55:40-03:00",
+    "actualizado": "2026-12-02T21:18:26-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-02-jubilados-trabajan-en-blanco-27-por-ciento-mas",
+      "titulo": "Hay 27% más jubilados trabajando en blanco que en 2023, y esos aportes no les suben el haber",
+      "bajada": "El sistema previsional tiene menos aportantes que hace tres años, pero más jubilados entre ellos. En marzo de 2026, 435.629 jubilados aportaban porque tenían un trabajo registrado: 27,1% más que en marzo de 2023, mientras el total de aportantes bajaba 2,5%. La ley manda esos aportes al Fondo Nacional de Empleo y dice que no dan derecho a mejorar la jubilación. La encuesta de hogares del INDEC cuenta lo mismo desde otro lado: casi uno de cada cinco jubilados y pensionados trabaja, y a más de la mitad de ellos el trabajo le deja más plata que el haber.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "27,1%",
+      "numero_label": "cuánto aumentaron los jubilados que aportan al sistema previsional porque trabajan en blanco, de marzo de 2023 a marzo de 2026",
+      "fecha": "2026-12-02",
+      "hora": "22:00",
+      "archivo": "articulos/2026-12-02-jubilados-trabajan-en-blanco-27-por-ciento-mas.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 5 min",
+      "numero_fuente": "BESS activos (Secretaría de Seguridad Social, datos ARCA), cuadro 1.1.1.d: aportantes jubilados mar-23 342.630 (total 10.579.363) -> mar-26 435.629 (total 10.318.318) = 1,2714 (+27,1%), total -2,5%, no jubilados -3,5%; jun-26 442.688 de 10.288.935 (1 de cada 23,2). Ley 24.241 art. 34 inc. 2 y 3 (aportes al Fondo Nacional de Empleo, no dan derecho a reajuste), art. 11 (11%). Contraste EPH microdatos 31 aglomerados: jubilados/pensionados ocupados 1T23 715 mil -> 1T26 941 mil (+31,5%), jubilados +6,0%; 2T26 19,3% (2T23 15,8%); lab>jub 2T26 55,7% (2T23 47,5%); medianas 600.000 / 400.000. Validación: dosier INDEC personas mayores 2026 recalculado exacto con EPH total urbano 3T25 (actividad 20,6, empleo 20,0; 71,6 / 11,9)."
+    },
     {
       "id": "2026-12-02-canasta-pobreza-sube-mas-que-sueldo-en-blanco",
       "titulo": "La canasta que define la pobreza sube más que el sueldo en blanco desde enero",
