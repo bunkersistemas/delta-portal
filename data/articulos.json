@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-02T23:53:22-03:00",
+    "actualizado": "2026-12-03T00:12:03-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-02-enero-decreto-gas-sin-descuento-hogares-subsidio",
+      "titulo": "Para enero, el decreto de subsidios deja sin descuento el gas de los hogares con subsidio",
+      "bajada": "La Secretaría de Energía viene fijando mes a mes el descuento de los hogares con subsidio, y para enero todavía no hay resolución. Lo que queda escrito es el Decreto 943/2025, y dice otra cosa: el descuento extra de hasta 25% en la luz y el gas está autorizado solo durante 2026, y el descuento general del gas es solo de abril a septiembre. Si en enero rige lo que dice el decreto, el gas de esos hogares pasa de 75% de descuento a ninguno, y la luz, de 75% a 50%. Con los precios de diciembre, la factura de luz sin impuestos de un hogar con subsidio de Edenor que consume 300 kWh subiría 38,3%, y cada metro cúbico con descuento de Metrogas en la Ciudad, 88,8%.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "0%",
+      "numero_label": "descuento que fija el decreto de subsidios para el gas de los hogares con subsidio en enero de 2027; en diciembre de 2026 es 75%",
+      "fecha": "2026-12-02",
+      "hora": "23:55",
+      "archivo": "articulos/2026-12-02-enero-decreto-gas-sin-descuento-hogares-subsidio.html",
+      "verificacion": "verificada",
+      "fuentes": 7,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "Decreto 943/2025 art. 8 ('durante el año 2026 se aplicará [...] bonificación adicional extraordinaria [...] de hasta 25%') y anexo II IF-2025-143839560-APN-SE#MEC (BO 02/01/2026, aviso 337035, idAnexo 7544364 nro 2): general electricidad 50% todos los meses; gas natural y propano 0% ene-mar, 50% abr-sep, 0% oct-dic; extraordinarias 2026 25% ene -> 0% dic. Segundo documento: Res. SE 327/2026 (BO 30/11/2026, aviso 351037) considerandos y arts. 1-2 (dic: 50% + 25%); Res. SE 328/2026 anexo I (PEE vigentes 01/12/2026-31/01/2027). Recálculo: ENREGE Res. 1035/2026 Edenor R2 fijo 4.077,62, var 169,465 / 71,604 -> descuento 97,861/kWh (igual R1-R6) = 75%; 50% = 65,241; var 104,224; 300 kWh dic 25.558,82 -> ene 35.344,92 (+38,29%, +9.786,10); 200 kWh +35,46%, 150 kWh +38,99%. Metrogas Res. 1009/2026 (aviso 351107, idAnexo 7864813): m3 residencial sin subsidio CABA 336,21, PAU CABA 210,79 -> m3 base 178,12 -> 336,21 (+88,76%). Contraste: Edesur Res. 1036/2026 descuento 97,673, 300 kWh 25.136,91 -> 34.904,21 (+38,86%); dic coincide con nota 01/12. Script _privado/sef27_calc.py"
+    },
     {
       "id": "2026-12-02-jubilados-trabajan-en-blanco-27-por-ciento-mas",
       "titulo": "Hay 27% más jubilados trabajando en blanco que en 2023, y esos aportes no les suben el haber",

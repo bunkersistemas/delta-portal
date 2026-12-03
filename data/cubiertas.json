@@ -10768,6 +10768,22 @@
       "tema": "descartes de la corrida de redacción del 02/12/2026 23:30 (pasó la primera candidata probada: actualización de la nota del 02/10 sobre el juicio de YPF). Portadas: infobae, La Nación, ámbito, iProfesional, Cronista y Página12 con WebFetch (Clarín y TN bloqueados). agenda.py: cuentas por sectores INDEC mañana, REM el 04/12; nota de EMPRESAS ya publicada hoy (Mercado Pago). build_empresas: 0 hechos nuevos.",
       "angulo": "Lista: (1) JUICIO YPF, la Argentina e YPF piden a la Corte que rechace el pedido [infobae, La Nación, Cronista, Página12]: ELEGIDA, APTA, como actualización. (2) riesgo país cerca de 1.000 [infobae x2, La Nación, Página12]: cubierto 09/11 y hoy 13:30. (3) pobreza UCA [infobae, La Nación, ámbito, Cronista]: publicada hoy 19:30. (4) RIGI, UIA y Caputo [infobae x3, La Nación, Cronista x2]: filtro A, ya descartada hoy. (5) mora de las familias en octubre [infobae, ámbito, Página12]: estimación privada; el BCRA publica el 18/12. (6) plazo fijo hasta 24% [ámbito]: molde; notas del 19/10, 30/10 y 08/11. (7) ANSES, la fórmula de movilidad en diez años [ámbito]: sin dato nuevo. (8) Nissan deja de operar [ámbito, iProfesional]: filtro A. (9) medicamentos sin troquel [Cronista]: filtro B, descartada 01/12. (10) Neuquén licita diez áreas de gas [iProfesional] y cosecha récord [Cronista]: filtro A. (11) despidos en embotelladora de Coca-Cola y conflicto en Olga [iProfesional]: un portal, sin documento. (12) EMPRESAS CNV 30/11-02/12 (recompras de Macro, BYMA, Loma Negra, Transener; YPF Argentina LNG FID; Longvie; Banco de Valores): cupo cubierto hoy (Mercado Pago).",
       "motivo_descarte": "no probadas: pasó la primera candidata"
+    },
+    {
+      "fecha": "2026-12-02",
+      "estado": "en_cola",
+      "id": "2026-12-02-enero-decreto-gas-sin-descuento-hogares-subsidio",
+      "seccion": "ECONOMÍA",
+      "tema": "descuentos de luz y gas de los hogares con subsidio (SEF) en enero de 2027 (modo reserva: retomada de la lista del 01/12 y 02/12, 'gas de diciembre y bonificación de 25%, Res. SE 327', no probada) / Decreto 943/2025: extraordinario solo 'durante el año 2026'; anexo II general gas 0% ene-mar, luz 50%; Edenor 300 kWh con subsidio dic $25.558,82 -> ene con 50% $35.344,92 (+38,3%) a precios de diciembre; Metrogas CABA m3 base $178,12 -> $336,21 (+88,8%)",
+      "angulo": "Ángulo nuevo frente a las notas del 01/10 (descuentos de octubre contra el decreto) y del 01/12 (bloque de 300 kWh en diciembre): lo que rige en enero si la Secretaría no dicta otra resolución, con la cuenta en pesos. PEE fijado hasta el 31/01 (Res. SE 328). Retomable cuando salga la resolución de descuentos de enero (fines de diciembre): si mantiene 75%, la nota se actualiza con el mismo id."
+    },
+    {
+      "fecha": "2026-12-02",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redacción del 02/12/2026 23:53 (MODO RESERVA, corrida 2 del turno; la de las 23:30 dejó solo una actualización). No se barrieron portadas (modo reserva). agenda.py: cuentas por sectores INDEC mañana, REM el 04/12; nota de EMPRESAS ya publicada hoy (Mercado Pago). BO del 01/12 y 02/12 releídos.",
+      "angulo": "Lista: (1) DESCUENTOS DE LUZ Y GAS DE ENERO (Decreto 943/2025 art. 8 y anexo II + Res. SE 327/328 + cuadros ENREGE): ELEGIDA, APTA. (2) sueldo en blanco en dólares (RIPTE sep-26 $2.022.244,09 / A3500 promedio $1.513,89 = US$1.335,8, el más alto desde abr-18 US$1.426,2; abr-26 1.330,2; al A3500 del 02/12 US$1.250): descartada por gemela de la nota de hoy 13:30 (dólar abaratado 14%, mínimo real desde abril de 2018); datos en _privado/usd_ripte*.py, retomable con el RIPTE de octubre si el ángulo es otro. (3) contratos de la ley de alquileres que vencen en diciembre (Casa Propia): el coeficiente Casa Propia no tiene página oficial vigente (404). (4) gas de diciembre de Metrogas como tarifa: molde agotado; usado como insumo de (1). (5) aguinaldo: molde 'cuánto', sin aporte propio. (6) SSN Res. 509/2026 (seguros de retiro con índice), ANSES Res. 329/2026 (calendario 2027), Res. SE 329/330 (biocombustibles), Defensa del Consumidor Disp. 925/2026: filtro A.",
+      "motivo_descarte": "no elegidas: pasó la primera candidata probada"
     }
   ]
 }

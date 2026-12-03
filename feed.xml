@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 23:53:00 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:12:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>Para enero, el decreto de subsidios deja sin descuento el gas de los hogares con subsidio</title>
+      <link>https://coninteres.com/articulos/2026-12-02-enero-decreto-gas-sin-descuento-hogares-subsidio.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-02-enero-decreto-gas-sin-descuento-hogares-subsidio.html</guid>
+      <pubDate>Wed, 02 Dec 2026 23:55:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>La Secretaría de Energía viene fijando mes a mes el descuento de los hogares con subsidio, y para enero todavía no hay resolución. Lo que queda escrito es el Decreto 943/2025, y dice otra cosa: el descuento extra de hasta 25% en la luz y el gas está autorizado solo durante 2026, y el descuento general del gas es solo de abril a septiembre. Si en enero rige lo que dice el decreto, el gas de esos hogares pasa de 75% de descuento a ninguno, y la luz, de 75% a 50%. Con los precios de diciembre, la factura de luz sin impuestos de un hogar con subsidio de Edenor que consume 300 kWh subiría 38,3%, y cada metro cúbico con descuento de Metrogas en la Ciudad, 88,8%.</description>
+      <ci:numero>0%</ci:numero>
+      <ci:numeroEtiqueta>descuento que fija el decreto de subsidios para el gas de los hogares con subsidio en enero de 2027; en diciembre de 2026 es 75%</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-02-enero-decreto-gas-sin-descuento-hogares-subsidio.png" length="55398" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-02-enero-decreto-gas-sin-descuento-hogares-subsidio.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>Hay 27% más jubilados trabajando en blanco que en 2023, y esos aportes no les suben el haber</title>
       <link>https://coninteres.com/articulos/2026-12-02-jubilados-trabajan-en-blanco-27-por-ciento-mas.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>salario básico de un enfermero de piso en una clínica privada (CCT 122/75) desde noviembre de 2026</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-09-27-cuanto-cobra-enfermero-clinica-sanidad.png" length="64970" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-09-27-cuanto-cobra-enfermero-clinica-sanidad.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>Un celíaco tiene derecho a $65.740,95 por mes de su obra social, prepaga o PAMI desde el 26 de octubre</title>
-      <link>https://coninteres.com/articulos/2026-10-11-celiaquia-cobertura-obra-social-pami-monto.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-10-11-celiaquia-cobertura-obra-social-pami-monto.html</guid>
-      <pubDate>Wed, 25 Nov 2026 11:30:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>El Ministerio de Salud fijó la cobertura por celiaquía en el 27,5% de la canasta básica alimentaria de septiembre: 12,3% más que en abril. Pero el monto queda quieto seis meses y la canasta no: en el semestre anterior, eso le dio a un celíaco $23.251 menos que la misma regla aplicada a la canasta de cada mes. El monto nuevo queda fijo hasta el 26 de abril de 2027, y en octubre la canasta ya subió 3,1%. Al 25 de noviembre, la página del trámite del PAMI todavía mostraba el monto anterior.</description>
-      <ci:numero>$65.740,95</ci:numero>
-      <ci:numeroEtiqueta>cobertura mensual por celiaquía que deben pagar obras sociales, prepagas y PAMI desde el 26/10/2026</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-10-11-celiaquia-cobertura-obra-social-pami-monto.png" length="79555" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-10-11-celiaquia-cobertura-obra-social-pami-monto.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>
