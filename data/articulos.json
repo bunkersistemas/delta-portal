@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-03T12:52:53-03:00",
+    "actualizado": "2026-12-03T17:28:28-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-03-nacion-5-de-cada-100-pesos-obra-publica",
+      "titulo": "La Nación ya pone solo 5 de cada 100 pesos de la obra pública",
+      "bajada": "En 2025, de cada 100 pesos que el Estado gastó en obras, el gobierno nacional puso 5,2, según datos del INDEC publicados hoy: la parte más chica desde 2004, cuando empieza la serie. Hasta 2022 el promedio era 21. Las provincias hicieron 72 y los municipios 22, pero no porque gasten más: medida contra el tamaño de la economía, la obra pública total cayó 31% desde 2023 y la nacional, 69%.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA PROVINCIAL",
+      "formato": "Anatomía de un dato",
+      "numero": "5,2%",
+      "numero_label": "parte del gasto del Estado en obras (Nación, provincias y municipios) que hizo el gobierno nacional en 2025",
+      "fecha": "2026-12-03",
+      "hora": "18:00",
+      "archivo": "articulos/2026-12-03-nacion-5-de-cada-100-pesos-obra-publica.html",
+      "verificacion": "verificada",
+      "fuentes": 6,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "INDEC FBCF sector gobierno general 2025 (informe 03/12/2026, grafico 1: central 5%) y series_fbcf.xls C4: S1311 edificios/obras 615.774 / S13 11.772.943 = 5,23% (2024 412.192/7.215.396 = 5,71%; 2023 442.503/3.876.752 = 11,41%; prom 2004-2022 21,1%, min 14,8% 2018, max 29,2% 2019). C3 % PIB: Nacion 0,2300 -> 0,0724 (-68,5%), prov 1,2506 -> 1,0018 (-19,9%), mun 0,5326 -> 0,3104 (-41,7%), total 2,0132 -> 1,3847 (-31,2%); total min 2024 1,2347, 2020 1,3253. Contraste Presupuesto Abierto credito-anual inciso 4 principal 2 devengado Adm. Nacional: 2023 408.770, 2024 376.115, 2025 557.678 (90,6%-97,1% de INDEC 2017-2025). Transf. capital 5.8: 2023 495.481, 2025 184.869 -> cota Nacion+transf 24,2% / 6,8%. IARAF via Cronista: IRD 19% del aumento del gasto primario provincial 2025."
+    },
     {
       "id": "2026-12-03-televisores-computadoras-35-por-ciento-mas-baratos",
       "titulo": "Televisores y computadoras cuestan 35% menos que en 2023, descontada la inflación",
