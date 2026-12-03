@@ -10807,6 +10807,22 @@
       "fecha": "2026-12-03",
       "estado": "descartada",
       "motivo_descarte": "SIN_TEMA: ninguna candidata nueva pasa el filtro 2b"
+    },
+    {
+      "fecha": "2026-12-03",
+      "estado": "en_cola",
+      "id": "2026-12-03-acuerdo-eeuu-arancel-97-de-cada-100-sin-cambio",
+      "seccion": "MUNDO",
+      "tema": "acuerdo comercial con Estados Unidos (ARTI) enviado al Senado el 01-02/12/2026 (iProfesional, El Cronista) / anexo arancelario argentino (USTR, Lista 1): de 10.504 posiciones NCM, 10.206 sin cambio (97,2%), 221 a cero, 20 al 2% (autopartes para produccion), 57 con cupo (autos 10.000/anio, carne, quesos, vino, golosinas); importaciones 2025 de origen EE.UU. (INDEC) US$6.610 M, 26,2% en posiciones que pasan a cero; notebooks 0,2% de origen EE.UU. (Comtrade: 80,4% de lo que EE.UU. vendio fueron reexportaciones)",
+      "angulo": "Nadie conto el anexo linea por linea ni cruzo con el pais de origen: la rebaja vale solo para bienes originarios de EE.UU., que en notebooks, cerveza o galletitas son una porcion minima. Retomable si el Congreso lo aprueba (entrada en vigor 60 dias despues de las notificaciones, art. 6.7) o si la Argentina baja por su cuenta aranceles de la lista."
+    },
+    {
+      "fecha": "2026-12-03",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redaccion del 03/12/2026 07:04 (MODO RESERVA, corrida 2 del turno; la de las 07:00 termino SIN_TEMA). No se barrieron portadas (modo reserva). agenda.py: cuentas por sectores INDEC hoy 16:00, REM el 04/12; HOY NO HAY NOTA DE EMPRESAS.",
+      "angulo": "Lista (retomables y datos oficiales del mes): (1) ACUERDO CON EE.UU., retomada de la corrida de las 07:00 ('retomable cuando el Senado cargue el texto'): el expediente del Senado sigue 'en proceso de carga', pero el anexo arancelario completo esta publicado por USTR desde febrero: ELEGIDA, APTA. (2) sueldo en blanco en dolares: gemela de la nota del dolar del 02/12. (3) impuesto a los combustibles por litro: frenado cuatro veces sin monto oficial. (4) alquileres por ICL en diciembre: molde agotado (nota de noviembre). (5) hipotecarios UVA de 2024 contra sueldo: cubierto en parte el 13/10. (6) EMPRESAS (Central Dock Sud dividendos, Longvie, recompras): filtro A, sin cifra para el lector comun.",
+      "motivo_descarte": "no elegidas: paso la primera candidata probada"
     }
   ]
 }
