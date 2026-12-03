@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-03T00:12:03-03:00",
+    "actualizado": "2026-12-03T01:41:36-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-03-menos-de-la-mitad-cobra-aguinaldo",
+      "titulo": "Menos de la mitad de los que trabajan cobra aguinaldo",
+      "bajada": "En diciembre se paga la segunda cuota del aguinaldo, pero no le llega a la mayoría de los que trabajan: de cada 100 personas ocupadas en las ciudades, 45 lo tienen, según la encuesta de hogares del INDEC del segundo trimestre de 2026. En 2016 eran 51. Quedan afuera los cuentapropistas, los asalariados en negro y tres de cada cuatro personas que trabajan en casas particulares.",
+      "titulo_busqueda": "¿Quiénes cobran aguinaldo y quiénes no?",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "45,4%",
+      "numero_label": "parte de las personas ocupadas que tiene aguinaldo en su trabajo principal, 31 ciudades, segundo trimestre de 2026",
+      "fecha": "2026-12-03",
+      "hora": "02:30",
+      "archivo": "articulos/2026-12-03-menos-de-la-mitad-cobra-aguinaldo.html",
+      "verificacion": "verificada",
+      "fuentes": 7,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "EPH INDEC microdatos 2T26: asalariados (CAT_OCUP 3) con PP07G2=1, 6.160.948, sobre ocupados (ESTADO 1) 13.568.869, PONDERA; IC90 44,2-46,6 (SE por hogar x1,15). Validacion: asal sin descuento 37,9% y cuenta propia 25,5% = informe mercado de trabajo 2T26 p.10 (y 2T25-1T26). Contraste: CGI INDEC puestos AR/total 2T 53,0 (2016) -> 48,2 (2026); informalidad servicio domestico 78,0% 4T25 vs 73,5% sin aguinaldo EPH 4T25. Serie 2T16 51,4."
+    },
     {
       "id": "2026-12-02-enero-decreto-gas-sin-descuento-hogares-subsidio",
       "titulo": "Para enero, el decreto de subsidios deja sin descuento el gas de los hogares con subsidio",

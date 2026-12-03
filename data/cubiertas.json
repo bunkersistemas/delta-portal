@@ -10784,6 +10784,22 @@
       "tema": "descartes de la corrida de redacción del 02/12/2026 23:53 (MODO RESERVA, corrida 2 del turno; la de las 23:30 dejó solo una actualización). No se barrieron portadas (modo reserva). agenda.py: cuentas por sectores INDEC mañana, REM el 04/12; nota de EMPRESAS ya publicada hoy (Mercado Pago). BO del 01/12 y 02/12 releídos.",
       "angulo": "Lista: (1) DESCUENTOS DE LUZ Y GAS DE ENERO (Decreto 943/2025 art. 8 y anexo II + Res. SE 327/328 + cuadros ENREGE): ELEGIDA, APTA. (2) sueldo en blanco en dólares (RIPTE sep-26 $2.022.244,09 / A3500 promedio $1.513,89 = US$1.335,8, el más alto desde abr-18 US$1.426,2; abr-26 1.330,2; al A3500 del 02/12 US$1.250): descartada por gemela de la nota de hoy 13:30 (dólar abaratado 14%, mínimo real desde abril de 2018); datos en _privado/usd_ripte*.py, retomable con el RIPTE de octubre si el ángulo es otro. (3) contratos de la ley de alquileres que vencen en diciembre (Casa Propia): el coeficiente Casa Propia no tiene página oficial vigente (404). (4) gas de diciembre de Metrogas como tarifa: molde agotado; usado como insumo de (1). (5) aguinaldo: molde 'cuánto', sin aporte propio. (6) SSN Res. 509/2026 (seguros de retiro con índice), ANSES Res. 329/2026 (calendario 2027), Res. SE 329/330 (biocombustibles), Defensa del Consumidor Disp. 925/2026: filtro A.",
       "motivo_descarte": "no elegidas: pasó la primera candidata probada"
+    },
+    {
+      "fecha": "2026-12-03",
+      "estado": "en_cola",
+      "id": "2026-12-03-menos-de-la-mitad-cobra-aguinaldo",
+      "seccion": "ECONOMÍA",
+      "tema": "quiénes cobran aguinaldo: ocupados con aguinaldo en la EPH (PP07G2), 45,4% en el 2T26 (6,16 de 13,57 millones), 51,4% en 2T16; sin aguinaldo 3,41 M asalariados (3,36 M en negro), 3,46 M cuentapropistas; casas particulares 74% sin aguinaldo",
+      "angulo": "Aguinaldo de diciembre en las portadas (ámbito, iProfesional, La Nación, Cronista): nadie dice a cuántos les llega. Cálculo propio con microdatos EPH, serie de segundos trimestres 2016-2026, contraste con la CGI (puestos AR/total 53,0 -> 48,2). Distinto de la nota del 16/10 (34% de puestos asalariados en negro, CGI): acá la unidad son personas, incluye cuentapropistas y casas particulares, y la pregunta es el aguinaldo. Retomable con el 3T26 (EPH 18/12/2026) o el 4T26 para actualizar con el mismo id."
+    },
+    {
+      "fecha": "2026-12-03",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redacción del 03/12/2026 01:30 (primera del día; pasó la primera candidata probada: quiénes cobran aguinaldo, EPH). Portadas: las ocho con _privado/portadas8.py. agenda.py: cuentas por sectores institucionales INDEC hoy 16:00, REM el 04/12; HOY NO HAY NOTA DE EMPRESAS. build_empresas: 0 hechos nuevos.",
+      "angulo": "Lista: (1) AGUINALDO, a cuántos les llega [ámbito, iProfesional, La Nación, Cronista, TN]: ELEGIDA, APTA. (2) riesgo país cerca de 1.000 [8 portadas]: cubierto 09/11 y 02/12. (3) RIGI, UIA y proveedores locales [infobae, La Nación, Clarín, ámbito, Cronista, TN]: filtro A, ya descartada el 02/12. (4) pobreza UCA [infobae, La Nación, Clarín, ámbito, Cronista, TN]: publicada 02/12 19:30. (5) juicio YPF y Aerolíneas en la Corte de EE.UU. [infobae, La Nación, Clarín, Cronista, TN]: YPF actualizada 02/12; filtro A. (6) mora de las familias en octubre [infobae, ámbito, Página12]: estimación privada; BCRA el 18/12. (7) ventas de combustibles cayeron en octubre [ámbito] y descuentos en nafta de hasta 30% [TN, iProfesional]: un portal / promociones bancarias sin documento oficial; nota de mayo publicada. (8) juicios laborales récord [Clarín]: cubierto 06/11 y 08/11. (9) horas en Uber, Cabify y Rappi para ganar $3 millones [Clarín]: sin fuente oficial. (10) consultoras revisaron la inflación a la baja [iProfesional]: el REM sale el 04/12. (11) changuito entre provincias [TN]: canasta cubierta 02/12. (12) Nissan, BID, Brasil, Ezeiza cargas, biocombustibles (dictamen) [varios]: filtro A. (13) EMPRESAS (cupo; hoy no hay nota de empresas): CNV 30/11-02/12 (recompras de Macro, BYMA, Loma Negra y Transener; Longvie acuerdo de distribución sin cifras; Banco de Valores vende Valores AFI; Domec aporte de capital; Rombo dividendos; Reba ON privada; Tango Energy; Fiplasto; YPF Argentina LNG FID): sin cifra que le llegue al lector común (filtro A); el aguinaldo es tema del mes y le toca a todo el que trabaja, por eso le ganó al cupo.",
+      "motivo_descarte": "no elegidas: pasó la primera candidata probada"
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
   "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
-  "fecha": "2026-12-02",
-  "pregunta": "Desde el 1 de diciembre, por un empleado de pyme que cobra $1.000.000 brutos por mes, la empresa deposita $25.000 en el Fondo de Asistencia Laboral (FAL), el fondo para despidos. ¿De dónde sale esa plata?",
+  "fecha": "2026-12-03",
+  "pregunta": "Entre septiembre de 2025 y septiembre de 2026, la canasta básica total del INDEC, la que marca la línea de pobreza, subió 38,7% y el sueldo en blanco, 31,2%. Una familia de cuatro que estaba justo en la línea y cuyo ingreso subió como el sueldo en blanco, ¿dónde quedó un año después?",
   "opciones": [
-    "De las contribuciones que la empresa ya pagaba a la seguridad social: $15.000 dejan de ir a las jubilaciones y $10.000 a las asignaciones familiares, el PAMI y el Fondo Nacional de Empleo.",
-    "Es un costo nuevo: la empresa paga $25.000 más por mes que antes por ese empleado.",
-    "Se le descuenta al empleado: cobra $25.000 menos de sueldo en mano."
+    "Debajo de la línea de pobreza: su ingreso subió menos que la canasta, aunque haya cobrado 31,2% más.",
+    "Arriba de la línea: con 31,2% de aumento le ganó a la inflación del año.",
+    "Justo en la línea: si el sueldo y la canasta suben, la familia queda igual."
   ],
   "correcta": 0,
-  "explicacion": "La ley de modernización laboral no le suma un costo a la empresa: le descuenta del 18% de contribuciones patronales lo mismo que deposita en el FAL. Por eso la empresa sigue pagando $180.000 por ese sueldo, pero $25.000 van a su cuenta del fondo. El Decreto 408/2026 manda a repartir ese descuento entre los cuatro destinos de las contribuciones, en la misma proporción: según la tabla de ARCA, 60% sale de las jubilaciones y 40% de las asignaciones familiares, el PAMI y el Fondo Nacional de Empleo. Al empleado no se le descuenta nada: sus aportes personales no cambian.",
-  "nota": "articulos/2026-12-01-fondo-despidos-fal-pami-asignaciones-jubilaciones.html",
+  "explicacion": "La línea de pobreza no es fija: es el costo de la canasta básica total, y el INDEC la actualiza todos los meses con los precios. Una familia es pobre si su ingreso no alcanza para comprarla. Si el ingreso sube 31,2% y la canasta 38,7%, el ingreso queda corto aunque haya subido: según la nota, esa familia quedó $88.987 por debajo de la línea. Lo que importa no es cuánto aumenta el ingreso, sino cuánto aumenta comparado con lo que tiene que comprar.",
+  "nota": "articulos/2026-12-02-canasta-pobreza-sube-mas-que-sueldo-en-blanco.html",
   "leccion": ""
 }
