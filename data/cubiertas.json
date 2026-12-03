@@ -10753,6 +10753,21 @@
       "tema": "descartes de la corrida de redacción del 02/12/2026 21:02 (MODO RESERVA, corrida 2 del turno; pasó la primera candidata probada: jubilados que trabajan en blanco). No se barrieron portadas (modo reserva). agenda.py: SIES INDEC hoy, cuentas por sectores mañana, REM el 04/12; nota de EMPRESAS ya publicada hoy (Mercado Pago).",
       "angulo": "Lista (retomables y datos oficiales del mes): (1) JUBILADOS QUE TRABAJAN, BESS + EPH + ley 24.241: ELEGIDA, APTA. (2) gas de diciembre de Metrogas y bonificación de 25% (Res. SE 327): no probada; molde tarifa ya hecho en octubre y noviembre (notas del 01/10 y 31/10). (3) mora de las familias: el BCRA publica el 18/12, retomable ese día. (4) demoras de Aerolíneas: retomable con datos de ANAC. (5) medicamentos sin troquel desde el 01/01: filtro B. (6) garrafa contra gas de red: sigue sin precio oficial vigente.",
       "motivo_descarte": "no probadas: pasó la primera candidata"
+    },
+    {
+      "fecha": "2026-12-02",
+      "estado": "en_cola",
+      "id": "2026-10-02-ypf-juicio-corte-suprema-burford-valor",
+      "tema": "ACTUALIZACIÓN con el mismo id de la nota del 02/10/2026 sobre el juicio de YPF (tema del día: infobae, La Nación, El Cronista y Página12 el 02/12/2026, 'la Argentina pidió a la Corte Suprema de EE.UU. que rechace el pedido de Burford') / escritos de oposición de la Argentina y de YPF del 02/12/2026 en el expediente 26-442; Burford 10-Q al 30/09/2026: su parte de los juicios vale US$91,6 M (US$101,1 M al 30/06, US$1.689,4 M al 31/12/2025); compra de los reclamos de Petersen por EUR 15 M (fallo de la Cámara, p. 16); diez amicus; regla 15.5.",
+      "angulo": "Lo que el comunicado no dice: cuánto cree hoy el financista que vale el juicio (balance ante la SEC), lo que pagó por los reclamos y cuándo puede decidir la Corte."
+    },
+    {
+      "fecha": "2026-12-02",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redacción del 02/12/2026 23:30 (pasó la primera candidata probada: actualización de la nota del 02/10 sobre el juicio de YPF). Portadas: infobae, La Nación, ámbito, iProfesional, Cronista y Página12 con WebFetch (Clarín y TN bloqueados). agenda.py: cuentas por sectores INDEC mañana, REM el 04/12; nota de EMPRESAS ya publicada hoy (Mercado Pago). build_empresas: 0 hechos nuevos.",
+      "angulo": "Lista: (1) JUICIO YPF, la Argentina e YPF piden a la Corte que rechace el pedido [infobae, La Nación, Cronista, Página12]: ELEGIDA, APTA, como actualización. (2) riesgo país cerca de 1.000 [infobae x2, La Nación, Página12]: cubierto 09/11 y hoy 13:30. (3) pobreza UCA [infobae, La Nación, ámbito, Cronista]: publicada hoy 19:30. (4) RIGI, UIA y Caputo [infobae x3, La Nación, Cronista x2]: filtro A, ya descartada hoy. (5) mora de las familias en octubre [infobae, ámbito, Página12]: estimación privada; el BCRA publica el 18/12. (6) plazo fijo hasta 24% [ámbito]: molde; notas del 19/10, 30/10 y 08/11. (7) ANSES, la fórmula de movilidad en diez años [ámbito]: sin dato nuevo. (8) Nissan deja de operar [ámbito, iProfesional]: filtro A. (9) medicamentos sin troquel [Cronista]: filtro B, descartada 01/12. (10) Neuquén licita diez áreas de gas [iProfesional] y cosecha récord [Cronista]: filtro A. (11) despidos en embotelladora de Coca-Cola y conflicto en Olga [iProfesional]: un portal, sin documento. (12) EMPRESAS CNV 30/11-02/12 (recompras de Macro, BYMA, Loma Negra, Transener; YPF Argentina LNG FID; Longvie; Banco de Valores): cupo cubierto hoy (Mercado Pago).",
+      "motivo_descarte": "no probadas: pasó la primera candidata"
     }
   ]
 }

@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-02T21:18:26-03:00",
+    "actualizado": "2026-12-02T23:53:22-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -9591,19 +9591,23 @@
     },
     {
       "id": "2026-10-02-ypf-juicio-corte-suprema-burford-valor",
-      "titulo": "El fondo que financió el juicio por YPF valúa su parte en US$101 millones: a fin de 2025 la tenía en US$1.689 millones",
-      "bajada": "Burford Capital bajó 94% el valor de lo que espera cobrar por el juicio de YPF después de que la Cámara de Apelaciones de Nueva York anulara la sentencia de US$16.100 millones contra la Argentina. El 30 de septiembre, los demandantes le pidieron a la Corte Suprema de EE.UU. que la reviva: la Corte toma unos 80 casos por año de los 7.000 a 8.000 que le piden revisar.",
+      "titulo": "Caso YPF: el fondo que lo financió ya valúa su parte en US$91,6 millones",
+      "bajada": "La sentencia de US$16.100 millones contra la Argentina por YPF está anulada, y el fondo que financió el juicio ya lo refleja en sus cuentas: Burford Capital valuaba su parte en US$91,6 millones al 30 de septiembre, contra US$1.689 millones a fines de 2025. El 2 de diciembre, la Argentina e YPF le pidieron a la Corte Suprema de EE.UU. que rechace el pedido de revivir esa condena.",
       "titulo_busqueda": "¿Cuánto tiene que pagar la Argentina por el juicio de YPF? Hoy, nada: la sentencia de US$16.100 millones está anulada",
       "seccion": "ECONOMÍA",
       "formato": "Anatomía de un dato",
-      "numero": "US$101,1 M",
-      "numero_label": "valor razonable de la parte propia de Burford Capital en los juicios por YPF al 30/06/2026 (10-Q ante la SEC); US$1.689,4 M al 31/12/2025",
+      "numero": "US$91,6 M",
+      "numero_label": "valor que Burford Capital le asigna a su parte de los juicios por YPF al 30/09/2026; US$1.689,4 M al 31/12/2025",
       "fecha": "2026-10-02",
       "hora": "04:30",
       "archivo": "articulos/2026-10-02-ypf-juicio-corte-suprema-burford-valor.html",
       "verificacion": "verificada",
-      "fuentes": 9,
-      "lectura": "30 seg → 6 min"
+      "fuentes": 11,
+      "lectura": "30 seg → 7 min",
+      "numero_fuente": "Burford Capital 10-Q al 30/09/2026 (SEC, 04/11/2026, acc. 0001714174-26-000112): Burford-only fair value YPF-related US$91,6 M = costo 126.920 - pérdida no realizada 35.312 (mil), igual en la tabla de nivel 3 y en el MD&A; 30/06/2026 US$101.064 mil (10-Q 06/08); 31/12/2025 US$1.689.358 mil (10-K 2025). Escritos de oposición de la Argentina e YPF: expediente SCOTUS 26-442, 02/12/2026. Compra por EUR 15 M: fallo CA2 23-7370 p. 16.",
+      "publicada_original": "2026-10-02",
+      "actualizaciones": 1,
+      "actualizada": "2026-12-02"
     },
     {
       "id": "2026-10-02-arcor-obligaciones-negociables-tasa-dolares",
