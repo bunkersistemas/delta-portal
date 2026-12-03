@@ -10823,6 +10823,22 @@
       "tema": "descartes de la corrida de redaccion del 03/12/2026 07:04 (MODO RESERVA, corrida 2 del turno; la de las 07:00 termino SIN_TEMA). No se barrieron portadas (modo reserva). agenda.py: cuentas por sectores INDEC hoy 16:00, REM el 04/12; HOY NO HAY NOTA DE EMPRESAS.",
       "angulo": "Lista (retomables y datos oficiales del mes): (1) ACUERDO CON EE.UU., retomada de la corrida de las 07:00 ('retomable cuando el Senado cargue el texto'): el expediente del Senado sigue 'en proceso de carga', pero el anexo arancelario completo esta publicado por USTR desde febrero: ELEGIDA, APTA. (2) sueldo en blanco en dolares: gemela de la nota del dolar del 02/12. (3) impuesto a los combustibles por litro: frenado cuatro veces sin monto oficial. (4) alquileres por ICL en diciembre: molde agotado (nota de noviembre). (5) hipotecarios UVA de 2024 contra sueldo: cubierto en parte el 13/10. (6) EMPRESAS (Central Dock Sud dividendos, Longvie, recompras): filtro A, sin cifra para el lector comun.",
       "motivo_descarte": "no elegidas: paso la primera candidata probada"
+    },
+    {
+      "fecha": "2026-12-03",
+      "estado": "en_cola",
+      "id": "2026-11-15-brasil-mas-barato-real-cinco-semanas",
+      "seccion": "MERCADOS",
+      "tema": "ACTUALIZACION de la nota del 15/11/2026 (Brasil se abarato 11,7% en cinco semanas): Brasil vuelve a encarecerse (iProfesional 03/12/2026 'Brasil deja de estar regalado por suba del real frente al dolar y la devaluacion del peso'; TN 03/12 fin de semana largo con Brasil entre los destinos) / ITCRB Brasil BCRA 73,75 (19/11, minimo desde 13/04/2025) -> 80,03 (02/12) = +8,5%; real en pesos $265,41 -> $289,31",
+      "angulo": "El rebote despues del piso: la suba mas fuerte en 13 dias desde octubre de 2025, pero Brasil sigue 7,7% mas barato que el 9/10 y por debajo del promedio de 2026; vino de los dos lados (dolar -5,1% en Brasil, +3,5% aca). Actualizacion con el mismo id, no nota nueva."
+    },
+    {
+      "fecha": "2026-12-03",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redaccion del 03/12/2026 12:00 (paso la primera candidata probada: actualizacion de la nota del 15/11 sobre Brasil y el real). Portadas: las ocho con _privado/portadas8.py. agenda.py: cuentas por sectores institucionales INDEC hoy 16:00, REM el 04/12; HOY NO HAY NOTA DE EMPRESAS. build_empresas: 0 hechos nuevos.",
+      "angulo": "Lista: (1) BRASIL SE ENCARECE de nuevo [iProfesional, TN, ambito 'escapada a la costa']: ELEGIDA, APTA, como actualizacion de la nota del 15/11. (2) YPF prestamo sindicado de US$1.700 M con 12 bancos [infobae, La Nacion, iProfesional, Cronista] (EMPRESAS, cupo): la tasa no esta informada y no hay hecho relevante nuevo en la CNV; un credito a YPF no le cambia nada al lector comun (filtro A) y sin tasa no hay cuenta propia (filtro B); retomable si YPF presenta las condiciones. (3) Vicuna RIGI US$8.700 M en San Juan [infobae, Clarin, ambito]: filtro A. (4) riesgo pais otra vez sobre 1.000 [8 portadas]: cubierto 09/11 y 02/12. (5) 'Agente de Calculo', Res. 506/2026 de Industria y Comercio (BO 03/12) para medir el peso de los impuestos en los precios [ambito]: un portal y sin cifras hasta que el organismo publique la matriz (filtro B); retomable cuando la publique. (6) Monotributo, recategorizacion de febrero [Cronista]: sin dato nuevo, las escalas de febrero dependen del IPC de diciembre. (7) mora de las familias en octubre [Clarin, ambito, Pagina12]: estimacion privada; BCRA el 18/12. (8) pobreza UCA y replica del Gobierno [La Nacion, Clarin, TN, ambito]: publicada 02/12. (9) Mercado Pago banco y sucursales virtuales [infobae, La Nacion, iProfesional, Clarin]: publicada 02/12. (10) juicio YPF en la Corte de EE.UU. [infobae, La Nacion, Cronista, TN]: actualizada 02/12. (11) bitcoin en minimo de dos anos [infobae, Clarin]: filtro A/B, sin documento oficial. (12) EMPRESAS CNV 30/11-02/12 (recompras de Macro, BYMA, Loma Negra, Transener; Longvie; Banco de Valores; Domec; Rombo; Reba; Tango Energy; Fiplasto; IRSA US$23 M en un shopping [Clarin]): filtro A, sin cifra para el lector comun.",
+      "motivo_descarte": "no elegidas: paso la primera candidata probada"
     }
   ]
 }

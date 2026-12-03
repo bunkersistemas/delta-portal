@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-03T07:19:52-03:00",
+    "actualizado": "2026-12-03T12:20:23-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -2130,20 +2130,23 @@
     },
     {
       "id": "2026-11-15-brasil-mas-barato-real-cinco-semanas",
-      "titulo": "Brasil se abarató 11,7% para los argentinos en cinco semanas: frente al real, el peso está más caro que el promedio de todos los años desde 1997, salvo 2001",
-      "bajada": "Brasil quedó 11,7% más barato para los argentinos entre el 9 de octubre y el 13 de noviembre de 2026, y casi todo vino del lado brasileño: el dólar subió 13,3% en Brasil y apenas 2,1% en la Argentina. El tipo de cambio real con Brasil que calcula el BCRA bajó de 86,7 a 76,6, el nivel más bajo desde el 22 de abril de 2025. En toda la serie diaria, que arranca en 1997, el índice estuvo más abajo solo el 6,4% de los días.",
-      "titulo_busqueda": "¿Está más barato Brasil para los argentinos después de la caída del real?",
+      "titulo": "Brasil volvió a encarecerse: 8,5% en dos semanas para los argentinos",
+      "bajada": "El 19 de noviembre Brasil tocó su punto más barato para los argentinos desde abril de 2025. Desde ahí se dio vuelta: en las dos semanas siguientes se encareció 8,5%, porque el real se recuperó y el dólar subió acá. Un real pasó de $265,41 a $289,31. Aun así, Brasil sigue 7,7% más barato que el 9 de octubre, antes de la caída del real, y por debajo del promedio de 2026.",
+      "titulo_busqueda": "¿Está más barato Brasil para los argentinos?",
       "seccion": "MERCADOS",
       "formato": "Anatomía de un dato",
-      "numero": "11,7%",
-      "numero_label": "se abarató Brasil para los argentinos entre el 9 de octubre y el 13 de noviembre de 2026, según el tipo de cambio real bilateral del BCRA",
+      "numero": "8,5%",
+      "numero_label": "se encareció Brasil para los argentinos entre el 19 de noviembre y el 2 de diciembre de 2026, según el tipo de cambio real bilateral del BCRA",
       "fecha": "2026-11-15",
       "hora": "04:30",
       "archivo": "articulos/2026-11-15-brasil-mas-barato-real-cinco-semanas.html",
       "verificacion": "verificada",
       "fuentes": 6,
       "lectura": "30 seg → 6 min",
-      "numero_fuente": "BCRA itcrm-serie.xlsx (descargada 15/11/2026), ITCRB Brasil: 86,7466 (09/10/2026) -> 76,5908 (13/11/2026) = -11,71%. Recalculo propio A3500 (1.515,8766 -> 1.547,0336) / PTAX venta BCB SGS 1 (4,9892 -> 5,6518) x IPCA (oct 0,14%) / IPC INDEC (oct 2,2%), interpolacion geometrica diaria y replica de octubre para noviembre: -11,95%; 30/09-13/11 propio -9,20% vs BCRA -8,96%; nominal propio -9,91% vs ITCNB Brasil BCRA -10,05%. Contraste PPI (iProfesional 13/11): 'menor nivel desde mayo de 2025' = BCRA 11/11 77,78, ultima vez <= 08/05/2025 77,24. Superlativos: ultimo dia <= 76,59 = 22/04/2025 (76,48); caida a 35 dias <= -11,7% sin repetirse desde 18/04/2024 (racha con -19,77% el 23/01/2024); 701 de 10.909 dias por debajo (6,4%); solo el promedio anual de 2001 (70,34) por debajo de 76,59 (1999: 77,65). Ponderador Brasil sep-26 27,22% (China 24,91, zona euro 18,62)."
+      "numero_fuente": "BCRA itcrm-serie.xlsx (descargada 03/12/2026), ITCRB Brasil: 73,7546 (19/11/2026, minimo desde 13/04/2025 73,6174) -> 80,0327 (02/12/2026) = +8,51%. Recalculo propio A3500 (1.562,9893 -> 1.617,5855, +3,49%) / PTAX venta BCB SGS 1 (5,8889 -> 5,5912, -5,06%) x IPCA (oct 0,14% replicado) / IPC INDEC (oct 2,17% replicado): +8,06%; nominal propio real en pesos 265,41 -> 289,31 +9,00% vs ITCNB Brasil BCRA +9,22%. Contraste iProfesional 03/12/2026 (conversor BCB): real ~289 pesos, dolar en Brasil 5,93 hacia el 21/11 -> 5,57. 9/10 86,6674 -> 2/12 -7,66%; 13/11 revisado 76,3502 (planilla 15/11: 76,5908). Suba a 13 dias >= 8,51% por ultima vez el 26/10/2025 (+10,7%). 1.020 de 10.928 dias < 80,03 (9,3%); promedios anuales < 80,03: 1999 77,65 y 2001 70,34; 2026 hasta 2/12 85,68; 2025 85,36. R$ por $1.000.000: 19/11 3.768, 2/12 3.457 (-8,3%), 9/10 3.291. Ponderador Brasil sep-26 27,22% (China 24,91). Scripts _privado/brasil_dic/.",
+      "publicada_original": "2026-11-15",
+      "actualizaciones": 1,
+      "actualizada": "2026-12-03"
     },
     {
       "id": "2026-11-15-la-serenisima-gano-por-el-dolar-negocio-perdio",
