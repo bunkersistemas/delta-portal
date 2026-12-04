@@ -1,11 +1,29 @@
 {
-  "generado": "2026-12-04T07:00",
+  "generado": "2026-12-04T12:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3600116",
+      "fuente": "CNV",
+      "fecha": "2026-12-04T10:50",
+      "entidad": "GRUPO ST S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - HECHO RELEVANTE – FIRMA DE ACUERDO PARA INCORPORAR PARAKEET CAPITAL S.A. Y NEUQUÉN PYMES S.G.R.",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/F44C86C3-2392-40DB-BED6-AB4366306C2F"
+    },
+    {
+      "id": "cnv-3600094",
+      "fuente": "CNV",
+      "fecha": "2026-12-04T09:44",
+      "entidad": "CELULOSA ARGENTINA",
+      "tipo": "judicial",
+      "descripcion": "INFORMACIÓN JUDICIAL - DE NUESTRA MAYOR CONSIDERACIÓN: NOS DIRIGIMOS A USTEDES CON RELACIÓN AL CONCURSO PREVENTIVO DE LA SOCIEDAD CONTROLADA FORESTADORA TAPEBICUÁ S.A.U. (“FORESTADORA”), QUE TRAMITA ANTE EL JUZGADO NACIONA",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/9AE7B1D3-EA37-4190-99F8-F9C18C1E9D53"
+    },
     {
       "id": "cnv-3600039",
       "fuente": "CNV",
@@ -1688,6 +1706,7 @@
     "sec-0001104659-26-134379": "2026-12-03",
     "sec-0001114700-26-000085": "2026-11-16",
     "sec-0001114700-26-000087": "2026-11-24",
+    "sec-0001114700-26-000091": "2026-12-04",
     "sec-0001193125-26-452609": "2026-11-09",
     "sec-0001193125-26-454388": "2026-11-10",
     "sec-0001193125-26-455705": "2026-11-10",
@@ -1705,6 +1724,7 @@
     "sec-0001193125-26-482854": "2026-12-01",
     "sec-0001193125-26-484331": "2026-12-02",
     "sec-0001193125-26-485907": "2026-12-03",
+    "sec-0001193125-26-487685": "2026-12-04",
     "sec-0001292814-26-005144": "2026-11-04",
     "sec-0001292814-26-005150": "2026-11-05",
     "sec-0001292814-26-005162": "2026-11-06",
