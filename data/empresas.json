@@ -1,11 +1,83 @@
 {
-  "generado": "2026-12-03T17:00",
+  "generado": "2026-12-03T21:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3600039",
+      "fuente": "CNV",
+      "fecha": "2026-12-03T19:05",
+      "entidad": "BANCO MACRO SA",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/58C8ADC2-7254-4A4A-BFF6-5EEEDD37C7A3"
+    },
+    {
+      "id": "cnv-3600010",
+      "fuente": "CNV",
+      "fecha": "2026-12-03T18:30",
+      "entidad": "FARMCITY SA",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - INICIO DE PROCESO DE FUSION FARMFOODS SA",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/5AA4A429-F8CD-4A25-8A7E-4351C33B5C47"
+    },
+    {
+      "id": "cnv-3599993",
+      "fuente": "CNV",
+      "fecha": "2026-12-03T18:19",
+      "entidad": "CIA. DE TRANSPORTE DE ENERGIA ELECTRICA",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE_ RECOMPRA DIARIA DE ACCIONES",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/FA860F0C-DD2D-459F-9CA0-AA6DA73B98DE"
+    },
+    {
+      "id": "cnv-3599702",
+      "fuente": "CNV",
+      "fecha": "2026-12-03T18:10",
+      "entidad": "GRUPO CLARÍN S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - HECHO RELEVANTE ADQUISICIÓN DE PARTICIPACIÓN",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/3398275E-9F24-43CD-9862-1B207DD5579F"
+    },
+    {
+      "id": "cnv-3599974",
+      "fuente": "CNV",
+      "fecha": "2026-12-03T18:03",
+      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS.",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/EC56CB0F-72E0-4B3E-A2FA-67E1F7FAFD8B"
+    },
+    {
+      "id": "cnv-3599776",
+      "fuente": "CNV",
+      "fecha": "2026-12-03T17:26",
+      "entidad": "BANCO VOII S.A",
+      "tipo": "balance",
+      "descripcion": "INFORMACIÓN FINANCIERA - RESEÑA INFORMATIVA: RESULTADOS DEL TERCER TRIMESTRE 2026",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/7EA94BF4-4E76-4473-B203-C09BF1327E59"
+    },
+    {
+      "id": "cnv-3599905",
+      "fuente": "CNV",
+      "fecha": "2026-12-03T17:07",
+      "entidad": "IRSA INVERSIONES Y REPRESENTACIONES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - HR RECOMPRA ACCIONES DICIEMBRE 2026",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/C4592A29-708C-447F-8D4A-8790AA0D7B09"
+    },
+    {
+      "id": "cnv-3599893",
+      "fuente": "CNV",
+      "fecha": "2026-12-03T17:01",
+      "entidad": "EMPRESA DISTRIBUIDORA Y COMERCIALIZADORA NORTE SA",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - CAPITALIZACIÓN DE CRÉDITOS EN EDENOR INVERSIONES SAU",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/AA629AB9-C0BB-4D71-B34F-F23237E49804"
+    },
     {
       "id": "cnv-3599450",
       "fuente": "CNV",
@@ -1687,6 +1759,7 @@
     "sec-0000931427-26-000016": "2026-11-13",
     "sec-0000933267-26-000077": "2026-11-03",
     "sec-0000933267-26-000088": "2026-11-30",
+    "sec-0000933267-26-000090": "2026-12-03",
     "sec-0001034957-26-000080": "2026-11-05",
     "sec-0001034957-26-000082": "2026-11-09",
     "sec-0001034957-26-000085": "2026-11-20",
@@ -1722,6 +1795,7 @@
     "sec-0001104659-26-133118": "2026-12-01",
     "sec-0001104659-26-133407": "2026-12-01",
     "sec-0001104659-26-133856": "2026-12-02",
+    "sec-0001104659-26-134379": "2026-12-03",
     "sec-0001114700-26-000085": "2026-11-16",
     "sec-0001114700-26-000087": "2026-11-24",
     "sec-0001193125-26-452609": "2026-11-09",
@@ -1757,6 +1831,7 @@
     "sec-0001292814-26-005269": "2026-11-12",
     "sec-0001292814-26-005396": "2026-11-25",
     "sec-0001292814-26-005442": "2026-12-01",
+    "sec-0001292814-26-005454": "2026-12-03",
     "sec-0001342874-26-000050": "2026-11-03",
     "sec-0001342874-26-000052": "2026-11-04",
     "sec-0001517399-26-000036": "2026-11-30",
