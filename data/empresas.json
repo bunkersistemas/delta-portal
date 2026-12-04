@@ -1,11 +1,29 @@
 {
-  "generado": "2026-12-04T12:00",
+  "generado": "2026-12-04T17:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3600348",
+      "fuente": "CNV",
+      "fecha": "2026-12-04T16:36",
+      "entidad": "MOLINOS AGRO S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - HECHO RELEVANTE - MOLINOS AGRO S.A. - PAGO DE DIVIDENDOS EN EFECTIVO",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/70519C9F-2BA3-483A-A203-5A8645CFDFE4"
+    },
+    {
+      "id": "cnv-3600291",
+      "fuente": "CNV",
+      "fecha": "2026-12-04T15:01",
+      "entidad": "CIA. DE TRANSPORTE DE ENERGIA ELECTRICA",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE_ RECOMPRA DIARIA DE ACCIONES",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/64C151E9-5587-43E5-965C-BBB4248B5A57"
+    },
     {
       "id": "cnv-3600116",
       "fuente": "CNV",
