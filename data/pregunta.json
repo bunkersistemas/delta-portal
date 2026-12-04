@@ -1,14 +1,14 @@
 {
   "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
-  "fecha": "2026-12-03",
-  "pregunta": "Entre septiembre de 2025 y septiembre de 2026, la canasta básica total del INDEC, la que marca la línea de pobreza, subió 38,7% y el sueldo en blanco, 31,2%. Una familia de cuatro que estaba justo en la línea y cuyo ingreso subió como el sueldo en blanco, ¿dónde quedó un año después?",
+  "fecha": "2026-12-04",
+  "pregunta": "A un empleado soltero que cobró $3,8 millones brutos por mes en 2026, las retenciones de Ganancias le van a sumar $491.745 en el año, pero el impuesto que le corresponde es $192.578. ¿Por qué le retuvieron de más?",
   "opciones": [
-    "Debajo de la línea de pobreza: su ingreso subió menos que la canasta, aunque haya cobrado 31,2% más.",
-    "Arriba de la línea: con 31,2% de aumento le ganó a la inflación del año.",
-    "Justo en la línea: si el sueldo y la canasta suben, la familia queda igual."
+    "Porque la retención de diciembre se calcula con deducciones y tramos acumulados a diciembre, y la liquidación anual usa los del período anual, que son 7,8% más altos.",
+    "Porque el aguinaldo paga una alícuota especial más alta que el sueldo y después se corrige.",
+    "Porque la empresa se equivocó en el cálculo y tiene que reclamarle la diferencia a ARCA."
   ],
   "correcta": 0,
-  "explicacion": "La línea de pobreza no es fija: es el costo de la canasta básica total, y el INDEC la actualiza todos los meses con los precios. Una familia es pobre si su ingreso no alcanza para comprarla. Si el ingreso sube 31,2% y la canasta 38,7%, el ingreso queda corto aunque haya subido: según la nota, esa familia quedó $88.987 por debajo de la línea. Lo que importa no es cuánto aumenta el ingreso, sino cuánto aumenta comparado con lo que tiene que comprar.",
-  "nota": "articulos/2026-12-02-canasta-pobreza-sube-mas-que-sueldo-en-blanco.html",
+  "explicacion": "La retención de Ganancias es acumulativa: cada mes la empresa suma lo cobrado desde enero y aplica las deducciones y la escala acumuladas hasta ese mes. En la tabla de diciembre, seis meses van con los valores de enero y seis con los de julio, que subieron por inflación. La liquidación anual, en cambio, toma los doce meses con los valores actualizados, 7,8% más altos. Con deducciones mayores y tramos más anchos, el impuesto final da menos que lo retenido, y la diferencia ($299.167, el 61%) vuelve con el sueldo que se paga después de la liquidación anual. No es un error de la empresa ni un impuesto especial al aguinaldo.",
+  "nota": "articulos/2026-12-03-ganancias-devuelve-6-de-cada-10-pesos.html",
   "leccion": ""
 }
