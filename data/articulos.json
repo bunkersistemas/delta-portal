@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-03T21:25:31-03:00",
+    "actualizado": "2026-12-04T07:44:03-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-04-alquiler-vieja-ley-casa-propia-doble-que-nuevo",
+      "titulo": "Un alquiler de la vieja ley cuesta hoy el doble que uno nuevo",
+      "bajada": "La ley de alquileres se derogó en diciembre de 2023, pero el índice que fijaba siguió ajustando los contratos firmados en sus últimas semanas. Un dos ambientes porteño alquilado ese mes y ajustado cada seis meses con ese índice, el coeficiente Casa Propia, pasó de $348.091 a $1.828.086 por mes: se multiplicó por 5,25. En el mismo lapso, el precio publicado de un dos ambientes nuevo se multiplicó por 2,37 y hoy es $825.180. Esos contratos de tres años vencen este mes.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "2,2 veces",
+      "numero_label": "lo que cuesta un dos ambientes porteño alquilado en dic-2023 con la ley derogada y el coeficiente Casa Propia frente a uno nuevo, octubre de 2026",
+      "fecha": "2026-12-04",
+      "hora": "08:30",
+      "archivo": "articulos/2026-12-04-alquiler-vieja-ley-casa-propia-doble-que-nuevo.html",
+      "verificacion": "verificada",
+      "fuentes": 9,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "Coeficiente Casa Propia oficial (PDF ene27), contrato dic-2023 con ajustes semestrales jun-24..jun-26, producto de coeficientes ene-24..jun-26 = 5,251747 (semestres 1,564964 / 1,669655 / 1,439254 / 1,216949 / 1,147527); convencion dic..may da 5,46. IDECBA MI_DAP_AX15 2 amb 43 m2: dic-23 $348.091,06, oct-26 $825.180,45 (provisorio) = x2,3706; contrato $1.828.086; ratio 2,2154. Recalculo desde INDEC indice_salarios.csv (IS_indice_total, 0,9 x variacion del promedio movil 12 meses, cierre t-4): 35 de 47 coeficientes exactos (mar-23..dic-24, feb..jun-25, jun-26..ene-27); ene-25 y jul-25..may-26 oficial 0,05-0,53 pp mas bajo, sin revision en vintages INDEC 05_25..03_26; recalculo da 5,4454. Contrastes: Rio Negro 07/11/2024 ajuste dic-24 66,97% (nuestro 66,97%); Zonaprop Index oct-26 2 amb 50 m2 $334.888 (dic-23) -> $909.058 = x2,7145, ratio 1,93; ICL BCRA 01/12/23 6,69 -> 01/12/25 28,77 = x4,30 vs CCP 4,5766 y mercado 1,9492. IPC INDEC nacional dic-23 3533,1922 -> oct-26 12785,9321 = x3,6188; real contrato +45,1%, mercado -34,5%. Ajuste anual: x4,5766, ratio 1,93. Ley 27.737 art. 5 (BO 17/10/2023); DNU 70/2023 art. 249."
+    },
     {
       "id": "2026-12-03-ganancias-devuelve-6-de-cada-10-pesos",
       "titulo": "Ganancias le devolverá 6 de cada 10 pesos retenidos en 2026 a un sueldo de $3,8 millones",

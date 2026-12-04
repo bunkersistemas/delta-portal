@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 21:25:00 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:44:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>Un alquiler de la vieja ley cuesta hoy el doble que uno nuevo</title>
+      <link>https://coninteres.com/articulos/2026-12-04-alquiler-vieja-ley-casa-propia-doble-que-nuevo.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-04-alquiler-vieja-ley-casa-propia-doble-que-nuevo.html</guid>
+      <pubDate>Fri, 04 Dec 2026 08:30:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>La ley de alquileres se derogó en diciembre de 2023, pero el índice que fijaba siguió ajustando los contratos firmados en sus últimas semanas. Un dos ambientes porteño alquilado ese mes y ajustado cada seis meses con ese índice, el coeficiente Casa Propia, pasó de $348.091 a $1.828.086 por mes: se multiplicó por 5,25. En el mismo lapso, el precio publicado de un dos ambientes nuevo se multiplicó por 2,37 y hoy es $825.180. Esos contratos de tres años vencen este mes.</description>
+      <ci:numero>2,2 veces</ci:numero>
+      <ci:numeroEtiqueta>lo que cuesta un dos ambientes porteño alquilado en dic-2023 con la ley derogada y el coeficiente Casa Propia frente a uno nuevo, octubre de 2026</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-04-alquiler-vieja-ley-casa-propia-doble-que-nuevo.png" length="54845" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-04-alquiler-vieja-ley-casa-propia-doble-que-nuevo.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>Ganancias le devolverá 6 de cada 10 pesos retenidos en 2026 a un sueldo de $3,8 millones</title>
       <link>https://coninteres.com/articulos/2026-12-03-ganancias-devuelve-6-de-cada-10-pesos.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>caída real del peculio pagado a las personas presas en cárceles federales, enero-octubre de 2026 contra enero-octubre de 2024</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-10-17-presos-federales-peculio-74-por-ciento-menos.png" length="68667" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-10-17-presos-federales-peculio-74-por-ciento-menos.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>¿Falta oro en el Banco Central después de mandar 1.000 lingotes a Londres?</title>
-      <link>https://coninteres.com/articulos/2026-11-27-oro-bcra-londres-auditoria-agn.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-11-27-oro-bcra-londres-auditoria-agn.html</guid>
-      <pubDate>Fri, 27 Nov 2026 08:30:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>MERCADOS</category>
-      <description>No: la Auditoría General de la Nación cuenta 1.984.962 onzas, las mismas que antes de los cuatro envíos de 2024. Lo que cambió es cómo se tienen: casi un tercio ya no son barras propias sino un derecho sobre oro en una cuenta del BIS. Y la AGN no pudo ver la póliza del seguro ni los contratos de las operaciones con oro que en 2025 costaron US$1.023 millones.</description>
-      <ci:numero>1.984.962</ci:numero>
-      <ci:numeroEtiqueta>onzas troy de oro del Banco Central según la auditoría de la AGN, las mismas que antes de mandar 1.000 barras a Londres en 2024</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-11-27-oro-bcra-londres-auditoria-agn.png" length="59114" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-11-27-oro-bcra-londres-auditoria-agn.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>
