@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-04T17:19:18-03:00",
+    "actualizado": "2026-12-04T21:44:58-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-04-ocho-de-cada-diez-asalariados-debajo-piso-ganancias",
+      "titulo": "Ocho de cada diez asalariados en blanco cobran menos que el piso de Ganancias",
+      "bajada": "Ganancias es un impuesto de una minoría de los sueldos. En mayo, 5,69 millones de los 7,07 millones de asalariados que aportan a la jubilación nacional cobraron $3 millones o menos en total, según la Seguridad Social; el piso de Ganancias de un empleado soltero en ese semestre era $3.000.046 brutos, según las tablas de ARCA. Solo 1,38 millones lo superaban, y no todos pagan: con hijos, cónyuge o alquiler el piso sube.",
+      "titulo_busqueda": "¿Cuántos trabajadores pagan Ganancias?",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "80,5%",
+      "numero_label": "asalariados que aportan a la jubilación nacional que cobraron en mayo de 2026 menos que el piso de Ganancias de un soltero",
+      "fecha": "2026-12-04",
+      "hora": "21:45",
+      "archivo": "articulos/2026-12-04-ocho-de-cada-diez-asalariados-debajo-piso-ganancias.html",
+      "verificacion": "verificada",
+      "fuentes": 6,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "BESS activos II trim. 2026 cuadro 1.1.2.j (mayo 2026): total 7.069.650; tramos hasta $3.000.000,00 suman 5.690.388 (80,49%), desde $3.000.000,01 1.379.262 (19,51%); suma de tramos = total. Piso soltero ARCA ene-jun 2026: acumulados a mayo GNI 2.146.584,38 + DE c2 10.303.605,01 = 12.450.189,39 / 5 = 2.490.037,88 neto / 0,83 = 3.000.045,64 bruto; casado 2 hijos 3.302.178,85 / 0,83 = 3.978.528,73; >$4M 791.621 (11,20%). Mayo 2025 (BESS II-2025): piso 2.280.557,89, >2,2M 1.503.594 (20,83%), >2,3M 1.385.422 (19,19%) de 7.219.210. Varones >3M 949.326/4.455.943 = 21,30%; mujeres 429.904/2.613.147 = 16,45%. Contrastes: informe JGM al Congreso 2025 via iProfesional 28/08/2025: 999.507 empleados con retencion jun-25 (370.916 jun-24); EPH 2T-26 microdatos: asalariados con descuento jubilatorio P21 > 2.490.037,88 = 10,11% (PONDIIO)."
+    },
     {
       "id": "2026-12-04-educacion-gba-cuotas-mas-caras-desde-2017",
       "titulo": "Descontada la inflación, la educación en el Gran Buenos Aires no costaba tanto desde 2017",
