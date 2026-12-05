@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 07:34:00 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:30:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>Chile quedó más barato para los argentinos que en el verano de 2025</title>
+      <link>https://coninteres.com/articulos/2026-12-05-chile-mas-barato-que-verano-2025.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-05-chile-mas-barato-que-verano-2025.html</guid>
+      <pubDate>Sat, 05 Dec 2026 12:40:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>MERCADOS</category>
+      <description>Chile ya está 2,1% más barato para los argentinos que en enero de 2025, el mes más barato de aquel verano, y con el mismo recargo de 30% en la tarjeta. Descontada la inflación de los dos países, se abarató 19,7% entre octubre de 2025 y octubre de 2026, según el índice del BCRA. Un sueldo que le empató a la inflación compra en Chile 23% más que hace un año.</description>
+      <ci:numero>−19,7%</ci:numero>
+      <ci:numeroEtiqueta>cuánto se abarató Chile para los argentinos entre octubre de 2025 y octubre de 2026, descontada la inflación de los dos países</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-05-chile-mas-barato-que-verano-2025.png" length="57554" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-05-chile-mas-barato-que-verano-2025.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>Las bebidas alcohólicas subieron la mitad que la inflación, y el vino menos de un cuarto</title>
       <link>https://coninteres.com/articulos/2026-12-05-bebidas-alcoholicas-mitad-inflacion-vino.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>lo que ingresó Palmeiras entre julio de 2025 y junio de 2026 en relación con Estudiantes, en dólares</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-11-28-palmeiras-estudiantes-ingresos-final-libertadores.png" length="56485" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-11-28-palmeiras-estudiantes-ingresos-final-libertadores.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>La cuota de la prepaga subió 34,6% en un año, más que la inflación</title>
-      <link>https://coninteres.com/articulos/2026-11-28-prepagas-aumento-anual-diciembre-superintendencia.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-11-28-prepagas-aumento-anual-diciembre-superintendencia.html</guid>
-      <pubDate>Sat, 28 Nov 2026 18:45:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>Con el aumento de diciembre, la cuota de las prepagas cerró el año por encima de la inflación que las propias empresas usaron de referencia. Según los precios que declararon ante la Superintendencia de Servicios de Salud, quedó 34,6% más cara que en diciembre de 2025, en promedio por afiliado, contra una inflación de 33,1% en esos doce meses. Diciembre suma 2,48%, contra un IPC de octubre de 2,2%.</description>
-      <ci:numero>34,6%</ci:numero>
-      <ci:numeroEtiqueta>aumento de la cuota de las prepagas entre diciembre de 2025 y diciembre de 2026, promedio ponderado por afiliados</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-11-28-prepagas-aumento-anual-diciembre-superintendencia.png" length="58200" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-11-28-prepagas-aumento-anual-diciembre-superintendencia.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>
