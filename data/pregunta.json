@@ -1,14 +1,14 @@
 {
   "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
-  "fecha": "2026-12-04",
-  "pregunta": "A un empleado soltero que cobró $3,8 millones brutos por mes en 2026, las retenciones de Ganancias le van a sumar $491.745 en el año, pero el impuesto que le corresponde es $192.578. ¿Por qué le retuvieron de más?",
+  "fecha": "2026-12-05",
+  "pregunta": "Un dos ambientes porteño alquilado en diciembre de 2023 con la ley derogada y ajustado cada seis meses con el coeficiente Casa Propia cuesta hoy $1.828.086 por mes. Uno nuevo se publica a $825.180. ¿Por qué el contrato viejo quedó tan arriba?",
   "opciones": [
-    "Porque la retención de diciembre se calcula con deducciones y tramos acumulados a diciembre, y la liquidación anual usa los del período anual, que son 7,8% más altos.",
-    "Porque el aguinaldo paga una alícuota especial más alta que el sueldo y después se corrige.",
-    "Porque la empresa se equivocó en el cálculo y tiene que reclamarle la diferencia a ARCA."
+    "Porque el coeficiente sigue la suba promedio de los salarios de los doce meses anteriores, con cuatro meses de atraso, y siguió dando aumentos altos cuando la inflación ya había bajado.",
+    "Porque el coeficiente Casa Propia es la inflación de cada mes más un recargo fijo que la ley le sumaba al inquilino.",
+    "Porque la ley derogada obligaba a ajustar el alquiler todos los meses, en lugar de una vez por año."
   ],
   "correcta": 0,
-  "explicacion": "La retención de Ganancias es acumulativa: cada mes la empresa suma lo cobrado desde enero y aplica las deducciones y la escala acumuladas hasta ese mes. En la tabla de diciembre, seis meses van con los valores de enero y seis con los de julio, que subieron por inflación. La liquidación anual, en cambio, toma los doce meses con los valores actualizados, 7,8% más altos. Con deducciones mayores y tramos más anchos, el impuesto final da menos que lo retenido, y la diferencia ($299.167, el 61%) vuelve con el sueldo que se paga después de la liquidación anual. No es un error de la empresa ni un impuesto especial al aguinaldo.",
-  "nota": "articulos/2026-12-03-ganancias-devuelve-6-de-cada-10-pesos.html",
+  "explicacion": "El coeficiente Casa Propia no mide la inflación del mes: cada valor es el 90% de la suba mensual promedio de los salarios de los últimos doce meses, con cuatro meses de atraso. Como los sueldos de fines de 2023 y principios de 2024 subieron mucho, el índice siguió dando subas altas (8,2% por mes en diciembre de 2024) cuando los precios ya se habían calmado. Mientras tanto, con la ley derogada aumentó la oferta y los alquileres nuevos subieron menos que la inflación. Por eso el contrato se multiplicó por 5,25 y el precio publicado, por 2,37. No había recargo fijo, y el ajuste era cada seis meses como mínimo, no mensual.",
+  "nota": "articulos/2026-12-04-alquiler-vieja-ley-casa-propia-doble-que-nuevo.html",
   "leccion": ""
 }
