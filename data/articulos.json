@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-05T12:30:50-03:00",
+    "actualizado": "2026-12-05T17:32:42-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-05-inflacion-mas-pobres-mas-ricos-quintiles",
+      "titulo": "Desde 2024, la inflación de los más pobres fue 15 puntos menor que la de los más ricos",
+      "bajada": "Se suele decir que la inflación siempre golpea más a los pobres. Desde 2024 no fue así. Con los precios del INDEC y lo que gasta cada quinto de hogares según su ingreso, calculamos que de enero de 2024 a octubre de 2026 la canasta del 20% con menos ingresos subió 265,2% y la del 20% con más ingresos, 280,6%. La comida, que pesa el doble en los hogares pobres, subió menos que el resto. En 2023 había sido al revés.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "15 puntos",
+      "numero_label": "cuánto menos subió la canasta del 20% de hogares con menos ingresos que la del 20% con más ingresos, de enero de 2024 a octubre de 2026",
+      "fecha": "2026-12-05",
+      "hora": "17:40",
+      "archivo": "articulos/2026-12-05-inflacion-mas-pobres-mas-ricos-quintiles.html",
+      "verificacion": "verificada",
+      "fuentes": 4,
+      "lectura": "30 seg → 7 min",
+      "numero_fuente": "Calculo propio (_privado/dens/quintiles.py): IPC nacional INDEC por divisiones base dic-16 (data/ipc-divisiones.json, serie_ipc_divisiones.csv) ponderado con la estructura de gasto por quintil de IPCF de la ENGHo 2017-18 (cuadros_engho_2017_2018_informe_ingresos.xls, cuadro 2), Lowe a precios de dic-16 con indice medio nov-17/nov-18. dic-23 -> oct-26: Q1 265,22, Q2 272,79, Q3 274,85, Q4 276,90, Q5 280,58 (dif 15,36); control pesos vigentes 262,14 vs oficial 261,88. Variante proporciones ENGHo aplicadas en dic-23: Q1 298,26, Q5 313,38 (dif 15,12). Anual Q1/Q5: 2023 213,63/205,79; 2024 118,19/125,89; 2025 31,82/32,38; ene-oct26 26,98/27,26. Contraste UTDT Gonzalez-Rozada 'Brechas de inflacion' cuadro 1: dic-24 111,83/121,04; dic-25 31,18/31,86; encadenado dic-23->dic-25 177,9/191,5 (13,6) vs propio 187,63/199,05 (11,4); oct-26 i.a. 33,50/33,00 vs propio 34,04/34,21 (signo distinto, <1 punto: no se afirma). EPH 2T26 IPCF deciles: decil 2 hasta $266.667, decil 9 desde $950.000."
+    },
     {
       "id": "2026-12-05-chile-mas-barato-que-verano-2025",
       "titulo": "Chile quedó más barato para los argentinos que en el verano de 2025",
