@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-04T21:44:58-03:00",
+    "actualizado": "2026-12-05T07:34:04-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-05-bebidas-alcoholicas-mitad-inflacion-vino",
+      "titulo": "Las bebidas alcohólicas subieron la mitad que la inflación, y el vino menos de un cuarto",
+      "bajada": "Entre octubre de 2025 y octubre de 2026, los precios del Gran Buenos Aires subieron 33,0% y las bebidas alcohólicas, 17,3%, según el INDEC. El vino común quedó todavía más atrás: el litro subió 7,5% y cuesta $2.361,62. Descontada la inflación, agosto, septiembre y octubre de 2026 son los tres meses con el vino más barato desde que el INDEC publica su precio, en 2016. La cerveza, en cambio, subió 25,7%.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "17,3%",
+      "numero_label": "suba de las bebidas alcohólicas en un año en el Gran Buenos Aires, octubre de 2025 a octubre de 2026, contra 33,0% de inflación",
+      "fecha": "2026-12-05",
+      "hora": "08:30",
+      "archivo": "articulos/2026-12-05-bebidas-alcoholicas-mitad-inflacion-vino.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 5 min",
+      "numero_fuente": "INDEC informe IPC oct-26 p.17: Bebidas alcoholicas interanual GBA 17,3 (Pampeana 14,8, NEA 16,7, NOA 12,9, Cuyo 12,5, Patagonia 16,7); p.6 NG 33,0/33,4/35,9/33,0/33,0/30,4. Recalculo serie_ipc_aperturas.csv codigo 02.1 GBA oct-26/oct-25 = 1,173 (v_i_a 17,3), serie_ipc_divisiones.csv codigo 0 GBA x1,32997. Real 1,173/1,330 = -11,8%. Contraste IPCBA oct-26 (ir_2026_2069.pdf cuadro C.1/anexo): Bebidas alcoholicas 2.415,80, +21,3% i.a.; NG 2.695,00, +32,5%. Precios promedio GBA (p.13 y sh_ipc_precios_promedio.xls): vino comun 2.197,14 -> 2.361,62 (+7,5%), cerveza botella 3.543,29 -> 4.455,68 (+25,7%). Superlativos: vino en pesos de oct-26, minimos sep-26 2.358, oct-26 2.362, ago-26 2.409 (127 meses desde abr-16; max nov-17 4.667). Precio relativo 02.1 (dic16=100) oct-26 minimo de la serie en Pampeana 68,49 (previo sep-26 68,88), NOA 63,06 (63,43), Cuyo 62,00 (62,84); GBA 73,52, mas bajo desde mar-21 (min ene-21 69,39)."
+    },
     {
       "id": "2026-12-04-ocho-de-cada-diez-asalariados-debajo-piso-ganancias",
       "titulo": "Ocho de cada diez asalariados en blanco cobran menos que el piso de Ganancias",
