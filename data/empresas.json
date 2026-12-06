@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-05T21:05",
+  "generado": "2026-12-06T07:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
@@ -1477,192 +1477,16 @@
       "tipo": "balance",
       "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - FORMULARIO DOCUMENTACIÓN PRESENTADA - ESTADOS CONTABLES AL 30/09/2026",
       "url": "https://aif2.cnv.gov.ar/Presentations/publicview/30B996C0-6C45-423C-ABF2-F4454A2C2F2C"
-    },
-    {
-      "id": "cnv-3590013",
-      "fuente": "CNV",
-      "fecha": "2026-11-05T19:03",
-      "entidad": "BANCO MACRO SA",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICIÓN DE ACCIONES PROPIAS EN LOS TÉRMINOS DEL ART. 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/4AB665C0-BF15-4F25-AAF6-874BF503D4E4"
-    },
-    {
-      "id": "cnv-3589994",
-      "fuente": "CNV",
-      "fecha": "2026-11-05T18:22",
-      "entidad": "LOMA NEGRA CIASA",
-      "tipo": "hecho",
-      "descripcion": "HECHO RELEVANTE",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/362B9557-2374-4E69-BDD2-8B3775C7080F"
-    },
-    {
-      "id": "cnv-3589949",
-      "fuente": "CNV",
-      "fecha": "2026-11-05T18:08",
-      "entidad": "LOMA NEGRA CIASA",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN COMERCIAL - HECHO RELEVANTE - ACUERDO CON PARTE RELACIONADA.",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/77ADF5F2-F17B-43A2-BBA2-A33325DCEB15"
-    },
-    {
-      "id": "cnv-3589970",
-      "fuente": "CNV",
-      "fecha": "2026-11-05T17:47",
-      "entidad": "A3 MERCADOS S.A",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - 05.11.2026 - INFORME DIARIO PROGRAMA RECOMPRA DE ACCIONES PROPIAS",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/84019ED5-421B-4C51-B199-5C1628043DE7"
-    },
-    {
-      "id": "cnv-3589829",
-      "fuente": "CNV",
-      "fecha": "2026-11-05T17:38",
-      "entidad": "CABLEVISIÓN HOLDING S.A",
-      "tipo": "balance",
-      "descripcion": "INFORMACIÓN FINANCIERA - INVITACIÓN A LA PRESENTACIÓN DE LOS RESULTADOS DEL TERCER TRIMESTRE DE 2026",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/7F815E7B-816F-44A5-B731-4E825551288E"
-    },
-    {
-      "id": "cnv-3589833",
-      "fuente": "CNV",
-      "fecha": "2026-11-05T17:38",
-      "entidad": "GRUPO CLARÍN S.A",
-      "tipo": "balance",
-      "descripcion": "INFORMACIÓN FINANCIERA - INVITACIÓN A LA PRESENTACIÓN DE LOS RESULTADOS DEL TERCER TRIMESTRE DE 2026",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/3D349B80-757A-4922-9FC2-34140C9C4251"
-    },
-    {
-      "id": "cnv-3589959",
-      "fuente": "CNV",
-      "fecha": "2026-11-05T17:36",
-      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/B190FCE6-4E95-4A68-A8FA-7C6A735A8510"
-    },
-    {
-      "id": "cnv-3589922",
-      "fuente": "CNV",
-      "fecha": "2026-11-05T17:11",
-      "entidad": "CENTRAL PUERTO",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - CEPU - HR - INFORMA ADQUISICIÓN DE ACCIONES (05 11 26)",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/9B78AF5A-4B96-4DD0-9918-4D9FC2AA9D39"
-    },
-    {
-      "id": "cnv-3589753",
-      "fuente": "CNV",
-      "fecha": "2026-11-05T14:16",
-      "entidad": "BANCO COMAFI S.A",
-      "tipo": "hecho",
-      "descripcion": "HECHO RELEVANTE",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/7EF20AC0-61E6-4246-8E6D-90687B43BF3E"
-    },
-    {
-      "id": "cnv-3589715",
-      "fuente": "CNV",
-      "fecha": "2026-11-05T13:32",
-      "entidad": "CAJA DE VALORES S.A",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV Y BYMA DIGITAL 8605 NOVIEMBRE",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/382A68BF-890A-4F12-95BF-20C5ED1FD82C"
-    },
-    {
-      "id": "cnv-3589711",
-      "fuente": "CNV",
-      "fecha": "2026-11-05T13:32",
-      "entidad": "CAJA DE VALORES S.A",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV Y BYMA DIGITAL 8603 NOVIEMBRE",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/9A455D26-32BF-46C0-802C-252B82DC4A6D"
-    },
-    {
-      "id": "cnv-3589583",
-      "fuente": "CNV",
-      "fecha": "2026-11-05T11:59",
-      "entidad": "AEROPUERTOS ARGENTINA 2000 S.A",
-      "tipo": "financiamiento",
-      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - INFORMA RESCATE DE LA TOTALIDAD DE LAS OBLIGACIONES NEGOCIABLES SERIE 2017",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/F3AF800C-7048-49AA-9021-7C6BF3FE7CF7"
-    },
-    {
-      "id": "cnv-3589581",
-      "fuente": "CNV",
-      "fecha": "2026-11-05T11:59",
-      "entidad": "AEROPUERTOS ARGENTINA 2000 S.A",
-      "tipo": "financiamiento",
-      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - INFORMA RESCATE DE LA TOTALIDAD DE LAS OBLIGACIONES NEGOCIABLES CON VENCIMIENTO EN 2028",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/DD4706A9-4288-46F8-84C0-6A4765210495"
-    },
-    {
-      "id": "cnv-3589580",
-      "fuente": "CNV",
-      "fecha": "2026-11-05T11:59",
-      "entidad": "AEROPUERTOS ARGENTINA 2000 S.A",
-      "tipo": "financiamiento",
-      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - INFORMA RESCATE DE LA TOTALIDAD DE LAS OBLIGACIONES NEGOCIABLES SERIE 2020",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/50E8A26C-7676-42B4-AF99-ACDD95F57295"
-    },
-    {
-      "id": "cnv-3589579",
-      "fuente": "CNV",
-      "fecha": "2026-11-05T11:59",
-      "entidad": "AEROPUERTOS ARGENTINA 2000 S.A",
-      "tipo": "financiamiento",
-      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - INFORMA RESCATE DE LA TOTALIDAD DE LAS OBLIGACIONES NEGOCIABLES GARANTIZADAS CLASE I SERIE 2021",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/257A577F-45E8-4484-BEBA-44B70CE9E45C"
-    },
-    {
-      "id": "cnv-3589495",
-      "fuente": "CNV",
-      "fecha": "2026-11-05T10:36",
-      "entidad": "IMPSA S.A",
-      "tipo": "balance",
-      "descripcion": "INFORMACIÓN FINANCIERA - TRANSCRIPCIÓN ESTADOS FINANCIEROS 30.06.2026",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/A9FE3352-629B-4FB0-B948-22C07AB75DFE"
-    },
-    {
-      "id": "cnv-3589450",
-      "fuente": "CNV",
-      "fecha": "2026-11-05T09:24",
-      "entidad": "A3 MERCADOS S.A",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - 04.11.2026 - INFORME DIARIO PROGRAMA RECOMPRA DE ACCIONES PROPIAS",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/EA753706-7195-4AC5-A0D6-D54F1A57C4F5"
-    },
-    {
-      "id": "sec-0001099590-26-000029",
-      "fuente": "SEC",
-      "fecha": "2026-11-05",
-      "entidad": "Mercado Libre",
-      "ticker": "MELI",
-      "tipo": "balance",
-      "descripcion": "10-Q balance trimestral",
-      "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959026000029/meli-20260930.htm"
-    },
-    {
-      "id": "sec-0001292814-26-005152",
-      "fuente": "SEC",
-      "fecha": "2026-11-05",
-      "entidad": "Pampa Energia",
-      "ticker": "PAM",
-      "tipo": "balance",
-      "descripcion": "6-K EX-99.1 2 ex99-1.htm EX-99.1 Free translation from the original prepared in Spanish for publication in Argentina UNAUDITED CONSOLIDATED CONDENSED INTERIM FINANCIAL STATEMENTS AS OF",
-      "url": "https://www.sec.gov/Archives/edgar/data/1469395/000129281426005152/pamfs3q26ar_6k.htm"
     }
   ],
   "anuncios": [],
   "sec_vistos": {
-    "sec-0000931427-26-000015": "2026-11-05",
     "sec-0000931427-26-000016": "2026-11-13",
     "sec-0000931427-26-000017": "2026-12-04",
     "sec-0000933267-26-000088": "2026-11-30",
     "sec-0000933267-26-000090": "2026-12-03",
-    "sec-0001034957-26-000080": "2026-11-05",
     "sec-0001034957-26-000082": "2026-11-09",
     "sec-0001034957-26-000085": "2026-11-20",
-    "sec-0001104659-26-123415": "2026-11-05",
     "sec-0001104659-26-123820": "2026-11-06",
     "sec-0001104659-26-123952": "2026-11-06",
     "sec-0001104659-26-125796": "2026-11-12",
@@ -1715,7 +1539,6 @@
     "sec-0001193125-26-484331": "2026-12-02",
     "sec-0001193125-26-485907": "2026-12-03",
     "sec-0001193125-26-487685": "2026-12-04",
-    "sec-0001292814-26-005150": "2026-11-05",
     "sec-0001292814-26-005162": "2026-11-06",
     "sec-0001292814-26-005168": "2026-11-06",
     "sec-0001292814-26-005170": "2026-11-06",
@@ -1732,8 +1555,6 @@
     "sec-0001292814-26-005454": "2026-12-03",
     "sec-0001517399-26-000036": "2026-11-30",
     "sec-0001554855-26-002449": "2026-11-30",
-    "sec-0001711375-26-000053": "2026-11-05",
-    "sec-0001711375-26-000055": "2026-11-05",
     "sec-0001711375-26-000057": "2026-11-12",
     "sec-0001711375-26-000063": "2026-11-17",
     "sec-0001711375-26-000066": "2026-11-23",

@@ -1,14 +1,14 @@
 {
   "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
-  "fecha": "2026-12-05",
-  "pregunta": "Un dos ambientes porteño alquilado en diciembre de 2023 con la ley derogada y ajustado cada seis meses con el coeficiente Casa Propia cuesta hoy $1.828.086 por mes. Uno nuevo se publica a $825.180. ¿Por qué el contrato viejo quedó tan arriba?",
+  "fecha": "2026-12-06",
+  "pregunta": "De enero de 2024 a octubre de 2026, la canasta del 20% de hogares con menos ingresos subió 265,2% y la del 20% con más ingresos, 280,6%, con los mismos precios del INDEC. ¿Qué explica la diferencia?",
   "opciones": [
-    "Porque el coeficiente sigue la suba promedio de los salarios de los doce meses anteriores, con cuatro meses de atraso, y siguió dando aumentos altos cuando la inflación ya había bajado.",
-    "Porque el coeficiente Casa Propia es la inflación de cada mes más un recargo fijo que la ley le sumaba al inquilino.",
-    "Porque la ley derogada obligaba a ajustar el alquiler todos los meses, en lugar de una vez por año."
+    "Que los hogares de menos ingresos recibieron más ayuda social, y eso baja su inflación.",
+    "Que la comida subió menos que el resto de los precios, y en los hogares de menos ingresos pesa el doble que en los de más ingresos.",
+    "Que el INDEC releva precios en negocios distintos para los hogares pobres y para los ricos."
   ],
-  "correcta": 0,
-  "explicacion": "El coeficiente Casa Propia no mide la inflación del mes: cada valor es el 90% de la suba mensual promedio de los salarios de los últimos doce meses, con cuatro meses de atraso. Como los sueldos de fines de 2023 y principios de 2024 subieron mucho, el índice siguió dando subas altas (8,2% por mes en diciembre de 2024) cuando los precios ya se habían calmado. Mientras tanto, con la ley derogada aumentó la oferta y los alquileres nuevos subieron menos que la inflación. Por eso el contrato se multiplicó por 5,25 y el precio publicado, por 2,37. No había recargo fijo, y el ajuste era cada seis meses como mínimo, no mensual.",
-  "nota": "articulos/2026-12-04-alquiler-vieja-ley-casa-propia-doble-que-nuevo.html",
-  "leccion": ""
+  "correcta": 1,
+  "explicacion": "La inflación de cada hogar depende de en qué gasta. Los precios son los mismos para todos, pero no las proporciones: en diciembre de 2023 la comida era el 42,2% del gasto del quinto más pobre y el 20,1% del más rico. Desde entonces los alimentos y bebidas subieron 227% y el índice general, 261,9%, porque las tarifas, el transporte y otros servicios subieron mucho más. El hogar que gasta más en comida sintió menos inflación. Un subsidio mejora el ingreso, pero no cambia la inflación de la canasta; y el INDEC no tiene una canasta distinta por hogar: la cuenta combina sus precios con lo que gasta cada quinto según la encuesta de gastos (ENGHo).",
+  "nota": "articulos/2026-12-05-inflacion-mas-pobres-mas-ricos-quintiles.html",
+  "leccion": "lecciones/inflacion-bolsillo.html"
 }
