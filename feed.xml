@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 21:22:00 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:29:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>Alquilar un dos ambientes sube el piso de Ganancias a $3,87 millones</title>
+      <link>https://coninteres.com/articulos/2026-12-06-alquilar-sube-piso-ganancias-inquilinos.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-06-alquilar-sube-piso-ganancias-inquilinos.html</guid>
+      <pubDate>Sun, 06 Dec 2026 08:30:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>Un empleado soltero que alquila un dos ambientes en la Ciudad empieza a pagar Ganancias en 2026 con $3.871.756 brutos por mes, no con $3.505.431. La diferencia la hace una deducción: el que alquila su vivienda puede restar el 40% de lo que paga de alquiler, con un tope. Al que cobra $3,8 millones, le borra todo el impuesto del año. La cuenta sale de las tablas de ARCA para 2026 y del alquiler promedio de la Ciudad.</description>
+      <ci:numero>$3.871.756</ci:numero>
+      <ci:numeroEtiqueta>sueldo bruto por mes desde el que paga Ganancias en 2026 un empleado soltero que alquila un dos ambientes en la Ciudad y deduce el 40% del alquiler</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-06-alquilar-sube-piso-ganancias-inquilinos.png" length="60866" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-06-alquilar-sube-piso-ganancias-inquilinos.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>Un hipotecario a 30 años cuesta casi lo mismo que alquilar; la traba es el anticipo</title>
       <link>https://coninteres.com/articulos/2026-12-05-hipotecario-30-anos-cuesta-como-alquilar-anticipo.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>de la línea de pobreza de una persona cubrió el salario mínimo en octubre de 2026, lo menos desde que empieza la serie en 2016</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-11-29-salario-minimo-poder-de-compra-minimo-2016.png" length="52100" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-11-29-salario-minimo-poder-de-compra-minimo-2016.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>La misma tarjeta de crédito cuesta casi el doble según el banco</title>
-      <link>https://coninteres.com/articulos/2026-11-29-tarjeta-credito-costo-anual-bancos.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-11-29-tarjeta-credito-costo-anual-bancos.html</guid>
-      <pubDate>Sun, 29 Nov 2026 12:29:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>MERCADOS</category>
-      <description>Antes de comprar nada, una Visa internacional cuesta $510.625 por año a precio de lista en el Banco Macro y $253.401 en el Banco Ciudad. Entre doce bancos grandes, la mitad cobra $350.600 o más. En Ualá y Mercado Pago la tarjeta no tiene costo fijo, pero financiar el resumen en Ualá sale hasta 166% anual, contra 84% a 139% en esos bancos. Y en Macro y Provincia la renovación se perdona solo a quien gasta más de $5 millones por año.</description>
-      <ci:numero>$510.625</ci:numero>
-      <ci:numeroEtiqueta>cuesta por año, a precio de lista, una Visa internacional del Banco Macro: casi el doble que la misma tarjeta en el Banco Provincia</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-11-29-tarjeta-credito-costo-anual-bancos.png" length="55417" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-11-29-tarjeta-credito-costo-anual-bancos.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>

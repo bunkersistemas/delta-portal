@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-05T21:22:09-03:00",
+    "actualizado": "2026-12-06T07:28:59-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-06-alquilar-sube-piso-ganancias-inquilinos",
+      "titulo": "Alquilar un dos ambientes sube el piso de Ganancias a $3,87 millones",
+      "bajada": "Un empleado soltero que alquila un dos ambientes en la Ciudad empieza a pagar Ganancias en 2026 con $3.871.756 brutos por mes, no con $3.505.431. La diferencia la hace una deducción: el que alquila su vivienda puede restar el 40% de lo que paga de alquiler, con un tope. Al que cobra $3,8 millones, le borra todo el impuesto del año. La cuenta sale de las tablas de ARCA para 2026 y del alquiler promedio de la Ciudad.",
+      "titulo_busqueda": "Deducción del alquiler en Ganancias 2026: cuánto baja el impuesto para un inquilino",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "$3.871.756",
+      "numero_label": "sueldo bruto por mes desde el que paga Ganancias en 2026 un empleado soltero que alquila un dos ambientes en la Ciudad y deduce el 40% del alquiler",
+      "fecha": "2026-12-06",
+      "hora": "08:30",
+      "archivo": "articulos/2026-12-06-alquilar-sube-piso-ganancias-inquilinos.html",
+      "verificacion": "verificada",
+      "fuentes": 9,
+      "lectura": "30 seg → 7 min",
+      "numero_fuente": "Calculo propio (_privado/alq_calc/calc.py y final.py): ARCA liquidacion anual 2026 GNI 6.019.671,36, especial ap.2 28.894.422,56, doceava; escala anual art. 94 (5% hasta 2.336.953,69 ... 27% desde 31.548.874,77). Deduccion alquiler ARCA deducciones-generales.asp: hasta 40% del alquiler con tope GNI (criterio PDF tope GNI desde 2024: anual acumulado), sin inmuebles propios, con factura. IDECBA MI_DAP_AX15 oct-26* 1 amb 610.086,49, 2 amb 825.180,45, 3 amb 1.281.719,68. 40% x 12 x 825.180,45 = 3.960.866; tope alcanzado con 1.254.098,20/mes; 3 amb 6.152.254 > tope. Aportes 17% con base max ANSES ene 3.823.372,95 (Res 381/2025), feb 3.932.339,08 (Res 21/2026), mar 4.045.590,45 (Res 38/2026). Piso soltero sin alquiler 3.505.431,12 (= blogdelcontador y nota 03/12), con 40% 2 amb 3.871.755,59 (+366.324,48, +10,45%), 1 amb 3.776.831,97, 3 amb 4.057.477,39; con 40%+10% 3.961.649,19 (10% excluido del ancla por Decreto 406/2026 art. 3, lectura disputada: ARCA a El Cronista 08/06 'se mantiene para los inquilinos', iProfesional 01/07 en contra). Bruto 3,8 M: neto anual 41.002.000, GSI 3.178.398,25, impuesto 192.577,69 -> 0. Neto 4/5/6/8 M: ahorro 740.534 / 910.999 / 1.069.434 (= 3.960.866 x 27%) / 1.227.869. Familia c+2h piso neto 3.858.461,47 -> 4.163.143,48. Vigencia del 40% en 2026: ARCA (pagina vigente), Mastragostino en El Cronista 08/06, iProfesional 01/07 (Errepar); en contra MR Consultores (iProfesional 04/06), sin texto normativo."
+    },
     {
       "id": "2026-12-05-hipotecario-30-anos-cuesta-como-alquilar-anticipo",
       "titulo": "Un hipotecario a 30 años cuesta casi lo mismo que alquilar; la traba es el anticipo",
