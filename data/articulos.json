@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-06T07:28:59-03:00",
+    "actualizado": "2026-12-06T12:20:26-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-06-alquiler-se-calmo-buenos-aires-interior-sigue",
+      "titulo": "El alquiler se calmó en Buenos Aires, pero en el interior sigue ganándole a la inflación",
+      "bajada": "En el Gran Buenos Aires el alquiler se calmó: entre octubre de 2025 y octubre de 2026 subió 39,1%, apenas más que la inflación de la región (33,0%), según el INDEC. En el resto del país sigue corriendo mucho más rápido: 66,8% en la Patagonia, contra una inflación de 30,4%, y entre 48,8% y 58,6% en las otras cuatro regiones. Los índices de Neuquén y de la Ciudad muestran el mismo corte. Descontada la inflación, el alquiler del Gran Buenos Aires ya está casi donde estaba a fines de 2016; el de la Patagonia y el del Noroeste, todavía no.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "66,8%",
+      "numero_label": "suba del alquiler en la Patagonia entre octubre de 2025 y octubre de 2026; en el Gran Buenos Aires fue 39,1%",
+      "fecha": "2026-12-06",
+      "hora": "12:45",
+      "archivo": "articulos/2026-12-06-alquiler-se-calmo-buenos-aires-interior-sigue.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 5 min",
+      "numero_fuente": "INDEC IPC oct-26 p.17 (alquiler de la vivienda i.a.: GBA 39,1 / Pamp 52,0 / NEA 58,6 / NOA 52,6 / Cuyo 48,8 / Pata 66,8); recalculo serie_ipc_aperturas.csv 04.1.1 Pata 11771,2759/7056,111=1,668; contraste DPEyC Neuquen cuadro 7 alquiler 54,8 vs NG 34,9 e IPCBA alquiler 29,8 vs NG 32,5"
+    },
     {
       "id": "2026-12-06-alquilar-sube-piso-ganancias-inquilinos",
       "titulo": "Alquilar un dos ambientes sube el piso de Ganancias a $3,87 millones",
