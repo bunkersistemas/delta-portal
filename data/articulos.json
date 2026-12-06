@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-05T17:32:42-03:00",
+    "actualizado": "2026-12-05T21:22:09-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-05-hipotecario-30-anos-cuesta-como-alquilar-anticipo",
+      "titulo": "Un hipotecario a 30 años cuesta casi lo mismo que alquilar; la traba es el anticipo",
+      "bajada": "Lo que separa a un inquilino de la Ciudad de Buenos Aires de comprar no es la cuota: es el anticipo. La primera cuota de un hipotecario UVA a 30 años por un dos ambientes usado es de $789.494, 4% menos que el alquiler del mismo departamento; a 20 años, es 12% más cara. El anticipo, US$25.189, equivale a 49 meses de alquiler.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "49 meses",
+      "numero_label": "de alquiler equivale el anticipo (25% del precio) para comprar con un hipotecario un dos ambientes usado en la Ciudad de Buenos Aires",
+      "fecha": "2026-12-05",
+      "hora": "22:00",
+      "archivo": "articulos/2026-12-05-hipotecario-30-anos-cuesta-como-alquilar-anticipo.html",
+      "verificacion": "verificada",
+      "fuentes": 7,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "Calculo propio (_privado/hipo/calc.py, hoy.py, serie30.py): IDECBA MI_DVP_AX03.xlsx total CABA 2 amb usados 2T-2026* US$2.343,17/m2 x 43 m2 (superficie IDECBA de MI_DAP_AX15) = US$100.756; A3500 04/12/2026 1.619,0835 (com3500.xls y API var 5) = $163.132.597; 75% $122.349.448; anticipo $40.783.149 = US$25.189; frances 6,70% TNA (BNA, haberes en BNA, vivienda <= 210.000 UVA, hasta 75%, hasta 30 anios): 360 cuotas $789.494, 240 cuotas $926.668; con 6,79% (BCRA var 1240 nov-26) $796.812 / $933.213. Alquiler IDECBA MI_DAP_AX15 2 amb oct-26* $825.180,45: 30a 95,7%, 20a 112,3%, anticipo 49,4 alquileres. RIPTE sep-26 $2.022.244,09: cuota 30a 39,0%, anticipo 20,2 sueldos. UVA 04/12 2.227,68 (precio 73.230 UVA). Contraste Zonaprop Index oct-26 (2 amb 50 m2 US$132.000, alquiler $909.058, rentabilidad 5,74%): 30a 113,8%, 20a 133,5%, anticipo 58,8. Serie trimestral 30a (tasa BCRA 1240 y A3500 promedio trimestral): 2016T2-2017T4 81-92%, 2017T4 80,7%, 2019T4 208,9%, 2024T3 75,4%, 2026T2 90,7%; se omite 2020T1-2024T2 (pocos creditos; tasas 2022T3-2024T2 de 0,3 a 2,6%). Colegio de Escribanos CABA sep-26: 1.256 hipotecas de 6.612 compraventas (19,0%); sep-20..sep-23 4-6% (Zonaprop p.8, datos del Colegio), sep-24 14%."
+    },
     {
       "id": "2026-12-05-inflacion-mas-pobres-mas-ricos-quintiles",
       "titulo": "Desde 2024, la inflación de los más pobres fue 15 puntos menor que la de los más ricos",
