@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-06T12:20:26-03:00",
+    "actualizado": "2026-12-06T17:20:52-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -11597,7 +11597,8 @@
     {
       "id": "2026-09-24-fondo-despidos-fal-cuanto-cubre-indemnizacion",
       "titulo": "Fondo para despidos: por cada año trabajado, una pyme junta en el FAL casi un tercio de la indemnización; una gran empresa, el 13%",
-      "bajada": "El Fondo de Asistencia Laboral arranca el 1 de noviembre. Al trabajador no le descuentan nada: el aporte lo pone el empleador, que a cambio paga menos contribuciones a la seguridad social. Pero con 2,5% del sueldo en una pyme y 1% en una gran empresa, lo que entra al fondo por cada año trabajado equivale a 32,5% y 13% de la indemnización que genera ese año. El resto lo sigue debiendo la empresa.",
+      "bajada": "El Fondo de Asistencia Laboral, que arrancó el 1 de diciembre, junta por cada año trabajado 32,5% de la indemnización que genera ese año en una pyme y 13% en una gran empresa. El resto lo sigue debiendo la empresa. Al trabajador no le descuentan nada: el aporte, de 2,5% del sueldo en una pyme y 1% en una gran empresa, lo pone el empleador, que a cambio paga menos contribuciones a la seguridad social.",
+      "titulo_busqueda": "",
       "seccion": "ECONOMÍA",
       "formato": "Anatomía de un dato",
       "numero": "32,5%",
@@ -11606,9 +11607,12 @@
       "hora": "23:30",
       "archivo": "articulos/2026-09-24-fondo-despidos-fal-cuanto-cubre-indemnizacion.html",
       "verificacion": "verificada",
-      "fuentes": 7,
+      "fuentes": 9,
       "lectura": "30 seg → 6 min",
-      "numero_fuente": "de un sueldo por año trabajado deposita una pyme en el FAL (2,5% × 13 sueldos, ley 27.802 art. 60); la indemnización es un sueldo por año. En una gran empresa, 13%"
+      "numero_fuente": "de un sueldo por año trabajado deposita una pyme en el FAL (2,5% × 13 sueldos, ley 27.802 art. 60); la indemnización es un sueldo por año. En una gran empresa, 13%. Actualizada 06/12/2026: tasas 2,5%/1% reconfirmadas en arca.gob.ar/fal/caracteristicas/contribucion.asp; Decreto 1228/2026 (BO 20/10/2026, aviso 349294; texto en biblioteca.afip.gob.ar DEC_C_001228_2026_10_19) arts. 1 y 2: carencia 12 periodos mensuales (antes 6) y vigencia 01/12/2026 (antes 01/11/2026).",
+      "publicada_original": "2026-09-24",
+      "actualizaciones": 1,
+      "actualizada": "2026-12-06"
     },
     {
       "id": "2026-09-24-presupuesto-2027-caja-tesoro-jurisdiccion-91",
