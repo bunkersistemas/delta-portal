@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-06T17:46:09-03:00",
+    "actualizado": "2026-12-06T21:25:52-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-06-sueldo-en-blanco-compra-menos-que-2017-salvo-neuquen",
+      "titulo": "El sueldo en blanco compra menos que en 2017 en todo el país, salvo en Neuquén",
+      "bajada": "El sueldo privado en blanco todavía no volvió a 2017. Entre enero y mayo de 2026, el promedio del país compró 10,2% menos que en los mismos meses de 2017, descontada la inflación. Hecha provincia por provincia, con los registros del SIPA y la inflación de cada región que mide el INDEC, la cuenta da en rojo en 24 de las 25 jurisdicciones. La excepción es Neuquén (+9,2%), empujada por el petróleo y la construcción; en el otro extremo, Tierra del Fuego perdió 25,5%. La Encuesta Permanente de Hogares marca la misma dirección.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA PROVINCIAL",
+      "formato": "Anatomía de un dato",
+      "numero": "−10,2%",
+      "numero_label": "cuánto menos compra el sueldo privado en blanco promedio que en 2017 (enero a mayo de cada año, todo el país)",
+      "fecha": "2026-12-06",
+      "hora": "21:30",
+      "archivo": "articulos/2026-12-06-sueldo-en-blanco-compra-menos-que-2017-salvo-neuquen.html",
+      "verificacion": "verificada",
+      "fuentes": 6,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "OEDE provinciales_serie_remuneraciones_mensual_2dig_9.xlsx hoja Total (may-26 $2.151.327; may-17 $23.275) / IPC INDEC serie_ipc_divisiones.csv por region, promedio ene-may 2026 vs ene-may 2017 = -10,17%; SIPA A.4 trabajoregistrado_2608 promedio may-26 $2.150.179, mismo -10,2% con IPC nacional; contraste EPH asalariados privados con descuento jubilatorio P21/PONDIIO 1T+2T 2026 vs 2017: total -7,6%, seis regiones negativas, Neuquen-Plottier +48,4% (n 228/286); robustez: 12m a jun-26 vs 2017 -11,1% (Neuquen +4,6% unica positiva), IPC nacional sin cambios de signo, mediana -17,0%, ago-26 vs ago-17 -13,1%"
+    },
     {
       "id": "2026-12-06-sin-moratoria-jubiladas-60-61-caen-29-por-ciento",
       "titulo": "Sin moratoria, hay 28,7% menos jubiladas de 60 y 61 años que hace un año",
