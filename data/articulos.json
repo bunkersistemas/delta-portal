@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-07T07:37:12-03:00",
+    "actualizado": "2026-12-07T12:41:58-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-07-seis-de-cada-diez-hogares-portenos-no-ganan-hipotecario",
+      "titulo": "Seis de cada diez hogares porteños no ganan lo que pide el banco para un dos ambientes",
+      "bajada": "Seis de cada diez hogares porteños, como mínimo, no ganan lo que pide el Banco Nación para prestar el 75% de un dos ambientes usado en la Ciudad a 30 años. La cuota no puede pasar del 25% del ingreso, así que hoy el hogar tiene que ganar $3,16 millones por mes. Lo dicen las dos encuestas oficiales de ingresos, la del INDEC y la de la Ciudad. A 20 años, no llegan siete de cada diez.",
+      "titulo_busqueda": "¿Cuánto hay que ganar para sacar un crédito hipotecario en la Ciudad?",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "6 de cada 10",
+      "numero_label": "hogares de la Ciudad que no ganan lo que pide el banco para la cuota de un hipotecario a 30 años por un dos ambientes usado",
+      "fecha": "2026-12-07",
+      "hora": "13:30",
+      "archivo": "articulos/2026-12-07-seis-de-cada-diez-hogares-portenos-no-ganan-hipotecario.html",
+      "verificacion": "verificada",
+      "fuentes": 6,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "Cuota 2T26: IDECBA MI_DVP_AX03 2 amb usados 2T26 US$2.343,17/m2 x43 = US$100.756,14; A3500 prom abr-jun 2026 1.410,538 (BCRA var 5) -> $142.120.361; 75% $106.590.270; frances 6,70% 360 = $687.804 -> ingreso 25% (BCRA transparencia Hipotecarios: BNA 'MAS HOGARES' viv. unica haberes relacionCuotaIngreso 25, LTV 75, 360 m, TEA 6,91; 'SECTOR PUBLICO' 30/90) = $2.751.214; 240 m $807.309 -> $3.229.234. EPH 2T26 microdatos hogar, AGLOMERADO 32, ITF con PONDIH: 58,2% debajo (n=385, IC90 53,4-62,9, SE binomial x1,15); 20a 69,3% (64,9-73,8); inquilinos II7=3 61,2% (n=146, 53,6-68,8); mediana EPH ~2,2 M. ETOI IDECBA informe 2059 C.3.A: decil 6 max 2.300.000, decil 7 2.300.000-2.820.000 -> 60-70% debajo; G.1.A P75 3.193.000, decil 8 max 3.700.000 -> 20a 75-80%; mediana 1.910.000. Hoy: cuota $789.494 (nota 05/12, A3500 04/12 1.619,0835) x4 = $3.157.976. Contexto EPH con tasa BCRA 1240 prom trimestral, 30a: 2017 55,0/57,0/51,7/58,3; 2T26 58,6 (6,87%). Scripts _privado/r1207/."
+    },
     {
       "id": "2026-12-07-medico-particular-sube-mas-que-inflacion-tercer-ano",
       "titulo": "Ir al médico particular sube más que la inflación por tercer año seguido",

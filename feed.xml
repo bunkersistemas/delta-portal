@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 07:37:00 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:42:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>Seis de cada diez hogares porteños no ganan lo que pide el banco para un dos ambientes</title>
+      <link>https://coninteres.com/articulos/2026-12-07-seis-de-cada-diez-hogares-portenos-no-ganan-hipotecario.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-07-seis-de-cada-diez-hogares-portenos-no-ganan-hipotecario.html</guid>
+      <pubDate>Mon, 07 Dec 2026 13:30:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>Seis de cada diez hogares porteños, como mínimo, no ganan lo que pide el Banco Nación para prestar el 75% de un dos ambientes usado en la Ciudad a 30 años. La cuota no puede pasar del 25% del ingreso, así que hoy el hogar tiene que ganar $3,16 millones por mes. Lo dicen las dos encuestas oficiales de ingresos, la del INDEC y la de la Ciudad. A 20 años, no llegan siete de cada diez.</description>
+      <ci:numero>6 de cada 10</ci:numero>
+      <ci:numeroEtiqueta>hogares de la Ciudad que no ganan lo que pide el banco para la cuota de un hipotecario a 30 años por un dos ambientes usado</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-07-seis-de-cada-diez-hogares-portenos-no-ganan-hipotecario.png" length="61037" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-07-seis-de-cada-diez-hogares-portenos-no-ganan-hipotecario.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>Ir al médico particular sube más que la inflación por tercer año seguido</title>
       <link>https://coninteres.com/articulos/2026-12-07-medico-particular-sube-mas-que-inflacion-tercer-ano.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>lo que creció una deuda de tarjeta financiada 12 meses (nov-25 a oct-26) descontada la inflación</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-11-30-tarjeta-deuda-costo-real-doble-2019.png" length="59160" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-11-30-tarjeta-deuda-costo-real-doble-2019.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>La plata que rinde en Mercado Pago perdió 6% contra la inflación en lo que va de 2026</title>
-      <link>https://coninteres.com/articulos/2026-11-30-mercado-pago-rinde-menos-que-inflacion-2026.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-11-30-mercado-pago-rinde-menos-que-inflacion-2026.html</guid>
-      <pubDate>Mon, 30 Nov 2026 17:45:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>MERCADOS</category>
-      <description>En 2025, la plata que rinde en Mercado Pago le ganó a la inflación por 1,1%. En 2026 perdió: entre enero y octubre creció 18,4% y los precios subieron 26,3%, una pérdida de 6,3% de poder de compra. Ninguno de los 175 fondos de dinero en pesos que informan a la CAFCI le ganó a la inflación en ese período, y un plazo fijo renovado mes a mes tampoco.</description>
-      <ci:numero>−6,3%</ci:numero>
-      <ci:numeroEtiqueta>poder de compra que perdió la plata invertida en el fondo de Mercado Pago entre enero y octubre de 2026</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-11-30-mercado-pago-rinde-menos-que-inflacion-2026.png" length="62819" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-11-30-mercado-pago-rinde-menos-que-inflacion-2026.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>
