@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 17:23:00 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:52:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>Un solo kWh de más puede sumar $14.650 a la factura de luz</title>
+      <link>https://coninteres.com/articulos/2026-12-07-un-kwh-de-mas-suma-14650-factura-luz.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-07-un-kwh-de-mas-suma-14650-factura-luz.html</guid>
+      <pubDate>Mon, 07 Dec 2026 18:30:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>Un hogar de Edenor que en diciembre consume 400 kWh paga $71.863,62 de luz, sin impuestos. Si consume 401, paga $86.513,55: $14.650 más por un solo kWh. Pasa porque al superar los 400 kWh el hogar cambia de categoría, el cargo fijo se multiplica por 3,3 y el precio del kWh de la categoría nueva se cobra sobre todo el consumo, no solo sobre el excedente. Con subsidio, el salto es el mismo. Y en verano el aire acondicionado puede provocarlo: a un hogar que consume 300 kWh le alcanza con poco más de tres horas por día.</description>
+      <ci:numero>$14.650</ci:numero>
+      <ci:numeroEtiqueta>lo que suma a la factura de luz de Edenor de diciembre pasar de 400 a 401 kWh en el mes, sin impuestos</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-07-un-kwh-de-mas-suma-14650-factura-luz.png" length="55624" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-07-un-kwh-de-mas-suma-14650-factura-luz.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>Seis de cada diez hogares porteños no ganan lo que pide el banco para un dos ambientes</title>
       <link>https://coninteres.com/articulos/2026-12-07-seis-de-cada-diez-hogares-portenos-no-ganan-hipotecario.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>menos ingresos en el primer año para los recibidos en 2024 de carreras con 10 puntos más de tareas automatizables por la IA, en Texas</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-01-ia-carreras-expuestas-ingresos-fed-dallas.png" length="74640" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-01-ia-carreras-expuestas-ingresos-fed-dallas.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>Deber en la tarjeta cuesta 71,6% descontada la inflación, más del doble que en 2019</title>
-      <link>https://coninteres.com/articulos/2026-11-30-tarjeta-deuda-costo-real-doble-2019.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-11-30-tarjeta-deuda-costo-real-doble-2019.html</guid>
-      <pubDate>Mon, 30 Nov 2026 21:45:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>La tasa de la tarjeta bajó de 96,5% a 77,3% anual desde diciembre, pero la inflación no bajó, y deber en la tarjeta, medido contra los precios, cuesta casi lo mismo que hace un año. Quien dejó $100.000 del resumen sin pagar en noviembre de 2025 y lo fue financiando mes a mes debía en octubre de 2026 $228.459, antes de IVA, mientras lo que costaba $100.000 pasó a costar $133.133. Descontada la inflación, la deuda creció 71,6%. En 2019, ese costo fue de 31,1%.</description>
-      <ci:numero>71,6%</ci:numero>
-      <ci:numeroEtiqueta>lo que creció una deuda de tarjeta financiada 12 meses (nov-25 a oct-26) descontada la inflación</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-11-30-tarjeta-deuda-costo-real-doble-2019.png" length="59160" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-11-30-tarjeta-deuda-costo-real-doble-2019.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>

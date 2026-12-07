@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-07T17:22:51-03:00",
+    "actualizado": "2026-12-07T17:52:36-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-07-un-kwh-de-mas-suma-14650-factura-luz",
+      "titulo": "Un solo kWh de más puede sumar $14.650 a la factura de luz",
+      "bajada": "Un hogar de Edenor que en diciembre consume 400 kWh paga $71.863,62 de luz, sin impuestos. Si consume 401, paga $86.513,55: $14.650 más por un solo kWh. Pasa porque al superar los 400 kWh el hogar cambia de categoría, el cargo fijo se multiplica por 3,3 y el precio del kWh de la categoría nueva se cobra sobre todo el consumo, no solo sobre el excedente. Con subsidio, el salto es el mismo. Y en verano el aire acondicionado puede provocarlo: a un hogar que consume 300 kWh le alcanza con poco más de tres horas por día.",
+      "titulo_busqueda": "¿Qué pasa con la factura de luz si paso los 400 kWh?",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "$14.650",
+      "numero_label": "lo que suma a la factura de luz de Edenor de diciembre pasar de 400 a 401 kWh en el mes, sin impuestos",
+      "fecha": "2026-12-07",
+      "hora": "18:30",
+      "archivo": "articulos/2026-12-07-un-kwh-de-mas-suma-14650-factura-luz.html",
+      "verificacion": "verificada",
+      "fuentes": 6,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "ENREGE Res 1035/2026 (BO 01/12/2026, aviso 351133, idAnexo 7864996/7865000) Edenor R2 CF 4.077,62 CV 169,465 (sub 71,604); R3 CF 13.390 CV 182,353 (sub 84,493). Regla: ENRE Res 304/2025 Subanexo II (BO 30/04/2025, aviso 324628, idAnexo 7357732 nro 14) 'CVRi: cargo variable que aplica al bloque de consumo i de los usuarios de esta categoria por la totalidad de la energia consumida'; escalonado solo prepago; Res 441/2025 solo rectifico la tabla del factor de estimulo. 400 kWh: 4.077,62+400x169,465 = 71.863,62; 401: 13.390+401x182,353 = 86.513,55; salto 14.649,93 (20,4%). Con subsidio 42.505,32 -> 57.155,55 (+14.650,23, 34,5%). Contraste Edesur Res 1036/2026 +14.234,91; noviembre Edenor +14.332,06, Edesur +13.933,25. Aire: ENRE tabla consumo basico 2200 frig F/C 1.013 Wh/h, inverter 658; hogar sub 300 kWh: 3 h 394,2 kWh $41.523,95, 4 h 425,6 kWh $61.643,63. Scripts _privado/aire/."
+    },
     {
       "id": "2026-12-07-seis-de-cada-diez-hogares-portenos-no-ganan-hipotecario",
       "titulo": "Seis de cada diez hogares porteños no ganan lo que pide el banco para un dos ambientes",
