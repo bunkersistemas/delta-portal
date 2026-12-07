@@ -1,14 +1,14 @@
 {
   "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
-  "fecha": "2026-12-06",
-  "pregunta": "De enero de 2024 a octubre de 2026, la canasta del 20% de hogares con menos ingresos subió 265,2% y la del 20% con más ingresos, 280,6%, con los mismos precios del INDEC. ¿Qué explica la diferencia?",
+  "fecha": "2026-12-07",
+  "pregunta": "Una mujer cumplió 60 años en 2026 con 20 años de aportes, sin moratoria y sin períodos anteriores a 1993 para regularizar. ¿Qué puede cobrar de la ANSES por edad?",
   "opciones": [
-    "Que los hogares de menos ingresos recibieron más ayuda social, y eso baja su inflación.",
-    "Que la comida subió menos que el resto de los precios, y en los hogares de menos ingresos pesa el doble que en los de más ingresos.",
-    "Que el INDEC releva precios en negocios distintos para los hogares pobres y para los ricos."
+    "Una jubilación proporcional a sus 20 años de aportes, desde los 60.",
+    "La PUAM desde los 60, que paga el 80% de la jubilación mínima.",
+    "Nada hasta los 65; desde ahí puede pedir la PUAM, que paga el 80% de la mínima: $363.037 en diciembre."
   ],
-  "correcta": 1,
-  "explicacion": "La inflación de cada hogar depende de en qué gasta. Los precios son los mismos para todos, pero no las proporciones: en diciembre de 2023 la comida era el 42,2% del gasto del quinto más pobre y el 20,1% del más rico. Desde entonces los alimentos y bebidas subieron 227% y el índice general, 261,9%, porque las tarifas, el transporte y otros servicios subieron mucho más. El hogar que gasta más en comida sintió menos inflación. Un subsidio mejora el ingreso, pero no cambia la inflación de la canasta; y el INDEC no tiene una canasta distinta por hogar: la cuenta combina sus precios con lo que gasta cada quinto según la encuesta de gastos (ENGHo).",
-  "nota": "articulos/2026-12-05-inflacion-mas-pobres-mas-ricos-quintiles.html",
-  "leccion": "lecciones/inflacion-bolsillo.html"
+  "correcta": 2,
+  "explicacion": "Para jubilarse hacen falta la edad y los 30 años de aportes. La moratoria que permitía completar los años faltantes venció en marzo de 2025 y no se prorrogó: por eso en septiembre de 2026 había 141.886 jubiladas de 60 y 61 años, 28,7% menos que un año antes. A los 60 no hay una jubilación proporcional a los años aportados. La salida que queda es la Pensión Universal para el Adulto Mayor, que no pide aportes pero recién se cobra desde los 65 años y paga el 80% de la mínima. Entre los 60 y los 64, esa mujer no tiene ingreso previsional por edad.",
+  "nota": "articulos/2026-12-06-sin-moratoria-jubiladas-60-61-caen-29-por-ciento.html",
+  "leccion": ""
 }

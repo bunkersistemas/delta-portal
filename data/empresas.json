@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T21:00",
+  "generado": "2026-12-07T07:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
@@ -1360,123 +1360,6 @@
       "tipo": "hecho",
       "descripcion": "HECHO RELEVANTE",
       "url": "https://aif2.cnv.gov.ar/Presentations/publicview/88C6863F-3587-4616-8E90-B6D27CD01BC8"
-    },
-    {
-      "id": "cnv-3590464",
-      "fuente": "CNV",
-      "fecha": "2026-11-06T20:13",
-      "entidad": "FIPLASTO S.A",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN COMERCIAL - HECHO RELEVANTE COMPLEMENTARIO EN CONEXION CON LA VENTA DE UN INMUEBLE DE LA SOCIEDAD",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/4D0A5987-515E-459A-A07D-B46171ACBE6A"
-    },
-    {
-      "id": "cnv-3590454",
-      "fuente": "CNV",
-      "fecha": "2026-11-06T19:28",
-      "entidad": "BANCO DE VALORES S.A",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - OFERTA VINCULANTE DE VALO A PP INVERSIONES S.A. Y PP SERVICIOS DE PAGOS S.A. - ACEPTACIÓN.",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/AF4B3E1F-C816-47C7-9EDC-77533B1B2CDF"
-    },
-    {
-      "id": "cnv-3590452",
-      "fuente": "CNV",
-      "fecha": "2026-11-06T19:03",
-      "entidad": "BANCO DE VALORES S.A",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - OFERTA VINCULANTE DE VALO A PP INVERSIONES S.A. Y PP SERVICIOS DE PAGOS S.A. - ACEPTACIÓN.",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/517C8D5B-3438-4E73-B02A-5B47AC04BBF8"
-    },
-    {
-      "id": "cnv-3590447",
-      "fuente": "CNV",
-      "fecha": "2026-11-06T18:44",
-      "entidad": "BANCO MACRO SA",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/74403C04-A736-4F48-9BFF-944EAF3AAB0D"
-    },
-    {
-      "id": "cnv-3590445",
-      "fuente": "CNV",
-      "fecha": "2026-11-06T18:42",
-      "entidad": "A3 MERCADOS S.A",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - 06.11.2026 - INFORME DIARIO PROGRAMA RECOMPRA DE ACCIONES PROPIAS",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/F1CF0838-EC28-4C1C-B8A3-AE72D900B0BE"
-    },
-    {
-      "id": "cnv-3590424",
-      "fuente": "CNV",
-      "fecha": "2026-11-06T18:11",
-      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/061169F7-0A83-4345-A130-9CC30BB622D6"
-    },
-    {
-      "id": "cnv-3590390",
-      "fuente": "CNV",
-      "fecha": "2026-11-06T17:10",
-      "entidad": "INVERSORA ELECTRICA DE BUENOS AIRES S.A",
-      "tipo": "balance",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - ANEXO II - ESTADOS FINANCIEROS AL 30 DE SEPTIEMBRE DE 2026 (EEFF 300926)",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/17C94088-F21D-4A39-99E6-E7ABC9C1E382"
-    },
-    {
-      "id": "cnv-3590373",
-      "fuente": "CNV",
-      "fecha": "2026-11-06T16:53",
-      "entidad": "LUZ DE TRES PICOS S.A",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - PROSPECTO DE FUSIÓN POR ABSORCIÓN (HR N° 2)",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/6D784987-F269-436E-B595-950BEFFC74DF"
-    },
-    {
-      "id": "cnv-3590371",
-      "fuente": "CNV",
-      "fecha": "2026-11-06T16:49",
-      "entidad": "LUZ DE TRES PICOS S.A",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - PROSPECTO DE FUSIÓN POR ABSORCIÓN (HR N° 1)",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/A2C5B401-1F81-48A2-AD98-2CE93BB0C392"
-    },
-    {
-      "id": "cnv-3590233",
-      "fuente": "CNV",
-      "fecha": "2026-11-06T15:29",
-      "entidad": "MASTELLONE HERMANOS S.A",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN FINANCIERA - HECHO RELEVANTE DEL 06 DE NOVIEMBRE DE 2026.",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/FA022AC3-BE2D-40FE-A467-66A80948D6A4"
-    },
-    {
-      "id": "cnv-3590276",
-      "fuente": "CNV",
-      "fecha": "2026-11-06T14:19",
-      "entidad": "GENERACION MEDITERRANEA S.A",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - RENUNCIA Y DESIGNACIÓN",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/E4DACB74-55A1-4F54-9AC7-EED95B11616A"
-    },
-    {
-      "id": "cnv-3590129",
-      "fuente": "CNV",
-      "fecha": "2026-11-06T12:17",
-      "entidad": "EMPRESA DISTRIBUIDORA Y COMERCIALIZADORA NORTE SA",
-      "tipo": "hecho",
-      "descripcion": "HECHO RELEVANTE",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/05B11C1E-FF50-4CB0-8CE3-4808A629C7C3"
-    },
-    {
-      "id": "cnv-3590079",
-      "fuente": "CNV",
-      "fecha": "2026-11-06T12:01",
-      "entidad": "AGROMETAL SOCIEDAD ANONIMA INDUSTRIAL",
-      "tipo": "balance",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - FORMULARIO DOCUMENTACIÓN PRESENTADA - ESTADOS CONTABLES AL 30/09/2026",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/30B996C0-6C45-423C-ABF2-F4454A2C2F2C"
     }
   ],
   "anuncios": [],
@@ -1487,8 +1370,6 @@
     "sec-0000933267-26-000090": "2026-12-03",
     "sec-0001034957-26-000082": "2026-11-09",
     "sec-0001034957-26-000085": "2026-11-20",
-    "sec-0001104659-26-123820": "2026-11-06",
-    "sec-0001104659-26-123952": "2026-11-06",
     "sec-0001104659-26-125796": "2026-11-12",
     "sec-0001104659-26-126259": "2026-11-12",
     "sec-0001104659-26-126275": "2026-11-12",
@@ -1539,9 +1420,6 @@
     "sec-0001193125-26-484331": "2026-12-02",
     "sec-0001193125-26-485907": "2026-12-03",
     "sec-0001193125-26-487685": "2026-12-04",
-    "sec-0001292814-26-005162": "2026-11-06",
-    "sec-0001292814-26-005168": "2026-11-06",
-    "sec-0001292814-26-005170": "2026-11-06",
     "sec-0001292814-26-005172": "2026-11-09",
     "sec-0001292814-26-005174": "2026-11-09",
     "sec-0001292814-26-005176": "2026-11-09",
