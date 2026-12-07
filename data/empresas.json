@@ -1,11 +1,20 @@
 {
-  "generado": "2026-12-07T12:00",
+  "generado": "2026-12-07T17:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3600621",
+      "fuente": "CNV",
+      "fecha": "2026-12-07T16:54",
+      "entidad": "EDISUR S.A",
+      "tipo": "hecho",
+      "descripcion": "HECHO RELEVANTE",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/E6AAC671-54C2-4DF8-9A7F-7A29A06EB91A"
+    },
     {
       "id": "cnv-3600477",
       "fuente": "CNV",
