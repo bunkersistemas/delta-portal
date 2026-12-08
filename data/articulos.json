@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-07T21:38:58-03:00",
+    "actualizado": "2026-12-08T07:44:38-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-08-ia-centros-de-datos-empleo-local-georgia-tech",
+      "titulo": "Los condados de EE.UU. que recibieron un centro de datos sumaron 3,5% más empleo, pero fuera de las ciudades casi nada, según un estudio de Georgia Tech",
+      "bajada": "La inversión en inteligencia artificial se construye con ladrillos, cables y electricidad, y los gobiernos compiten por atraerla con la promesa de empleo. El empleo llega, pero poco y casi solo a las ciudades. Dos economistas de Georgia Tech midieron qué pasó en los condados de Estados Unidos que recibieron su primer centro de datos entre 2000 y 2024: el empleo privado quedó 3,5% por encima del de los condados que nunca tuvieron uno, pero fuera de las ciudades el efecto no se distingue de cero y en los que lo recibieron desde 2020 todavía no se ve. Otro estudio, de Chicago y Yale, también encuentra más empleo, junto con luz y viviendas más caras. En la Argentina, donde el Gobierno busca atraer centros de datos con el RIGI, el procesamiento de datos emplea a 6.194 asalariados registrados, menos de uno de cada mil, y ocho de cada diez trabajan en la Ciudad de Buenos Aires.",
+      "titulo_busqueda": "¿Cuánto trabajo deja un centro de datos de inteligencia artificial? Lo que encontró Georgia Tech y lo que muestra la Argentina",
+      "seccion": "IA",
+      "formato": "Investigación",
+      "numero": "3,5%",
+      "numero_label": "más empleo privado en los condados de EE.UU. que recibieron su primer centro de datos, contra los que nunca tuvieron uno (2000-2024)",
+      "fecha": "2026-12-08",
+      "hora": "07:00",
+      "archivo": "articulos/2026-12-08-ia-centros-de-datos-empleo-local-georgia-tech.html",
+      "verificacion": "verificada",
+      "fuentes": 9,
+      "lectura": "30 seg → 8 min",
+      "numero_fuente": "Yue y Zeng, 'The Local Economic Effects of Data Center Entry', Georgia Tech, mar-2026 (PDF en centralina.org; SSRN 6497238): cuadro 3 p.26 ATT log empleo 0,0345 (EE 0,0100; IC95 0,0149-0,0542), salarios 0,0496, establecimientos 0,0467, ingreso mediano 0,0189, permisos 0,1613; cuadro 5 p.28 metro 0,0406*** / no metro 0,0009 (EE 0,0315); cuadro 6 <=2009 0,0329, 2010-19 0,0499, 2020+ 0,0073 n.s. (212 de 301); cuadro 7 agrupados 4,3% vs 3,6%; cuadro 8 p.29 luz baja derrame total 0,0501, industrial 0,0664. Contraste: Alvarez, Argente, Chow y Van Patten, NBER 35194 / BFI 2026-67 (may-2026), cuadro 4 p.13 empleo 0,039***, proc. datos 0,294***, vivienda 0,177***, luz 0,009***; cuadro 7 con EF estado empleo 0,026 n.s., luz 0,001 n.s.; Bahar y Wright (Brookings, 04/05 y 10/08/2026): proc. datos +56%, 100-200 puestos, salarios sin cambio. Argentina: OEDE nacional C7 rama 7230 1T26 6.194 (1T25 6.201; 1T23 6.286; 1T16 5.830 = +6,2%); 7220 84.402 vs 51.024 (+65,4%); total privado 6.617.693 (0,094%); OEDE provincial 4 dig. CABA 5.016 (81,0%), 17 provincias s.d. incl. Neuquen; contraste EPH 3T25-2T26 CAES 63 asal. con descuento ~6.336 (21 casos), 61% CABA, 18% partidos GBA. JGM informe 145 (29/04/2026) preg. 256 p.193: Stargate sin solicitud RIGI; informe 146 (25/11/2026) p.1055-1056: carta de intencion, hasta 500 MW, Super RIGI media sancion 24/06/2026."
+    },
     {
       "id": "2026-12-07-prepagas-cobran-casi-el-triple-al-afiliado-mayor",
       "titulo": "En 13 de las 15 prepagas más grandes, el afiliado mayor paga casi el triple o más",
