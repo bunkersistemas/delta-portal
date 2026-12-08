@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 21:14:00 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:39:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>En 13 de las 15 prepagas más grandes, el afiliado mayor paga casi el triple o más</title>
+      <link>https://coninteres.com/articulos/2026-12-07-prepagas-cobran-casi-el-triple-al-afiliado-mayor.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-07-prepagas-cobran-casi-el-triple-al-afiliado-mayor.html</guid>
+      <pubDate>Mon, 07 Dec 2026 21:45:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>La ley pone un techo: la prepaga puede cobrarle a la franja de más edad hasta el triple que a la más joven. Entre las 15 con más afiliados, 13 llegan a ese tope o lo pasan, según los precios que declararon ante la Superintendencia. Y el salto no llega de a poco, sino de golpe, a los 55, 60, 61 o 65 años: en un plan de Omint, la cuota sube 155,5% al pasar a la franja de 55. OSDE es la excepción.</description>
+      <ci:numero>13 de 15</ci:numero>
+      <ci:numeroEtiqueta>prepagas grandes que cobran a la franja de más edad al menos 2,9 veces lo que a la más joven, noviembre de 2026</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-07-prepagas-cobran-casi-el-triple-al-afiliado-mayor.png" length="56733" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-07-prepagas-cobran-casi-el-triple-al-afiliado-mayor.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>Un solo kWh de más puede sumar $14.650 a la factura de luz</title>
       <link>https://coninteres.com/articulos/2026-12-07-un-kwh-de-mas-suma-14650-factura-luz.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>de lo que una pyme aporta al fondo para despidos deja de ir a asignaciones familiares, PAMI y Fondo Nacional de Empleo; el 60% restante, a jubilaciones</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-01-fondo-despidos-fal-pami-asignaciones-jubilaciones.png" length="61694" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-01-fondo-despidos-fal-pami-asignaciones-jubilaciones.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>Cerca de 10% menos en el primer año: eso ganaron los recibidos de 2024 en Texas por cada 10 puntos más de exposición a la IA, según la Fed de Dallas</title>
-      <link>https://coninteres.com/articulos/2026-12-01-ia-carreras-expuestas-ingresos-fed-dallas.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-01-ia-carreras-expuestas-ingresos-fed-dallas.html</guid>
-      <pubDate>Tue, 01 Dec 2026 07:00:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>IA</category>
-      <description>En Texas, la inteligencia artificial ya se ve en el primer sueldo de los recién recibidos y en las carreras que eligen los que entran a la universidad. Tres economistas de la Reserva Federal de Dallas siguieron a los que se recibieron en las universidades públicas del estado entre 2016 y 2024: después de ChatGPT, por cada 10 puntos más de tareas que la IA puede automatizar en los trabajos a los que lleva una carrera, sus recién recibidos de 2024 ganaron cerca de 10% menos en su primer año, y los ingresantes empezaron a esquivarlas. Un estudio de la Oficina del Censo de EE.UU. va en la misma dirección. En la Argentina, los nuevos inscriptos en Informática cayeron 8,6% en 2024, pero Medicina, Derecho y las carreras paramédicas cayeron parecido o más: acá, el giro de Texas todavía no aparece.</description>
-      <ci:numero>10%</ci:numero>
-      <ci:numeroEtiqueta>menos ingresos en el primer año para los recibidos en 2024 de carreras con 10 puntos más de tareas automatizables por la IA, en Texas</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-01-ia-carreras-expuestas-ingresos-fed-dallas.png" length="74640" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-01-ia-carreras-expuestas-ingresos-fed-dallas.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>

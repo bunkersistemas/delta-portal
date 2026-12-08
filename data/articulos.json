@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-07T21:14:10-03:00",
+    "actualizado": "2026-12-07T21:38:58-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-07-prepagas-cobran-casi-el-triple-al-afiliado-mayor",
+      "titulo": "En 13 de las 15 prepagas más grandes, el afiliado mayor paga casi el triple o más",
+      "bajada": "La ley pone un techo: la prepaga puede cobrarle a la franja de más edad hasta el triple que a la más joven. Entre las 15 con más afiliados, 13 llegan a ese tope o lo pasan, según los precios que declararon ante la Superintendencia. Y el salto no llega de a poco, sino de golpe, a los 55, 60, 61 o 65 años: en un plan de Omint, la cuota sube 155,5% al pasar a la franja de 55. OSDE es la excepción.",
+      "titulo_busqueda": "Prepaga: aumento por edad y el tope del triple",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "13 de 15",
+      "numero_label": "prepagas grandes que cobran a la franja de más edad al menos 2,9 veces lo que a la más joven, noviembre de 2026",
+      "fecha": "2026-12-07",
+      "hora": "21:45",
+      "archivo": "articulos/2026-12-07-prepagas-cobran-casi-el-triple-al-afiliado-mayor.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "SSS cuadros tarifarios 202611 (11.450 renglones bajados 28/11/2026; 49 entidades, 4.292.517 capitas en planes individuales; top 15 = 4.157.576, 96,9%). Relacion ultima/primera franja por plan-region-modalidad, ponderada por capitas: OSDE 2,213 (max desde 36), Sancor 2,921, Swiss 2,950 (61), Medife 3,000, Avalian 3,000 (65), Prevencion 3,030 (65), Galeno 3,991 (65; planes 3,56-4,00), Federada 3,000 (65), Medicina Esencial 2,977 (55), Luis Pasteur 2,221 (60), Omint 3,000 (55), Grupo LPF 3,000 (60), Italiano 3,000 (60), Union Personal 3,030 (61), Mutual OAM 3,529 (66) -> 13 de 15 >= 2,9. Sin OSDE 90,1% de capitas en planes >= 2,9. Nueve entidades con planes > 3,1. Saltos (modalidad mas barata): Omint 4500_23 B Interior Centro 354.545 -> 905.967 a los 55 (+155,5%); Federada 3000 NG2 507.318,03 -> 1.065.427 a los 65 (+110,0%); Galeno Azul 220 420.587,83 -> 823.662,22 a los 65 (+95,8%); Swiss SMG20 AMBA 282.755 (0-35) -> 834.128 (61+); OSDE 2 210 CABA/PBA 171.841 / 257.814 / 354.019 (36+), 2,06. Recalculo: re-consulta API 07/12/2026 de Swiss 113328, Omint 113366, Federada 311586 y Galeno 112851: valores identicos. Contraste: contrato de planes individuales de Medicina Esencial (anexo I, Res SSS 1725/2025): Plata obligatorio 10,8/16,5/47,6/57,3 y Grupo Oronio 5,6/22,9/45,9/55,0 = base SSS exacta. Normas: Decreto 102/2025 art. 17 (BO 17/02/2025, tope del triple); Ley 26.682 art. 12 (>65 con >10 anios sin aumento por edad). Scripts _privado/prepaedad/."
+    },
     {
       "id": "2026-12-07-un-kwh-de-mas-suma-14650-factura-luz",
       "titulo": "Un solo kWh de más puede sumar $14.650 a la factura de luz",
