@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-08T12:41:41-03:00",
+    "actualizado": "2026-12-08T17:18:55-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-08-hijo-ganancias-sueldo-alto-mas-que-asignacion",
+      "titulo": "Por un hijo, un sueldo alto ahorra en Ganancias más de lo que cobra de asignación uno bajo",
+      "bajada": "Entre los asalariados en blanco, el que más recibe del Estado por cada hijo es el que más gana. En diciembre, un empleado que paga la alícuota más alta de Ganancias, 35%, deja de pagar $83.389 por mes por cada hijo que declara; el asalariado en blanco que menos gana cobra $81.549 de asignación por hijo. En el medio queda un tramo sin nada: con cónyuge sin ingresos, entre $3.342.814 y $4.074.640 brutos, el trabajador no cobra asignación y descontar a sus hijos no le cambia el impuesto.",
+      "titulo_busqueda": "¿Cuánto se deduce por hijo en Ganancias en diciembre de 2026?",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "$83.389",
+      "numero_label": "Ganancias que deja de pagar por mes, por cada hijo, un empleado con la alícuota más alta, en diciembre de 2026",
+      "fecha": "2026-12-08",
+      "hora": "17:50",
+      "archivo": "articulos/2026-12-08-hijo-ganancias-sueldo-alto-mas-que-asignacion.html",
+      "verificacion": "verificada",
+      "fuentes": 4,
+      "lectura": "30 seg → 7 min",
+      "numero_fuente": "ARCA deducciones art. 30 jul-dic 2026: hijo acumulado dic 2.652.961,90 - jun 1.223.431,74 = 238.255,03/mes (= 203.905,29 x IPC INDEC jun-26/dic-25 1,168459) x 35% (escala art. 94 jul-dic 2026) = 83.389,26; contra asignacion por hijo IGF hasta 1.262.514 = 81.549 (Res ANSES 328/2026 anexo I = 79.816 Res 303 x 1,0217 redondeo arriba; IPC oct-26 12.785,9321/12.514,1508). Hueco conyuge sin ingresos: tope art. 4 3.342.813 a (501.639,28+2.407.868,55+472.443,59)/0,83 = 4.074.640. Scripts _privado/zg/."
+    },
     {
       "id": "2026-12-08-comer-afuera-mas-caro-que-cocinar-en-casa",
       "titulo": "Frente a cocinar en casa, comer afuera cuesta 13,5% más que hace tres años",
