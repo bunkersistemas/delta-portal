@@ -11309,6 +11309,13 @@
       "tema": "candidatas de la corrida de La economía de la IA del 08/12/2026 07:00, no probadas porque pasó la primera (Georgia Tech, centros de datos y empleo local): Carollo, Crane, Garcia Molina y Nichols, \"Artificial Intelligence and the U.S. Economy: Current Evidence\", FEDS 2026-074 (12/11/2026; leído: precios PCE de equipos de video, audio e informática +8% en 12 meses a marzo tras -3% anual; puente IPC equipos GBA no pasa contraste IPIM para 2026 y tema cubierto el 03/12); Ahn y Carollo, \"Artificial Intelligence and Labor Market Reallocation\" (Fed Board, jul-2026, publicado 17/11; leído en parte: cae la tasa de conseguir empleo de los más expuestos, tasa natural +0,2 pp = estimación; sin puente argentino por ocupación); Crane y Soto, \"AI and Coder Employment\", FEDS 2026-018 (mar-2026; empleo de programadores ~3 pp/año menos; puente OEDE 7220 ya usado el 20/10); Eklou, FMI WP/26/204 (sep-2026, patentes de IA y productividad; puente débil); BIS Quarterly Review dic-2026 (expectativas de hogares sobre IA, sin dato argentino); OCDE Economic Outlook 2026/2, capítulo de adopción de IA (403 a curl y WebFetch).",
       "angulo": "Registro de candidatas de la corrida (rastreo: NBER (sitio con 504), Reserva Federal (Board FEDS, San Francisco, Cleveland, Dallas), BIS, FMI, OCDE, Brookings, Stanford SIEPR, Georgia Tech, Universidad de Chicago/BFI, CEPAL/Fundar/CIPPEC/CEDLAS (sin documento nuevo con método), Secretaría de Trabajo (OEDE), INDEC, Jefatura de Gabinete).",
       "motivo_descarte": "no probadas: pasó la primera candidata"
+    },
+    {
+      "fecha": "2026-12-08",
+      "tema": "ACTUALIZACION con el mismo id de la nota del 27/09/2026 sobre cuántas empresas cerraron desde 2023 (empleadores SRT y aperturas/cierres del OEDE)",
+      "angulo": "Corrida de redaccion del 08/12/2026 12:00. Tema del dia: infobae 08/12 'La Argentina perdió más de 34.000 empresas desde 2023' (CETyD-UNSAM sobre SRT), pyme textil que cierra por un juicio laboral [infobae, Clarin], textiles [Pagina12]. Datos nuevos desde la nota: SRT agosto 2026 479.928 empleadores (−32.429 desde nov-23, −6,33%; mínimo desde jul-2007; 19 caídas mensuales seguidas, la de agosto −139) y OEDE 1T-2026 (planilla flujos_..._3.xlsx e informe PDF): aperturas 15.231 (T4, con estacionalidad), la menor para un primer trimestre desde 2002 (9.956; previo 1T-2024 16.497), −17,5% contra 1T-2025; cierres 18.013 (−2,1%). La planilla revisó la serie anual: 2025 ap 64.477 / ci 76.622; 2023 80.072 / 78.105. El 34.276 del CETyD = ene-24 (514.204) − ago-26. Contraste OEDE 4T23->1T26 −5,15% vs SRT nov-23->mar-26 −5,16%. Scripts _privado/emp1208/.",
+      "estado": "en_cola",
+      "id": "2026-09-27-empleadores-menos-empresas-abren-menos"
     }
   ]
 }
