@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 12:13:00 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:41:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>Frente a cocinar en casa, comer afuera cuesta 13,5% más que hace tres años</title>
+      <link>https://coninteres.com/articulos/2026-12-08-comer-afuera-mas-caro-que-cocinar-en-casa.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-08-comer-afuera-mas-caro-que-cocinar-en-casa.html</guid>
+      <pubDate>Tue, 08 Dec 2026 13:40:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>En el Gran Buenos Aires, comer afuera quedó 13,5% más caro frente a cocinar en casa entre octubre de 2023 y octubre de 2026: los restaurantes y las comidas fuera del hogar subieron 459,1%, y los alimentos que se compran para comer en casa, 392,6%. En las seis regiones del país, la distancia va de 13,5% a 25,4%. Casi todo el salto fue en el año a octubre de 2025; en 2026 los dos precios subieron parejo.</description>
+      <ci:numero>13,5%</ci:numero>
+      <ci:numeroEtiqueta>cuánto se encareció comer afuera frente a cocinar en casa en el Gran Buenos Aires, de octubre de 2023 a octubre de 2026</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-08-comer-afuera-mas-caro-que-cocinar-en-casa.png" length="54489" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-08-comer-afuera-mas-caro-que-cocinar-en-casa.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>Los condados de EE.UU. que recibieron un centro de datos sumaron 3,5% más empleo, pero fuera de las ciudades casi nada, según un estudio de Georgia Tech</title>
       <link>https://coninteres.com/articulos/2026-12-08-ia-centros-de-datos-empleo-local-georgia-tech.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>asignaciones por hijo de asalariados en blanco que la ANSES dejó de pagar de enero a febrero de 2024, cuando un decreto bajó el tope</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-01-asignacion-por-hijo-tope-decreto-810000.png" length="61221" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-01-asignacion-por-hijo-tope-decreto-810000.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>La luz baja en diciembre solo para quien tiene subsidio y consume más de 200 kWh</title>
-      <link>https://coninteres.com/articulos/2026-12-01-luz-diciembre-bloque-300-kwh-subsidio.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-01-luz-diciembre-bloque-300-kwh-subsidio.html</guid>
-      <pubDate>Tue, 01 Dec 2026 17:30:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>La luz de diciembre baja, pero no para todos: el hogar de Edenor con subsidio que consume 300 kWh paga 23,9% menos que en noviembre, antes de impuestos. No bajó la tarifa, que sube: lo que cambió es el bloque de consumo con descuento, que pasa de 200 a 300 kWh. Para el resto la luz sube: 7,3% para el hogar con subsidio que consume 200 kWh y 3,1% para el que no tiene subsidio. Y el alivio tiene fecha: en marzo el bloque vuelve a 150 kWh.</description>
-      <ci:numero>−23,9%</ci:numero>
-      <ci:numeroEtiqueta>baja de diciembre de la factura de luz de un hogar con subsidio de Edenor que consume 300 kWh, sin impuestos</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-01-luz-diciembre-bloque-300-kwh-subsidio.png" length="60127" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-01-luz-diciembre-bloque-300-kwh-subsidio.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>

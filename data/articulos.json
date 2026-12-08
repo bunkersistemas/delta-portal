@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-08T12:12:55-03:00",
+    "actualizado": "2026-12-08T12:41:41-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-08-comer-afuera-mas-caro-que-cocinar-en-casa",
+      "titulo": "Frente a cocinar en casa, comer afuera cuesta 13,5% más que hace tres años",
+      "bajada": "En el Gran Buenos Aires, comer afuera quedó 13,5% más caro frente a cocinar en casa entre octubre de 2023 y octubre de 2026: los restaurantes y las comidas fuera del hogar subieron 459,1%, y los alimentos que se compran para comer en casa, 392,6%. En las seis regiones del país, la distancia va de 13,5% a 25,4%. Casi todo el salto fue en el año a octubre de 2025; en 2026 los dos precios subieron parejo.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "13,5%",
+      "numero_label": "cuánto se encareció comer afuera frente a cocinar en casa en el Gran Buenos Aires, de octubre de 2023 a octubre de 2026",
+      "fecha": "2026-12-08",
+      "hora": "13:40",
+      "archivo": "articulos/2026-12-08-comer-afuera-mas-caro-que-cocinar-en-casa.html",
+      "verificacion": "verificada",
+      "fuentes": 4,
+      "lectura": "30 seg → 5 min",
+      "numero_fuente": "INDEC serie_ipc_aperturas.csv, GBA: 11.1 Restaurantes y comidas fuera del hogar 2.805,22 (oct-23) -> 15.685,35 (oct-26), 01.1 Alimentos 2.854,29 -> 14.061,01; (15.685,35/2.805,22)/(14.061,01/2.854,29) = 1,135. Informe IPC oct-26 p.17: interanual GBA alimentos 34,6%, restaurantes 34,2% (recalculado igual). Contraste IDECBA IPCBA informes oct 2023-2026: comidas fuera del hogar / alimentos +5,7% en tres años, +7,9% en el año a oct-25 (GBA +11,0%), -0,6% en el último (GBA -0,4%)."
+    },
     {
       "id": "2026-12-08-ia-centros-de-datos-empleo-local-georgia-tech",
       "titulo": "Los condados de EE.UU. que recibieron un centro de datos sumaron 3,5% más empleo, pero fuera de las ciudades casi nada, según un estudio de Georgia Tech",

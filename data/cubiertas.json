@@ -11316,6 +11316,23 @@
       "angulo": "Corrida de redaccion del 08/12/2026 12:00. Tema del dia: infobae 08/12 'La Argentina perdió más de 34.000 empresas desde 2023' (CETyD-UNSAM sobre SRT), pyme textil que cierra por un juicio laboral [infobae, Clarin], textiles [Pagina12]. Datos nuevos desde la nota: SRT agosto 2026 479.928 empleadores (−32.429 desde nov-23, −6,33%; mínimo desde jul-2007; 19 caídas mensuales seguidas, la de agosto −139) y OEDE 1T-2026 (planilla flujos_..._3.xlsx e informe PDF): aperturas 15.231 (T4, con estacionalidad), la menor para un primer trimestre desde 2002 (9.956; previo 1T-2024 16.497), −17,5% contra 1T-2025; cierres 18.013 (−2,1%). La planilla revisó la serie anual: 2025 ap 64.477 / ci 76.622; 2023 80.072 / 78.105. El 34.276 del CETyD = ene-24 (514.204) − ago-26. Contraste OEDE 4T23->1T26 −5,15% vs SRT nov-23->mar-26 −5,16%. Scripts _privado/emp1208/.",
       "estado": "en_cola",
       "id": "2026-09-27-empleadores-menos-empresas-abren-menos"
+    },
+    {
+      "fecha": "2026-12-08",
+      "estado": "en_cola",
+      "id": "2026-12-08-comer-afuera-mas-caro-que-cocinar-en-casa",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-08-comer-afuera-mas-caro-que-cocinar-en-casa.html",
+      "tema": "precio de comer afuera frente a cocinar en casa (modo reserva: dato oficial del IPC que toca lo que paga el lector) / INDEC aperturas GBA 11.1/01.1 oct-23 -> oct-26 +13,5% (restaurantes +459,1%, alimentos +392,6%, NG +421,8%); por año +2,6% / +11,0% / -0,4%; regiones: Pampeana +15,9, NEA +15,8, NOA +16,9, Cuyo +13,8, Patagonia +25,4; oct-26 supera todo mes dic-16 a dic-23 en las seis regiones (GBA 111,6 vs 102,0 abr-18); max serie GBA ago-26 113,4; contraste IPCBA comidas fuera/alimentos +5,7% (2024 -1,3, 2025 +7,9, 2026 -0,6)",
+      "angulo": "Corrida de redaccion del 08/12/2026 12:13 (MODO RESERVA, corrida 2 del turno; la de las 12:00 dejo solo la actualizacion de empleadores). Distinta de las notas de precios del IPC de los ultimos dias (educacion 04/12, bebidas alcoholicas 05/12, medico particular 07/12): ninguna nota previa sobre restaurantes. Camino: estadistica oficial recalculada (informe IPC oct-26 p.17 + CSV) + contraste IPCBA (misma direccion y mismo anio del salto; intensidad 2024 distinta, explicada por universo y canasta). NO afirmado: por que subieron los restaurantes (costos, margenes). Scripts _privado/resto/. Retomable con el IPC de noviembre (15/12)."
+    },
+    {
+      "fecha": "2026-12-08",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redaccion del 08/12/2026 12:13 (MODO RESERVA, corrida 2 del turno; la de las 12:00 dejo solo la actualizacion de empleadores). No se barrieron portadas (modo reserva). agenda.py: IMM, IPI e ISAC el 09/12; HOY NO HAY NOTA DE EMPRESAS; mismas presentaciones CNV. Paso la candidata probada: comer afuera frente a cocinar en casa (IPC INDEC 11.1/01.1 + IPCBA).",
+      "angulo": "Lista (retomables y datos oficiales que tocan el bolsillo): (1) COMER AFUERA FRENTE A COCINAR EN CASA: ELEGIDA, APTA. (2) TRANSPORTE PUBLICO DEL INTERIOR en su precio relativo mas alto desde dic-16 (IPC aperturas 07.3: Pampeana 130,5 oct-26, record; Cuyo 160,4 y Noroeste 114,6 cerca del maximo; GBA 94,0, debajo de 2019): FRENADA sin redactar, el contraste no cierra: IPC Pampeana +51% interanual contra boleto de Cordoba y Rosario +25% (municipios); 07.3 mezcla colectivo, taxi, tren y larga distancia y el INDEC no publica las ponderaciones internas por region. Retomable con tarifas oficiales de varias ciudades por region. (3) Ley Impositiva bonaerense 2027 (patente baja en pesos para 88,6%, inmobiliario +30,4%): proyecto sin sancion, solo cifras de ARBA en medios. (4) Patentes y ABL CABA 2027: sigue sin publicarse en el BOCBA (no antes del ~18/12). (5) Juguetes de Navidad (precio contra importacion): gemela de televisores y computadoras del 03/12 y sin apertura de juguetes en el IPC. Otras aperturas del IPC revisadas sin hallazgo o ya cubiertas: yerba, ropa y calzado, aceites, cuidado personal, mantenimiento de la vivienda. datos.gob.ar devolvio 521. EMPRESAS (cupo con ventaja, descartadas con razon): CFA en liquidacion, Celulosa judicial, Grupo ST/Parakeet y Neuquen Pymes SGR sin montos, Molinos Agro dividendos, Edisur sin texto publico, recompras de Macro, BYMA, Loma Negra y Transener. pregunta.json ya era de hoy.",
+      "motivo_descarte": "no elegidas: paso la primera candidata probada; transporte publico del interior frenado por contraste"
     }
   ]
 }
