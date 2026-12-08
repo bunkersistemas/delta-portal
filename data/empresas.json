@@ -1,11 +1,29 @@
 {
-  "generado": "2026-12-07T17:00",
+  "generado": "2026-12-07T21:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3600627",
+      "fuente": "CNV",
+      "fecha": "2026-12-07T18:49",
+      "entidad": "BANCO MACRO SA",
+      "tipo": "hecho",
+      "descripcion": "HECHO RELEVANTE",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/B4E13015-D1DD-4426-B350-F0CACD14F046"
+    },
+    {
+      "id": "cnv-3600625",
+      "fuente": "CNV",
+      "fecha": "2026-12-07T18:30",
+      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS.",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/A9F9B18C-7BAC-42AE-AE0B-9C5BB3667486"
+    },
     {
       "id": "cnv-3600621",
       "fuente": "CNV",
@@ -1408,6 +1426,7 @@
     "sec-0001104659-26-133856": "2026-12-02",
     "sec-0001104659-26-134379": "2026-12-03",
     "sec-0001104659-26-134846": "2026-12-04",
+    "sec-0001104659-26-135267": "2026-12-07",
     "sec-0001114700-26-000085": "2026-11-16",
     "sec-0001114700-26-000087": "2026-11-24",
     "sec-0001114700-26-000091": "2026-12-04",
