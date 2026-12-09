@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-08T17:18:55-03:00",
+    "actualizado": "2026-12-08T21:15:18-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-08-recompra-deuda-30000-millones-bonos-valen-68000",
+      "titulo": "Con US$30.000 millones no se recompran los bonos: valen más del doble",
+      "bajada": "El presidente Javier Milei dijo que con US$30.000 millones «se lleva toda la deuda». La cuenta da otra cosa. Al cierre del 7 de diciembre, los Bonares y Globales en dólares de la reestructuración de 2020 valían en la Bolsa US$67.903 millones: con US$30.000 millones se compra el 44%. Aun contando solo los que están en manos privadas, no alcanza.",
+      "titulo_busqueda": "Recompra de deuda: cuánto valen hoy los bonos argentinos",
+      "seccion": "MERCADOS",
+      "formato": "Anatomía de un dato",
+      "numero": "US$67.903 M",
+      "numero_label": "valor de mercado de los Bonares y Globales en dólares de 2020 al cierre del 7 de diciembre de 2026; se deben US$97.800 millones de capital",
+      "fecha": "2026-12-08",
+      "hora": "21:30",
+      "archivo": "articulos/2026-12-08-recompra-deuda-30000-millones-bonos-valen-68000.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "Finanzas: VNO y VN residual por bono al 30/06/2026 (deuda_publica_30-06-2026_0.xlsx A.1.9) menos amortizacion 09/07/2026 (8% VNO 2030, 10% 2029, 1/44 GD46) = Globales 54.473,6 + Bonares 43.326,4 = 97.800,0, igual al boletin mensual 31/10/2026 hoja A.1. Precios de cierre 07/12/2026 BYMA especies D (Rava og:description y Data912 historical, coinciden en los 11; tambien 04/12) x VNO: GD35 13.798,6 AL35 12.852,9 GD38 8.256,4 AE38 8.223,2 GD30 7.133,4 GD41 6.683,4 AL30 6.661,1 GD29 1.367,9 GD46 1.281,3 AL41 923,0 AL29 721,6 = 67.903,0 (04/12: 68.330,4). 30.000/67.903 = 44,2%. Contraste: Marull 55.000 y Dominguez 50.000 privados (Infobae 08/12); privados Finanzas 30/06 175.335 x 45,6% USD = 79.953 x 0,6943 = 55.511. BCRA var 1 02/12 48.805; var 1266 463.279 / A3500 1.617,5855 = 286,4. Scripts _privado/recompra_*.py."
+    },
     {
       "id": "2026-12-08-hijo-ganancias-sueldo-alto-mas-que-asignacion",
       "titulo": "Por un hijo, un sueldo alto ahorra en Ganancias más de lo que cobra de asignación uno bajo",

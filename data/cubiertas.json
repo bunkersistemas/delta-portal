@@ -11358,6 +11358,21 @@
       "tema": "descartes de la corrida de redaccion del 08/12/2026 17:06 (MODO RESERVA, corrida 2 del turno; la de las 17:00 termino SIN_TEMA). No se barrieron portadas (modo reserva). Paso la primera candidata probada: plata por hijo segun el sueldo, asignacion familiar contra deduccion de Ganancias (ANSES + ARCA + INDEC).",
       "angulo": "Lista (retomables y datos oficiales del mes que tocan el bolsillo, sin repetir lo cubierto): (1) PLATA POR HIJO SEGUN EL SUELDO, SUAF contra Ganancias: ELEGIDA, APTA. NO PROBADAS: bono previsional de $70.000 congelado (ya contado en varias notas de jubilaciones); ICL de diciembre (alquileres de la vieja ley publicados 04/12); cuotas sin interes y tarjeta (cubiertas 02/11, 29/11 y 30/11); balance cambiario de octubre (en cola 27/11); mora de las familias (cubierta 20/07, 22/11, 23/11); turismo EVyTH y transporte publico del interior (frenados hoy y a las 12:13). EMPRESAS: las mismas presentaciones CNV de las corridas del 05/12 al 08/12, descartadas con razon (rutina o sin efecto para el lector comun). pregunta.json ya era de hoy.",
       "motivo_descarte": "no probadas: paso la primera candidata"
+    },
+    {
+      "fecha": "2026-12-08",
+      "estado": "en_cola",
+      "id": "2026-12-08-recompra-deuda-30000-millones-bonos-valen-68000",
+      "tema": "¿alcanzan US$30.000 millones para recomprar toda la deuda, como dijo Milei? (tema del dia: Milei en Radio El Observador 08/12/2026, Infobae, La Nacion, Ambito, iProfesional y El Cronista; riesgo pais 898 en Pagina12) / valor de mercado de los Bonares y Globales en dolares de 2020 al cierre del 07/12/2026",
+      "angulo": "stock oficial bono por bono (Finanzas, A.1.9 al 30/06 menos amortizacion de julio = boletin 31/10) x precio de cierre BYMA en dos registros (Rava, Data912): US$67.903 M contra US$97.800 M de capital; 30.000 = 44,2%; privados estimados ~55.500 (Finanzas) contra Marull 55.000 y Dominguez 50.000; reservas 48.805 y depositos USD del Tesoro 286 al 02/12"
+    },
+    {
+      "fecha": "2026-12-08",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redaccion del 08/12/2026 21:00 (paso la primera candidata: recompra de deuda de Milei contra el valor de mercado de los bonos)",
+      "angulo": "Lista no probada: monotributo, 251.337 recategorizaciones de oficio de ARCA en 2026 (El Cronista 07/12, pedido de acceso a la informacion; dato de una sola fuente y sin plazo que corra ahora: la proxima recategorizacion es en enero-febrero de 2027, retomable entonces); brecha de ingresos entre provincias (Infobae, iProfesional; retomable con SIPA por provincia); pobreza UCA contra INDEC (polemica, no le cambia nada al lector); fin de semana largo y gasto turistico (CAME, cubierto el 12/10); aguinaldo y haber jubilatorio de diciembre (molde agotado); proyecto de ley de alquileres de los inquilinos (solo proyecto); financiamiento de ARCA y coparticipacion (no llega al lector comun); comercio con Brasil en noviembre. EMPRESAS: mismas presentaciones CNV del 04-07/12 (recompras de BYMA, Macro, Loma Negra y Transener, dividendo de Molinos Agro, concurso de Celulosa, Grupo ST-Parakeet), descartadas por rutina o sin efecto para el lector comun; Compania Financiera Argentina ya descartada el 05/12. pregunta.json ya era de hoy.",
+      "motivo_descarte": "no probadas: paso la primera candidata"
     }
   ]
 }
