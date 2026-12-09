@@ -1,14 +1,14 @@
 {
   "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
-  "fecha": "2026-12-08",
-  "pregunta": "Desde febrero de 2025, la regla de las prepagas dice que la franja de más edad no puede pagar más que el triple que la más joven. En el plan 4500 B de Omint para el Interior Centro, la cuota pasa de $354.545 a $905.967 al cumplir 55 años: sube 155,5% de un mes para el otro. ¿Eso viola el tope?",
+  "fecha": "2026-12-09",
+  "pregunta": "En diciembre de 2026, un empleado en blanco con cónyuge sin ingresos y dos hijos gana $3,7 millones brutos por mes. La asignación familiar se corta cuando alguien de la familia gana más de $3.342.813, y con esa familia Ganancias recién empieza en $4.074.640. ¿Cuánto recibe del Estado por cada hijo?",
   "opciones": [
-    "Sí: ninguna cuota puede subir más de 200% por la edad, y un salto de 155,5% en un solo cumpleaños no está permitido.",
-    "No necesariamente: el tope compara la última franja con la primera, no una franja con la anterior, y cada prepaga elige a qué edad pone el escalón.",
-    "No: desde la desregulación de 2025 las prepagas no tienen ningún límite por edad."
+    "Nada: ya no cobra asignación y, como todavía no paga Ganancias, declarar a sus hijos no le ahorra impuesto.",
+    "La asignación más baja, $17.171 por hijo, porque la ayuda baja de a poco a medida que sube el sueldo.",
+    "$83.389 por hijo, porque cada hijo que declara le resta Ganancias a cualquier sueldo."
   ],
-  "correcta": 1,
-  "explicacion": "El artículo 17 de la reglamentación de la ley de medicina prepaga, en el texto del Decreto 102/2025, fija un solo límite por edad: el precio de la última franja no puede superar el triple del de la primera. Ese límite compara la última franja con la primera: no es un tope para cada escalón, y cada prepaga decide a qué edad empieza el precio máximo. Por eso una prepaga puede usar casi todo el margen en un solo escalón, a los 55, 60, 61 o 65 años. Según los precios declarados ante la Superintendencia de Servicios de Salud en noviembre de 2026, 13 de las 15 prepagas con más afiliados le cobran a la franja mayor 2,9 veces o más que a la más joven. Lo que conviene mirar antes de elegir un plan es en qué edad llega el salto.",
-  "nota": "articulos/2026-12-07-prepagas-cobran-casi-el-triple-al-afiliado-mayor.html",
+  "correcta": 0,
+  "explicacion": "La ayuda por hijo llega por dos caminos que no se tocan. Al que gana poco, la ANSES le paga la asignación, que baja por escalones y se corta cuando alguien de la familia supera $3.342.813. Al que gana mucho, cada hijo declarado le resta $238.255 por mes de la base de Ganancias; pero esa deducción solo ahorra impuesto si el sueldo ya está alcanzado. Para un empleado con cónyuge sin ingresos, Ganancias empieza en $4.074.640 brutos. Entre una cifra y la otra queda un tramo en el que, por sus hijos, no recibe nada. Arriba de todo, con la alícuota de 35%, el ahorro llega a $83.389 por hijo: más que la asignación más alta.",
+  "nota": "articulos/2026-12-08-hijo-ganancias-sueldo-alto-mas-que-asignacion.html",
   "leccion": ""
 }

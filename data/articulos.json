@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-08T21:15:18-03:00",
+    "actualizado": "2026-12-09T07:28:42-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-09-arca-sobran-tres-de-cada-diez-pesos-presupuesto-tope",
+      "titulo": "A ARCA le sobraron 3 de cada 10 pesos en 2025, y el Presupuesto le daría más",
+      "bajada": "ARCA ya recibe más plata de la que gasta: en 2025 le entraron $3,41 billones, gastó $2,37 billones y no usó $1,04 billones, el 30,5%. Aun así, el Presupuesto 2027 que votó Diputados deja sin tope la parte de los impuestos que el organismo se queda para funcionar, que pasaría de 1,90% a 2,63% de lo recaudado.",
+      "titulo_busqueda": "¿Cuánto se queda ARCA de los impuestos?",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "$1,04 billones",
+      "numero_label": "lo que ARCA recibió en 2025 y no gastó: el 30,5% de sus ingresos",
+      "fecha": "2026-12-09",
+      "hora": "08:00",
+      "archivo": "articulos/2026-12-09-arca-sobran-tres-de-cada-diez-pesos-presupuesto-tope.html",
+      "verificacion": "verificada",
+      "fuentes": 6,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "ARCA cuenta AIF cierre 2025 (Ejecucion2025alcierre.pdf, datos al 20/04/2026, miles): ingresos totales 3.407.375.982, gastos totales 2.366.468.568, resultado financiero 1.040.907.414 (recalculo IC 3.396.717.959 - GC 2.359.427.730 + IK 10.658.022 - GK 7.040.838 = 1.040.907.413); version 26/01/2026: 1.044.388.900. Serie sobrante/ingresos: 2021 17,7; 2022 18,6; 2024 20,1; 2025 30,5; 2026 al 14/10 41,1 (parcial); 2023 sin cierre (sep 22,4). Trib 2025 2.503.980.288 > gasto. Presupuesto 2027 Disp 128/26: trib 4.458.403.500, ingresos 5.930.750.947, gastos 4.115.126.017, superavit 1.815.624.930; x2,63/1,90 = 6.171.369.055 (+1.712.965.555), sobrante 3,53 billones (46,2%) ESTIMACION; IDESA 4,5 -> 6,2 (Perfil/iProfesional). OPC media sancion: deja de regir el limite del 1,90%. Decreto 1399/01 art 1 (2,75% - 3x0,04 = 2,63%) y art 4 (fondos no utilizados pasan al anio siguiente). Contraste DNIAF 2025 impuestos 123.577.235 + comext 13.898.296 = 137.475.531 M x 1,9% = 2.612.035 vs ARCA 2.503.980 (1,821%). Auditoria interna CGR 03/2026: inciso 4 devengado 7.040.838.184,93 = gastos de capital; inciso 5 2.475.737.870,95; inciso 8 10.658.022.434,96; ejecucion bienes de uso 8,07%, consumo 34,99%, servicios no personales 61,34%. Scripts _privado/arca27/."
+    },
     {
       "id": "2026-12-08-recompra-deuda-30000-millones-bonos-valen-68000",
       "titulo": "Con US$30.000 millones no se recompran los bonos: valen más del doble",
