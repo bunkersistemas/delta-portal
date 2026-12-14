@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 12:08:00 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:08:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>Por primera vez, los hogares tienen menos conexiones de celular que un año atrás</title>
+      <link>https://coninteres.com/articulos/2026-12-14-hogares-menos-conexiones-celular-primera-vez.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-14-hogares-menos-conexiones-celular-primera-vez.html</guid>
+      <pubDate>Mon, 14 Dec 2026 17:30:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>En septiembre de 2026 había 35.084.192 conexiones móviles a internet en los hogares, 0,3% menos que un año antes: es la primera baja interanual de la serie del INDEC, que empieza en enero de 2022. Las conexiones fijas de los hogares, en cambio, subieron 8,5% (904.634 más en doce meses). El ENACOM, que mide aparte, ve las líneas móviles estancadas y el crecimiento del internet fijo en la fibra y el satélite. El dato de 2026 es provisorio.</description>
+      <ci:numero>−0,3%</ci:numero>
+      <ci:numeroEtiqueta>variación interanual de las conexiones móviles a internet de los hogares en septiembre de 2026, la primera baja de la serie del INDEC</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-14-hogares-menos-conexiones-celular-primera-vez.png" length="58688" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-14-hogares-menos-conexiones-celular-primera-vez.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>Del escalón H al I del monotributo, el tope sube 12% y la cuota 84%</title>
       <link>https://coninteres.com/articulos/2026-12-14-monotributo-h-a-i-tope-sube-12-cuota-84.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>descuento que fija el decreto de subsidios para el gas de los hogares con subsidio en enero de 2027; en diciembre de 2026 es 75%</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-02-enero-decreto-gas-sin-descuento-hogares-subsidio.png" length="55398" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-02-enero-decreto-gas-sin-descuento-hogares-subsidio.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>Hay 27% más jubilados trabajando en blanco que en 2023, y esos aportes no les suben el haber</title>
-      <link>https://coninteres.com/articulos/2026-12-02-jubilados-trabajan-en-blanco-27-por-ciento-mas.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-02-jubilados-trabajan-en-blanco-27-por-ciento-mas.html</guid>
-      <pubDate>Wed, 02 Dec 2026 22:00:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>El sistema previsional tiene menos aportantes que hace tres años, pero más jubilados entre ellos. En marzo de 2026, 435.629 jubilados aportaban porque tenían un trabajo registrado: 27,1% más que en marzo de 2023, mientras el total de aportantes bajaba 2,5%. La ley manda esos aportes al Fondo Nacional de Empleo y dice que no dan derecho a mejorar la jubilación. La encuesta de hogares del INDEC cuenta lo mismo desde otro lado: casi uno de cada cinco jubilados y pensionados trabaja, y a más de la mitad de ellos el trabajo le deja más plata que el haber.</description>
-      <ci:numero>27,1%</ci:numero>
-      <ci:numeroEtiqueta>cuánto aumentaron los jubilados que aportan al sistema previsional porque trabajan en blanco, de marzo de 2023 a marzo de 2026</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-02-jubilados-trabajan-en-blanco-27-por-ciento-mas.png" length="63641" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-02-jubilados-trabajan-en-blanco-27-por-ciento-mas.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>

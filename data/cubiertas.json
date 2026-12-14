@@ -11418,6 +11418,21 @@
       "seccion": "ECONOMÍA",
       "tema": "Corrida 17:00 sin nota: ARBA plan RN 23/2026 etapa D (ya cubierto 24/10 con la misma resolución); Metrogas prórroga 20 años Decreto 1488/2026 (no cambia la tarifa del lector); recompras IRSA/Macro/Loma Negra, Molinos-Mumm, CGC préstamo, AES/Mindlin, Clarín reorganización (no le cambian nada al lector común); aguinaldo (cubierto 03/12 y 26/11); riesgo país y deuda (cubierto 08/12, 08-09/11); IPC de mañana (dato del día sin ángulo propio todavía)",
       "angulo": "sin ángulo propio que pase el filtro 2b"
+    },
+    {
+      "fecha": "2026-12-14",
+      "estado": "en_cola",
+      "id": "2026-12-14-hogares-menos-conexiones-celular-primera-vez",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-14-hogares-menos-conexiones-celular-primera-vez.html",
+      "tema": "conexiones a internet de los hogares, móviles contra fijas (modo reserva: dato oficial del INDEC del 4/12 que toca la conexión de casa y el celular del lector; no cubierto antes) / INDEC Accesos a internet 3T-2026",
+      "angulo": "Móviles residenciales sep-26 35.084.192, -0,3% interanual: primer y único mes con baja entre 45 comparables (ene-23 a sep-26); fijas residenciales +8,5% (+904.634); participación fija 22,2% (sep-22) a 24,8%; 9 de 23 jurisdicciones con móviles a la baja; contraste ENACOM 2T-26 (fibra +1.582.372, otros/satélite +525.203, cable -399.130; líneas móviles +0,0%). Advertido: dato provisorio, baja chica, causa no explicada (posible cambio de conteo de prepagas, nota 17/11)."
+    },
+    {
+      "tema": "descartes de la corrida de redaccion del 14/12/2026 17:02 (MODO RESERVA, corrida 2 del turno). No se barrieron portadas. agenda.py: hoy solo BCRA Boletin Estadistico; IPC y canastas el 15/12; HOY NO HAY NOTA DE EMPRESAS (las presentaciones CNV son las ya descartadas en las corridas de las 09:24, 12:00 y 17:00). Boletin Oficial del dia: decretos y resoluciones de designaciones, ley 27.831 (ya descartada). REM: cubierto el 05/11 y el 16/11. IPI/ISAC de octubre (INDEC 9/12): tema de industria y construccion cubierto 06/11 y 09/11, sin llegada directa al bolsillo; no probado.",
+      "angulo": "PROBADA Y ELEGIDA: accesos a internet 3T-2026 (INDEC) con contraste ENACOM; ver entrada en_cola.",
+      "fecha": "2026-12-14",
+      "estado": "descartada"
     }
   ]
 }
