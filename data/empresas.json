@@ -1,11 +1,47 @@
 {
-  "generado": "2026-12-14T12:00",
+  "generado": "2026-12-14T17:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3602905",
+      "fuente": "CNV",
+      "fecha": "2026-12-14T16:53",
+      "entidad": "COMPAÑÍA FINANCIERA ARGENTINA S.A",
+      "tipo": "hecho",
+      "descripcion": "HECHO RELEVANTE",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/4CBC9543-D95F-41C6-B543-222C80A537F8"
+    },
+    {
+      "id": "cnv-3602719",
+      "fuente": "CNV",
+      "fecha": "2026-12-14T14:44",
+      "entidad": "IMPSA S.A",
+      "tipo": "financiamiento",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - LANZAMIENTO DEL CANJE DE LAS OBLIGACIONES NEGOCIABLES CLASE VII POR LAS OBLIGACIONES NEGOCIABLES CLASE IX EN EL MARCO DEL APE HOMOLOGADO.",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/A028D779-0C13-49D7-A82D-E4C7762DBA81"
+    },
+    {
+      "id": "cnv-3602582",
+      "fuente": "CNV",
+      "fecha": "2026-12-14T12:35",
+      "entidad": "AES ARGENTINA GENERACIÓN S.A",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - CELEBRACIÓN DE ACUERDOS DE COMPRAVENTA DE PARTICIPACIONES ACCIONARIAS",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/1B7B113B-C27D-4A3D-ACDD-A6A2022D8531"
+    },
+    {
+      "id": "cnv-3602581",
+      "fuente": "CNV",
+      "fecha": "2026-12-14T12:33",
+      "entidad": "EDESAL HOLDING S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - DESAFECTACIÓN PARCIAL DE LA RESERVA FACULTATIVA PARA FUTUROS DIVIDENDOS POR GANANCIAS DEVENGADAS HASTA EL 31/12/2017. DISTRIBUCIÓN DE DIVIDENDOS.",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/7EEEA275-C5DB-4802-8613-393386C0E48C"
+    },
     {
       "id": "cnv-3602177",
       "fuente": "CNV",
@@ -1372,6 +1408,7 @@
     "sec-0000933267-26-000094": "2026-12-11",
     "sec-0000933267-26-000096": "2026-12-14",
     "sec-0001034957-26-000085": "2026-11-20",
+    "sec-0001034957-26-000090": "2026-12-14",
     "sec-0001104659-26-127298": "2026-11-16",
     "sec-0001104659-26-127621": "2026-11-16",
     "sec-0001104659-26-128487": "2026-11-16",
@@ -1400,6 +1437,7 @@
     "sec-0001104659-26-135996": "2026-12-09",
     "sec-0001104659-26-136264": "2026-12-10",
     "sec-0001104659-26-136281": "2026-12-10",
+    "sec-0001104659-26-136805": "2026-12-14",
     "sec-0001114700-26-000085": "2026-11-16",
     "sec-0001114700-26-000087": "2026-11-24",
     "sec-0001114700-26-000091": "2026-12-04",
