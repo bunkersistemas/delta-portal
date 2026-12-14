@@ -1,14 +1,14 @@
 {
   "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
-  "fecha": "2026-12-09",
-  "pregunta": "En diciembre de 2026, un empleado en blanco con cónyuge sin ingresos y dos hijos gana $3,7 millones brutos por mes. La asignación familiar se corta cuando alguien de la familia gana más de $3.342.813, y con esa familia Ganancias recién empieza en $4.074.640. ¿Cuánto recibe del Estado por cada hijo?",
+  "fecha": "2026-12-14",
+  "pregunta": "En 2025 ARCA recibió $3,41 billones para funcionar, gastó $2,37 billones y le quedaron $1,04 billones sin usar. ¿Qué parte de lo que recibió no gastó?",
   "opciones": [
-    "Nada: ya no cobra asignación y, como todavía no paga Ganancias, declarar a sus hijos no le ahorra impuesto.",
-    "La asignación más baja, $17.171 por hijo, porque la ayuda baja de a poco a medida que sube el sueldo.",
-    "$83.389 por hijo, porque cada hijo que declara le resta Ganancias a cualquier sueldo."
+    "Casi 44%, porque $1,04 billones es esa parte de lo que gastó ($2,37 billones).",
+    "Casi 31%, porque $1,04 billones es esa parte de lo que recibió ($3,41 billones).",
+    "Casi 18%, porque $1,04 billones es esa parte de la suma de lo recibido y lo gastado."
   ],
-  "correcta": 0,
-  "explicacion": "La ayuda por hijo llega por dos caminos que no se tocan. Al que gana poco, la ANSES le paga la asignación, que baja por escalones y se corta cuando alguien de la familia supera $3.342.813. Al que gana mucho, cada hijo declarado le resta $238.255 por mes de la base de Ganancias; pero esa deducción solo ahorra impuesto si el sueldo ya está alcanzado. Para un empleado con cónyuge sin ingresos, Ganancias empieza en $4.074.640 brutos. Entre una cifra y la otra queda un tramo en el que, por sus hijos, no recibe nada. Arriba de todo, con la alícuota de 35%, el ahorro llega a $83.389 por hijo: más que la asignación más alta.",
-  "nota": "articulos/2026-12-08-hijo-ganancias-sueldo-alto-mas-que-asignacion.html",
+  "correcta": 1,
+  "explicacion": "Un porcentaje de sobrante siempre se mide contra lo que entró, no contra lo que se gastó: $3,41 − $2,37 = $1,04 billones, y $1,04 / $3,41 = 30,5%. Dividir por el gasto da 43,9%, que parece más grande pero responde otra pregunta: cuánto más se recibió que lo gastado. Entender contra qué base se mide cada porcentaje evita que el mismo dato suene a 31% o a 44% según quién lo cuente.",
+  "nota": "articulos/2026-12-09-arca-sobran-tres-de-cada-diez-pesos-presupuesto-tope.html",
   "leccion": ""
 }
