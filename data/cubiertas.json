@@ -11395,6 +11395,12 @@
       "archivo": "cola/2026-12-14-personas-compraron-2026-casi-tantos-dolares-como-2025.html",
       "tema": "compra neta de billetes de las personas humanas en el mercado de cambios, enero-octubre 2026 contra 2025 completo y destino estimado por el BCRA (modo reserva: dato oficial de octubre que toca los ahorros y el bolsillo del lector; compras de dolares no cubiertas antes)",
       "angulo": "BCRA anexo y informe oct-26: 22.563 M US$ netos ene-oct 2026 = 99% de los 22.717 M de 2025 (record desde 2007; maximo previo 2017 18.359); 2025 solo 9 meses libres desde A 8226 (14/04/2025), ritmo mensual 2026 -11%; 1,7 M compradores en octubre; estimacion BCRA de destino (36% depositos locales, 21% activos externos, 33% turismo y tarjetas, 10% importaciones y otros); contraste depositos USD y balance de pagos INDEC."
+    },
+    {
+      "tema": "descartes de la corrida de redaccion del 14/12/2026 12:00 (SIN_TEMA, segunda del dia: la de las 09:24 ya habia frenado ley 27.831, Metrogas y nafta; a las 10:30 salio la nota de compra de dolares). Portadas: infobae, La Nacion, ambito, iProfesional, Cronista y Pagina12 con WebFetch (Clarin y TN no responden). agenda.py: hoy solo BCRA Boletin Estadistico; IPC y canastas el 15/12. EMPRESAS: HOY NO HAY NOTA DE EMPRESAS.",
+      "angulo": "Candidatas del barrido: (1) ley de propiedad privada/desalojos, Metrogas prorroga 20 anos, nafta en dolares +59%: ya frenadas a las 09:24, sin dato nuevo. (2) Empresas del bloque: recompras de IRSA, Loma Negra, TRANSENER, Macro, BYMA (tema cubierto el 22/11 y sin angulo nuevo), Ternium dividendo en especie, Molinos/Mumm, Grupo Clarin reorganizacion, AES fusion, Rosenbusch EEFF rectificativos (ya cubierta): ninguna con documento que cambie algo para el lector comun. (3) Morosidad de hogares vs empresas, ahorro de las familias, credito a la industria, concentracion del ingreso del 10% superior: temas cubiertos varias veces o sin fuente primaria nueva hasta los datos del 16-23/12 (EPH distribucion del ingreso 23/12). (4) Biocombustibles pymes, ARBA moratoria, Ingresos Brutos, aguinaldo, riesgo pais/Caputo-Bessent, recompra de deuda: cubiertas, sin documento propio o sin hallazgo. Manana salen IPC y canastas: el dia siguiente tiene el dato oficial con serie propia.",
+      "fecha": "2026-12-14",
+      "estado": "descartada"
     }
   ]
 }

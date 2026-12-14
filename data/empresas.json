@@ -1,11 +1,38 @@
 {
-  "generado": "2026-12-14T09:29",
+  "generado": "2026-12-14T12:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3602177",
+      "fuente": "CNV",
+      "fecha": "2026-12-14T11:44",
+      "entidad": "INSTITUTO ROSENBUSCH S.A. DE BIOLOGÍA E Y A",
+      "tipo": "balance",
+      "descripcion": "INFORMACIÓN FINANCIERA - ESTADOS FINANCIEROS RECTIFICATIVOS INTERMEDIOS AL 30/09/2026",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/39A337F4-C649-413E-BD57-872D248F580E"
+    },
+    {
+      "id": "cnv-3602400",
+      "fuente": "CNV",
+      "fecha": "2026-12-14T11:43",
+      "entidad": "ECOGAS INVERSIONES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - ECOGAS INVERSIONES S.A. HECHO RELEVANTE – TÍTULO II, CAP. III, SECC. I, ART. 8 DE LAS NORMAS DE LA CNV. ART. 23 DEL REGLAMENTO DE LISTADO BYMA. RENUNCIA DIRECTOR TITULAR.",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/EC535F5B-4DFD-40F7-A784-341235E379D8"
+    },
+    {
+      "id": "cnv-3602471",
+      "fuente": "CNV",
+      "fecha": "2026-12-14T10:45",
+      "entidad": "IRSA INVERSIONES Y REPRESENTACIONES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - IRSA HR RECOMPRA 11-12-26",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/2E4DC7F4-6D16-4CD0-9053-634D289EBF65"
+    },
     {
       "id": "cnv-3602404",
       "fuente": "CNV",
@@ -1343,6 +1370,7 @@
     "sec-0000933267-26-000090": "2026-12-03",
     "sec-0000933267-26-000092": "2026-12-10",
     "sec-0000933267-26-000094": "2026-12-11",
+    "sec-0000933267-26-000096": "2026-12-14",
     "sec-0001034957-26-000085": "2026-11-20",
     "sec-0001104659-26-127298": "2026-11-16",
     "sec-0001104659-26-127621": "2026-11-16",
