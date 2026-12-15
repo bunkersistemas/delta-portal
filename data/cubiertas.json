@@ -11439,6 +11439,15 @@
       "angulo": "SIN_TEMA: ninguna candidata paso el filtro 2b con documento primario y aporte propio.",
       "fecha": "2026-12-14",
       "estado": "descartada"
+    },
+    {
+      "fecha": "2026-12-14",
+      "estado": "en_cola",
+      "id": "2026-12-14-brecha-mujeres-varones-mensual-por-hora",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-14-brecha-mujeres-varones-mensual-por-hora.html",
+      "tema": "brecha de ingresos entre mujeres y varones, por mes y por hora (modo reserva: dato oficial del INDEC que toca el sueldo del lector; EPH 2T-2026 + cuentas nacionales por sexo y edad 2025)",
+      "angulo": "Corrida de redaccion del 14/12/2026 21:02 (MODO RESERVA, corrida 2 del turno). Cuenta propia que el informe del INDEC no hace: la brecha mensual de 26,3% (cuadro 5.2, reproducida al peso con microdatos) pasa a 5,6% por hora (IC90 1,6-9,4) porque las mujeres trabajan 22% menos horas en la ocupacion principal (30,9 contra 39,6 semanales; cuentas nacionales 1.327 contra 1.702 anuales, -22,0%). Por grupo: asalariados -2,0% (IC -5,9 a 2,0), cuentapropistas 25,6% (17,0-32,8), jornada de 35 a 48 h 9,0% (4,4-14,4). Diferencia declarada: cuentas nacionales dan 9,9% (registrados) y 14,0% (no registrados) por hora. No cubierto antes (cubiertas: sueldos por sexo solo en notas de trabajo en negro y deportistas). Retomable con la EPH 3T-2026 (INDEC distribucion del ingreso, 23/12/2026). Scripts _privado/r1214/."
     }
   ]
 }

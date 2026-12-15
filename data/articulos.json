@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-14T17:07:50-03:00",
+    "actualizado": "2026-12-14T21:08:49-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-14-brecha-mujeres-varones-mensual-por-hora",
+      "titulo": "Las mujeres ganan 26% menos por mes, pero la brecha por hora es menos de la mitad",
+      "bajada": "La brecha mensual es grande, pero la brecha por hora es menos de la mitad. En el segundo trimestre de 2026, las mujeres ocupadas ganaron en promedio $943.439 por mes en su ocupación principal y los varones $1.280.538: 26,3% menos, según el INDEC. Las mujeres trabajaron 22% menos horas por semana (30,9 contra 39,6), y por hora la diferencia que calculamos con los microdatos de la EPH es de 5,6%. Esa brecha por hora no es pareja: en nuestro cálculo casi no existe entre asalariados (las cuentas nacionales ven 9,9% entre los registrados) y es de 25,6% entre cuentapropistas.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "26,3%",
+      "numero_label": "menos ganan por mes las mujeres ocupadas que los varones en su ocupación principal, segundo trimestre de 2026; por hora, 5,6%",
+      "fecha": "2026-12-14",
+      "hora": "21:30",
+      "archivo": "articulos/2026-12-14-brecha-mujeres-varones-mensual-por-hora.html",
+      "verificacion": "verificada",
+      "fuentes": 3,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "INDEC, Evolución de la distribución del ingreso (EPH) 2T-2026, cuadro 5.2 (1/10/2026): promedio mujeres $943.439, varones $1.280.538, brecha 26,3% (provisorio). Recálculo exacto con microdatos EPH 2T-26 (P21, PONDIIO, ESTADO 1, CH04). Brecha por hora (cálculo propio, PP3E_TOT): 5,6% (IC90 1,6-9,4); horas 22,0% menos. Contraste: INDEC cuentas nacionales, Remuneración por sexo y edad 2025 (25/8/2026): horas por puesto 1.327 contra 1.702 (-22,0%), brecha por puesto registrados 26,9%, por hora 9,9% (registrados) y 14,0% (no registrados); la EPH da -2,0% por hora entre asalariados: diferencia declarada en la nota."
+    },
     {
       "id": "2026-12-14-hogares-menos-conexiones-celular-primera-vez",
       "titulo": "Por primera vez, los hogares tienen menos conexiones de celular que un año atrás",
