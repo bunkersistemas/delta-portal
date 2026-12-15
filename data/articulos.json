@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-15T12:19:29-03:00",
+    "actualizado": "2026-12-15T17:09:23-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-15-canasta-indigencia-baja-papa",
+      "titulo": "La canasta de la indigencia bajó 0,5% en noviembre; sin la papa, habría subido 0,7%",
+      "bajada": "La canasta básica alimentaria del INDEC, la que fija la línea de indigencia, costó $245.193 por adulto en noviembre: 0,5% menos que en octubre, la mayor baja mensual desde que empieza la serie, en 2016. La papa, que pesa 6,5 kilos en esa canasta, bajó 16,7% en el Gran Buenos Aires y por sí sola explica más que toda la baja: sin ella, la canasta habría subido 0,7% (estimado).",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "-0,5%",
+      "numero_label": "variación de la canasta básica alimentaria (línea de indigencia) del INDEC en el Gran Buenos Aires, noviembre de 2026 contra octubre",
+      "fecha": "2026-12-15",
+      "hora": "17:20",
+      "archivo": "articulos/2026-12-15-canasta-indigencia-baja-papa.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 5 min",
+      "numero_fuente": "CBA adulto equivalente nov-26 $245.193,09 / oct-26 $246.362,93 = -0,47% (INDEC informe canastas 15/12/2026 cuadro 1; serie_cba_cbt.xls recalculada). Meses con baja desde 2016: may-20 -0,1, may-25 -0,4, nov-26 -0,5. Papa GBA (sh_ipc_precios_promedio.xls) oct $2.737,14, nov $2.280,88 (-16,7%); 6,51 kg por AE (informe cuadro 3): -$2.970 = -1,2 pp; sin papa +0,73% (ESTIMACION; reconstruccion de la CBA con 35 productos da -0,40% vs -0,47% oficial). IPC nov-26 1,5%, alimentos 0,1%, servicios 2,8% / bienes 0,8% (ipc_12_26). Contraste: IDECBA CABA alimentos +0,1%, verduras -8% (Perfil 10/12/2026); IPC GBA verduras -7,2%, alimentos +0,2% (aperturas). Scripts _privado/cba*.py, nota_papa.py."
+    },
     {
       "id": "2026-12-15-construccion-23-por-ciento-abajo-de-2023",
       "titulo": "La construcción sigue 23% abajo de 2023, aun con el repunte de noviembre",
