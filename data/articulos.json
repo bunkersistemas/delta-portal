@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-14T21:08:49-03:00",
+    "actualizado": "2026-12-15T07:10:53-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-15-ia-uso-trabajo-tareas-fed-st-louis",
+      "titulo": "45% de los trabajadores de EE.UU. usa IA en su trabajo, pero en casi ninguna tarea la usa más de la mitad de quienes la hacen, según la Fed de St. Louis",
+      "bajada": "En mayo de 2026, 45% de los trabajadores de Estados Unidos usaba IA en su trabajo, pero en la mayoría de las ocupaciones menos de la mitad y en casi ninguna tarea más de la mitad: un uso amplio pero poco profundo. Cuatro economistas de la Fed de St. Louis, Harvard y Vanderbilt lo midieron preguntándole a unos 5.000 adultos de Estados Unidos por oleada, entre agosto de 2025 y mayo de 2026, qué tareas hacen y en cuáles usan IA. Un estudio alemán también encuentra que lo que se podría automatizar predice poco lo que se usa. En la Argentina, una encuesta de la Universidad Di Tella y Fundar de 2025 midió que 27,5% de los ocupados la usaba o la exploraba en el trabajo: 36,4% de los que tienen título superior y 13,2% de los que no terminaron el secundario, mientras el INDEC cuenta que 25,2% de los ocupados urbanos tiene título superior.",
+      "titulo_busqueda": "¿Cuánta gente usa inteligencia artificial en el trabajo? Lo que midió la Fed de St. Louis y lo que muestra la Argentina",
+      "seccion": "IA",
+      "formato": "Investigación",
+      "numero": "45%",
+      "numero_label": "de los trabajadores de EE.UU. de 18 a 64 años usaba IA generativa en su trabajo en mayo de 2026, según la Fed de St. Louis",
+      "fecha": "2026-12-15",
+      "hora": "07:00",
+      "archivo": "articulos/2026-12-15-ia-uso-trabajo-tareas-fed-st-louis.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 9 min",
+      "numero_fuente": "Bick, Blandin, Deming y Schumacher, 'What Work Does Generative AI Do?', Fed de St. Louis WP 2026-017 / NBER 35677 (ago-2026, version 25/08/2026; PDF s3.amazonaws.com/real.stlouisfed.org/wp/2026/2026-017.pdf): sec. 2.4 p.12 trabajo 45%, fuera del trabajo 55%, total 62% (mayo 2026); fig. 6 y sec. 3.2 p.14-15 >80% de ocupaciones y 40% de tareas con uso >20%, 40% de ocupaciones entre 20 y 50%, ~15% >70%, 2,8% de tareas >50% y ninguna >70%; cuadro 1 p.16. Contraste: Lindenlaub, Oh, Rodriguez y Veldkamp, Cowles DP 2532 / NBER 35271 (22/05/2026): DiWaBe 2024, 9.835 trabajadores, 42,3% y 21,2% (p.12), exposicion explica 14% vs 60%. Argentina: CEPE-UTDT y Fundar, Encuesta Nacional sobre Adopcion de IA (23/09/2025, 1.589 casos, panel Netquest): ocupados 27,5% (p.19), 36,4/19,6/13,2% por educacion (p.21), 31,2% registrados. INDEC EPH 2T26 cuadro 1.5 ocupados: educ. 28,0 (hasta sec. inc.), 46,8, 25,2; calificacion 10,1/17,7/55,4/16,6; recalculo con microdatos 2T26 (19.990 casos, 13.568.869 ocupados) coincide. Reponderacion propia: 0,280x13,2+0,468x19,6+0,252x36,4 = 22,0% (ESTIMACION ilustrativa)."
+    },
     {
       "id": "2026-12-14-brecha-mujeres-varones-mensual-por-hora",
       "titulo": "Las mujeres ganan 26% menos por mes, pero la brecha por hora es menos de la mitad",
