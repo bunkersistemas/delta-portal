@@ -1,11 +1,29 @@
 {
-  "generado": "2026-12-14T21:03",
+  "generado": "2026-12-15T12:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3603167",
+      "fuente": "CNV",
+      "fecha": "2026-12-15T10:44",
+      "entidad": "IRSA INVERSIONES Y REPRESENTACIONES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - IRSA HR RECOMPRA 14-12-26",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/52AB97D2-6D7E-4484-A0B8-BB9DA6049E9E"
+    },
+    {
+      "id": "cnv-3603092",
+      "fuente": "CNV",
+      "fecha": "2026-12-15T10:02",
+      "entidad": "HIJOS DE SALVADOR MUÑOZ S.A",
+      "tipo": "balance",
+      "descripcion": "INFORMACIÓN FINANCIERA - NOTA DE ADELANTO DE RESULTADOS ESTADOS CONTABLES AL 31.10.2026",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/4AF42E3D-098E-4EBA-9C1F-D1FC3E970A78"
+    },
     {
       "id": "cnv-3603033",
       "fuente": "CNV",
@@ -1425,6 +1443,8 @@
     "sec-0000933267-26-000092": "2026-12-10",
     "sec-0000933267-26-000094": "2026-12-11",
     "sec-0000933267-26-000096": "2026-12-14",
+    "sec-0000933267-26-000099": "2026-12-15",
+    "sec-0000933267-26-000101": "2026-12-15",
     "sec-0001034957-26-000085": "2026-11-20",
     "sec-0001034957-26-000090": "2026-12-14",
     "sec-0001104659-26-127298": "2026-11-16",
@@ -1479,6 +1499,7 @@
     "sec-0001193125-26-492631": "2026-12-10",
     "sec-0001193125-26-493838": "2026-12-11",
     "sec-0001193125-26-495212": "2026-12-14",
+    "sec-0001193125-26-496704": "2026-12-15",
     "sec-0001292814-26-005396": "2026-11-25",
     "sec-0001292814-26-005442": "2026-12-01",
     "sec-0001292814-26-005454": "2026-12-03",
