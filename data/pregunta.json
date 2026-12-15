@@ -1,14 +1,14 @@
 {
-  "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
-  "fecha": "2026-12-14",
-  "pregunta": "En 2025 ARCA recibió $3,41 billones para funcionar, gastó $2,37 billones y le quedaron $1,04 billones sin usar. ¿Qué parte de lo que recibió no gastó?",
-  "opciones": [
-    "Casi 44%, porque $1,04 billones es esa parte de lo que gastó ($2,37 billones).",
-    "Casi 31%, porque $1,04 billones es esa parte de lo que recibió ($3,41 billones).",
-    "Casi 18%, porque $1,04 billones es esa parte de la suma de lo recibido y lo gastado."
-  ],
-  "correcta": 1,
-  "explicacion": "Un porcentaje de sobrante siempre se mide contra lo que entró, no contra lo que se gastó: $3,41 − $2,37 = $1,04 billones, y $1,04 / $3,41 = 30,5%. Dividir por el gasto da 43,9%, que parece más grande pero responde otra pregunta: cuánto más se recibió que lo gastado. Entender contra qué base se mide cada porcentaje evita que el mismo dato suene a 31% o a 44% según quién lo cuente.",
-  "nota": "articulos/2026-12-09-arca-sobran-tres-de-cada-diez-pesos-presupuesto-tope.html",
-  "leccion": ""
+ "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
+ "fecha": "2026-12-15",
+ "pregunta": "La construcción produce 23% menos que en 2023 (el índice pasó de 191,2 a 146,7). Para volver al nivel de 2023, ¿cuánto tiene que crecer desde hoy?",
+ "opciones": [
+  "23%, el mismo porcentaje que cayó.",
+  "Cerca de 30%, porque el 23% perdido se mide sobre una base más chica.",
+  "Cerca de 45%, que es la diferencia en puntos del índice."
+ ],
+ "correcta": 1,
+ "explicacion": "Una caída de 23% no se revierte con una suba de 23%: la suba se calcula sobre un nivel más bajo. Para pasar de 146,7 a 191,2 hay que crecer 191,2 / 146,7 − 1 = 30,3%. Los 45 puntos de diferencia del índice son una resta, no un porcentaje.",
+ "nota": "articulos/2026-12-15-construccion-23-por-ciento-abajo-de-2023.html",
+ "leccion": ""
 }

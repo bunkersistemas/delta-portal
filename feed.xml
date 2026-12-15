@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 08:48:00 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:19:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>La construcción sigue 23% abajo de 2023, aun con el repunte de noviembre</title>
+      <link>https://coninteres.com/articulos/2026-12-15-construccion-23-por-ciento-abajo-de-2023.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-15-construccion-23-por-ciento-abajo-de-2023.html</guid>
+      <pubDate>Tue, 15 Dec 2026 12:50:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>Entre enero y octubre de 2026 la construcción produjo 23,2% menos que en el mismo período de 2023, según el índice oficial del INDEC (ISAC), y apenas 0,8% más que en 2025. Los despachos de cemento y las ventas de materiales de Construya dan el mismo orden: 24% menos. En noviembre las ventas de materiales saltaron 12,4% contra noviembre de 2025, pero siguen 20% abajo de las de noviembre de 2023.</description>
+      <ci:numero>23,2%</ci:numero>
+      <ci:numeroEtiqueta>menos produjo la construcción entre enero y octubre de 2026 que en el mismo período de 2023, según el ISAC del INDEC</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-15-construccion-23-por-ciento-abajo-de-2023.png" length="60724" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-15-construccion-23-por-ciento-abajo-de-2023.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>La IA ya entró al trabajo, pero todavía no manda</title>
       <link>https://coninteres.com/articulos/2026-12-15-ia-uso-trabajo-tareas-fed-st-louis.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>precio de televisores, audio, cámaras y computadoras descontada la inflación, noviembre de 2023 a octubre de 2026 (Gran Buenos Aires)</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-03-televisores-computadoras-35-por-ciento-mas-baratos.png" length="65318" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-03-televisores-computadoras-35-por-ciento-mas-baratos.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>El acuerdo con EE.UU. deja igual el arancel de 97 de cada 100 productos</title>
-      <link>https://coninteres.com/articulos/2026-12-03-acuerdo-eeuu-arancel-97-de-cada-100-sin-cambio.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-03-acuerdo-eeuu-arancel-97-de-cada-100-sin-cambio.html</guid>
-      <pubDate>Thu, 03 Dec 2026 07:50:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>MUNDO</category>
-      <description>El acuerdo comercial con Estados Unidos que el Gobierno mandó al Senado se discute como si fuera a abaratar lo importado. Pero no cambia el arancel de 10.206 de las 10.504 posiciones del arancel argentino: el 97,2%. Elimina el arancel en 221 y lo baja al 2% en 20, y solo para bienes hechos en Estados Unidos. Entre lo que se abarataría hay whisky, cerveza, galletitas y notebooks; pero de las notebooks que se importaron en 2025, apenas el 0,2% era de origen estadounidense.</description>
-      <ci:numero>97,2%</ci:numero>
-      <ci:numeroEtiqueta>posiciones del arancel argentino que el acuerdo comercial con Estados Unidos deja sin cambio (10.206 de 10.504)</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-03-acuerdo-eeuu-arancel-97-de-cada-100-sin-cambio.png" length="54557" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-03-acuerdo-eeuu-arancel-97-de-cada-100-sin-cambio.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>

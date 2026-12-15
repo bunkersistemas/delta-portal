@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-15T07:10:53-03:00",
+    "actualizado": "2026-12-15T12:19:29-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-15-construccion-23-por-ciento-abajo-de-2023",
+      "titulo": "La construcción sigue 23% abajo de 2023, aun con el repunte de noviembre",
+      "bajada": "Entre enero y octubre de 2026 la construcción produjo 23,2% menos que en el mismo período de 2023, según el índice oficial del INDEC (ISAC), y apenas 0,8% más que en 2025. Los despachos de cemento y las ventas de materiales de Construya dan el mismo orden: 24% menos. En noviembre las ventas de materiales saltaron 12,4% contra noviembre de 2025, pero siguen 20% abajo de las de noviembre de 2023.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "23,2%",
+      "numero_label": "menos produjo la construcción entre enero y octubre de 2026 que en el mismo período de 2023, según el ISAC del INDEC",
+      "fecha": "2026-12-15",
+      "hora": "12:50",
+      "archivo": "articulos/2026-12-15-construccion-23-por-ciento-abajo-de-2023.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 5 min",
+      "numero_fuente": "INDEC ISAC cuadro 1 (oct-2026): promedio ene-oct 2026 146,7 contra 191,2 en 2023 = -23,2% (recalculo propio; el mismo metodo reproduce el +0,8% contra 2025 que publica el INDEC). Contrastes independientes: AFCP despacho nacional de cemento ene-oct 8.125.078 t contra 10.667.957 t en 2023 (-23,8%); Indice Construya promedio ene-oct 275,9 contra 363,2 (-24,0%). Empleo: INDEC cuadro 5 ene-sep -17,9%; OEDE rama 452 1T26 contra 1T23 -20,0%. Diferencia declarada: contra 2025 ISAC +0,8%, Construya -2,3%. Pinturas del ISAC (+7,2%) contradicen al IPI de pinturas (-17,9%): excluidas."
+    },
     {
       "id": "2026-12-15-ia-uso-trabajo-tareas-fed-st-louis",
       "titulo": "La IA ya entró al trabajo, pero todavía no manda",
