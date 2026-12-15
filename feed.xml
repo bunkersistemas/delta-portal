@@ -11,7 +11,7 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 07:11:00 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:48:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
@@ -19,16 +19,16 @@
       <link>https://coninteres.com/</link>
     </image>
     <item>
-      <title>45% de los trabajadores de EE.UU. usa IA en su trabajo, pero en casi ninguna tarea la usa más de la mitad de quienes la hacen, según la Fed de St. Louis</title>
+      <title>La IA ya entró al trabajo, pero todavía no manda</title>
       <link>https://coninteres.com/articulos/2026-12-15-ia-uso-trabajo-tareas-fed-st-louis.html</link>
       <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-15-ia-uso-trabajo-tareas-fed-st-louis.html</guid>
       <pubDate>Tue, 15 Dec 2026 07:00:00 -0300</pubDate>
       <dc:creator>Redacción Con Interés</dc:creator>
       <category>IA</category>
-      <description>En mayo de 2026, 45% de los trabajadores de Estados Unidos usaba IA en su trabajo, pero en la mayoría de las ocupaciones menos de la mitad y en casi ninguna tarea más de la mitad: un uso amplio pero poco profundo. Cuatro economistas de la Fed de St. Louis, Harvard y Vanderbilt lo midieron preguntándole a unos 5.000 adultos de Estados Unidos por oleada, entre agosto de 2025 y mayo de 2026, qué tareas hacen y en cuáles usan IA. Un estudio alemán también encuentra que lo que se podría automatizar predice poco lo que se usa. En la Argentina, una encuesta de la Universidad Di Tella y Fundar de 2025 midió que 27,5% de los ocupados la usaba o la exploraba en el trabajo: 36,4% de los que tienen título superior y 13,2% de los que no terminaron el secundario, mientras el INDEC cuenta que 25,2% de los ocupados urbanos tiene título superior.</description>
+      <description>El 45% de los trabajadores de EE.UU. la usa, pero en casi ninguna tarea es mayoría, según la Fed de St. Louis.</description>
       <ci:numero>45%</ci:numero>
       <ci:numeroEtiqueta>de los trabajadores de EE.UU. de 18 a 64 años usaba IA generativa en su trabajo en mayo de 2026, según la Fed de St. Louis</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-15-ia-uso-trabajo-tareas-fed-st-louis.png" length="72213" type="image/png"/>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-15-ia-uso-trabajo-tareas-fed-st-louis.png" length="48321" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-15-ia-uso-trabajo-tareas-fed-st-louis.png" medium="image" type="image/png"/>
     </item>
     <item>
