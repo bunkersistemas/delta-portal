@@ -1,11 +1,38 @@
 {
-  "generado": "2026-12-16T07:02",
+  "generado": "2026-12-16T12:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3603757",
+      "fuente": "CNV",
+      "fecha": "2026-12-16T10:43",
+      "entidad": "FIPLASTO S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN FINANCIERA - HECHO RELEVANTE COMPLEMENTARIO EN CONEXION CON LA VENTA DE UN INMUEBLE DE LA SOCIEDAD",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/55EC5C32-D268-4368-8434-CF1965EE698F"
+    },
+    {
+      "id": "cnv-3603754",
+      "fuente": "CNV",
+      "fecha": "2026-12-16T10:38",
+      "entidad": "IRSA INVERSIONES Y REPRESENTACIONES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - IRSA HR RECOMPRA 15-12-26",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/9F8CFA6F-3517-4FFA-90F7-F1B4E91C60BB"
+    },
+    {
+      "id": "cnv-3603712",
+      "fuente": "CNV",
+      "fecha": "2026-12-16T09:32",
+      "entidad": "TELECOM ARGENTINA S.A",
+      "tipo": "hecho",
+      "descripcion": "HECHO RELEVANTE",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/DA535A3E-52AB-4B86-BFA1-92810BAE4331"
+    },
     {
       "id": "cnv-3603650",
       "fuente": "CNV",
@@ -1553,6 +1580,7 @@
     "sec-0000933267-26-000096": "2026-12-14",
     "sec-0000933267-26-000099": "2026-12-15",
     "sec-0000933267-26-000101": "2026-12-15",
+    "sec-0000933267-26-000103": "2026-12-16",
     "sec-0001034957-26-000085": "2026-11-20",
     "sec-0001034957-26-000090": "2026-12-14",
     "sec-0001104659-26-127298": "2026-11-16",
@@ -1610,6 +1638,7 @@
     "sec-0001193125-26-493838": "2026-12-11",
     "sec-0001193125-26-495212": "2026-12-14",
     "sec-0001193125-26-496704": "2026-12-15",
+    "sec-0001193125-26-498434": "2026-12-16",
     "sec-0001292814-26-005396": "2026-11-25",
     "sec-0001292814-26-005442": "2026-12-01",
     "sec-0001292814-26-005454": "2026-12-03",
