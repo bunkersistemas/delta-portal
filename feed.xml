@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 12:09:00 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:07:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>La economía es 3,7% más grande que a fines de 2023, pero se invierte 8,8% menos</title>
+      <link>https://coninteres.com/articulos/2026-12-16-economia-mas-grande-inversion-menor.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-16-economia-mas-grande-inversion-menor.html</guid>
+      <pubDate>Wed, 16 Dec 2026 17:30:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>El INDEC confirmó hoy que el PIB cayó 1,6% en el tercer trimestre, la segunda baja seguida. Pero el consumo privado subió 0,9% frente al trimestre anterior: lo que se hunde es la inversión, que lleva seis trimestres cayendo, tantos como en la racha más larga desde 2004. Contra el cuarto trimestre de 2023, la economía produce 3,7% más y la inversión es 8,8% menor.</description>
+      <ci:numero>−8,8%</ci:numero>
+      <ci:numeroEtiqueta>inversión del tercer trimestre de 2026 frente al cuarto de 2023, sin estacionalidad, mientras el PIB está 3,7% arriba</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-16-economia-mas-grande-inversion-menor.png" length="63833" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-16-economia-mas-grande-inversion-menor.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>Es ley: la pensión por discapacidad se cobra trabajando en blanco, hasta ganar $812.800</title>
       <link>https://coninteres.com/articulos/2026-12-16-pension-discapacidad-trabajo-en-blanco-tope-812800.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>cuánto más que el resto de los precios subieron las cuotas de colegios, universidades e institutos, octubre de 2023 a octubre de 2026 (Gran Buenos Aires)</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-04-educacion-gba-cuotas-mas-caras-desde-2017.png" length="63107" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-04-educacion-gba-cuotas-mas-caras-desde-2017.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>Para pagar Bienes Personales hacen falta más dólares que en cualquier año desde 2007</title>
-      <link>https://coninteres.com/articulos/2026-12-04-bienes-personales-minimo-mas-dolares-desde-2007.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-04-bienes-personales-minimo-mas-dolares-desde-2007.html</guid>
-      <pubDate>Fri, 04 Dec 2026 12:15:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>El piso de Bienes Personales quedó este año más alto en dólares que en cualquier año desde por lo menos 2007. El mínimo por 2026 es $512.200.873,06: subió 33,1%, lo mismo que los precios entre octubre de 2025 y octubre de 2026, mientras el dólar oficial subió 10,8% en el año. Al tipo de cambio del 2 de diciembre, equivale a US$316.645. Quien tenga US$400.000 alcanzados por el impuesto pagará por 2026 menos de la mitad de dólares que por 2025. La plata depositada en bancos argentinos no cuenta: está exenta.</description>
-      <ci:numero>US$316.645</ci:numero>
-      <ci:numeroEtiqueta>patrimonio que se puede tener en 2026 sin pagar Bienes Personales, al dólar oficial del 2 de diciembre</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-04-bienes-personales-minimo-mas-dolares-desde-2007.png" length="59656" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-04-bienes-personales-minimo-mas-dolares-desde-2007.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>

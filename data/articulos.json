@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-16T12:09:03-03:00",
+    "actualizado": "2026-12-16T17:07:04-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-16-economia-mas-grande-inversion-menor",
+      "titulo": "La economía es 3,7% más grande que a fines de 2023, pero se invierte 8,8% menos",
+      "bajada": "El INDEC confirmó hoy que el PIB cayó 1,6% en el tercer trimestre, la segunda baja seguida. Pero el consumo privado subió 0,9% frente al trimestre anterior: lo que se hunde es la inversión, que lleva seis trimestres cayendo, tantos como en la racha más larga desde 2004. Contra el cuarto trimestre de 2023, la economía produce 3,7% más y la inversión es 8,8% menor.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "−8,8%",
+      "numero_label": "inversión del tercer trimestre de 2026 frente al cuarto de 2023, sin estacionalidad, mientras el PIB está 3,7% arriba",
+      "fecha": "2026-12-16",
+      "hora": "17:30",
+      "archivo": "articulos/2026-12-16-economia-mas-grande-inversion-menor.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "INDEC informe de avance 3T-2026 (16/12/2026) y sh_oferta_demanda_desest_12_26.xls: FBCF desest 3T26 124.835 vs 4T23 136.888 = -8,80%; PIB 733.370 vs 707.062 = +3,72%; 3T vs 2T: PIB -1,56% (informe -1,6), FBCF -4,13% (-4,1), consumo privado +0,86% (+0,9). Racha FBCF 6 bajas seguidas (2T25-3T26) = la de 3T13-4T14, 91 trimestres desde 2004. Original: FBCF 131.957 vs 148.830 = -11,3% i.a. Contraste: ICA octubre 2026 cuadro 5, importaciones BK cantidades ene-oct -13,6%, PyA -26,2%; OJF IBIM (via El Ancasti 1/12) 1T -7,7, 2T -9,4, 3T -6,8 i.a. (misma direccion, menor magnitud)."
+    },
     {
       "id": "2026-12-16-pension-discapacidad-trabajo-en-blanco-tope-812800",
       "titulo": "Es ley: la pensión por discapacidad se cobra trabajando en blanco, hasta ganar $812.800",

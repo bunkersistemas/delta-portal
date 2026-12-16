@@ -1,11 +1,20 @@
 {
-  "generado": "2026-12-16T12:02",
+  "generado": "2026-12-16T17:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3603943",
+      "fuente": "CNV",
+      "fecha": "2026-12-16T15:46",
+      "entidad": "NUEVO BANCO DE ENTRE RIOS S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - APROBACIÓN DEL PROYECTO DE COMPROMISO PREVIO DE FUSIÓN A CELEBRARSE CON NUEVO BANCO DE SANTA FE S.A. (\"NBSF\"), BANCO DE SAN JUAN S.A. (\"BSJ\") Y HOLDING DEL LITORAL S.A. (\"HDL\"),",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/761D164F-D16E-4D93-BC9D-6B615A6846AE"
+    },
     {
       "id": "cnv-3603757",
       "fuente": "CNV",
@@ -1615,6 +1624,7 @@
     "sec-0001104659-26-137005": "2026-12-14",
     "sec-0001104659-26-137240": "2026-12-15",
     "sec-0001104659-26-137406": "2026-12-15",
+    "sec-0001104659-26-137710": "2026-12-16",
     "sec-0001114700-26-000085": "2026-11-16",
     "sec-0001114700-26-000087": "2026-11-24",
     "sec-0001114700-26-000091": "2026-12-04",
