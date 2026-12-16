@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 21:18:00 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:09:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>En dos meses, la luz y el gas subieron 22% en Cuyo y bajaron 4% en el Noreste</title>
+      <link>https://coninteres.com/articulos/2026-12-16-luz-gas-dos-meses-cuyo-22-noreste-baja.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-16-luz-gas-dos-meses-cuyo-22-noreste-baja.html</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>Con la nueva Zona Fría, el rubro electricidad, gas y otros combustibles del hogar acumula desde septiembre 21,7% en Cuyo, 20,4% en la Patagonia y 19,2% en la región pampeana, contra 3,7% de inflación nacional. En el Noreste bajó 4,4%.</description>
+      <ci:numero>21,7%</ci:numero>
+      <ci:numeroEtiqueta>suba de la luz, el gas y otros combustibles del hogar en Cuyo entre septiembre y noviembre de 2026</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-16-luz-gas-dos-meses-cuyo-22-noreste-baja.png" length="56568" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-16-luz-gas-dos-meses-cuyo-22-noreste-baja.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>La inflación de noviembre bajó por la comida: sin ella, los precios subieron 2,1%</title>
       <link>https://coninteres.com/articulos/2026-12-15-inflacion-noviembre-sin-comida.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>lo que cuesta un dos ambientes porteño alquilado en dic-2023 con la ley derogada y el coeficiente Casa Propia frente a uno nuevo, octubre de 2026</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-04-alquiler-vieja-ley-casa-propia-doble-que-nuevo.png" length="54845" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-04-alquiler-vieja-ley-casa-propia-doble-que-nuevo.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>Ganancias le devolverá 6 de cada 10 pesos retenidos en 2026 a un sueldo de $3,8 millones</title>
-      <link>https://coninteres.com/articulos/2026-12-03-ganancias-devuelve-6-de-cada-10-pesos.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-03-ganancias-devuelve-6-de-cada-10-pesos.html</guid>
-      <pubDate>Thu, 03 Dec 2026 21:30:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>Lo que Ganancias le retiene en 2026 a un empleado es más que el impuesto que le corresponde. El cierre de diciembre, el mes del aguinaldo, se calcula con las tablas de ARCA acumuladas en el año; la liquidación anual usa otras, con deducciones y tramos 7,8% más altos. Un empleado soltero que cobró $3,8 millones brutos todos los meses tendrá retenidos $491.745 en 2026, pero su impuesto final será $192.578. La diferencia, $299.167, vuelve con el primer sueldo que se pague después de la liquidación anual, que vence en abril.</description>
-      <ci:numero>61%</ci:numero>
-      <ci:numeroEtiqueta>parte de lo retenido de Ganancias en 2026 que vuelve en la liquidación anual a un soltero con $3,8 millones brutos por mes</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-03-ganancias-devuelve-6-de-cada-10-pesos.png" length="60847" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-03-ganancias-devuelve-6-de-cada-10-pesos.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>

@@ -1,14 +1,14 @@
 {
  "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
- "fecha": "2026-12-15",
- "pregunta": "La construcción produce 23% menos que en 2023 (el índice pasó de 191,2 a 146,7). Para volver al nivel de 2023, ¿cuánto tiene que crecer desde hoy?",
+ "fecha": "2026-12-16",
+ "pregunta": "En Cuyo la luz y el gas subieron 9,9% en octubre y 10,7% en noviembre. ¿Cuánto subieron en los dos meses juntos?",
  "opciones": [
-  "23%, el mismo porcentaje que cayó.",
-  "Cerca de 30%, porque el 23% perdido se mide sobre una base más chica.",
-  "Cerca de 45%, que es la diferencia en puntos del índice."
+  "20,6%, la suma de los dos porcentajes.",
+  "Cerca de 21,7%, porque la segunda suba se aplica sobre un precio que ya subió.",
+  "10,3%, el promedio de los dos meses."
  ],
  "correcta": 1,
- "explicacion": "Una caída de 23% no se revierte con una suba de 23%: la suba se calcula sobre un nivel más bajo. Para pasar de 146,7 a 191,2 hay que crecer 191,2 / 146,7 − 1 = 30,3%. Los 45 puntos de diferencia del índice son una resta, no un porcentaje.",
- "nota": "articulos/2026-12-15-construccion-23-por-ciento-abajo-de-2023.html",
+ "explicacion": "Los aumentos mensuales no se suman: se componen. 1,099 × 1,107 = 1,2166, o sea 21,7%. Sumar da 20,6% y se queda corto, porque el 10,7% de noviembre se calcula sobre un precio que en octubre ya había subido. El promedio (10,3%) es lo que subió por mes, no en los dos meses.",
+ "nota": "articulos/2026-12-16-luz-gas-dos-meses-cuyo-22-noreste-baja.html",
  "leccion": ""
 }

@@ -11489,6 +11489,22 @@
       "archivo": "cola/2026-12-15-inflacion-noviembre-sin-comida.html",
       "tema": "IPC de noviembre 2026 (1,5%, dato del dia en todas las portadas) leido sin alimentos: el resto de la canasta subio 2,1% (estimado); servicios 2,8% vs bienes 0,8%",
       "angulo": "Cuenta propia: indices nacionales de las 11 divisiones sin alimentos con ponderadores ENGHo 2004/05 (metodo reproduce el IPC oficial mensual dic-25 a nov-26 con diferencia maxima 0,05 pp). La comida puso 0,02 de los 1,5 puntos; sin ella 2,1%, igual que el promedio jun-oct (2,0). Contraste IPCBA (alimentos 0,1, resto 1,8, regulados 2,9). Distinto de la nota de hoy de la canasta (papa) y de la del 14/11 (Milei vs Fernandez 35 meses). Retomable con el IPC de diciembre (enero 2027)."
+    },
+    {
+      "fecha": "2026-12-16",
+      "estado": "en_cola",
+      "id": "2026-12-16-luz-gas-dos-meses-cuyo-22-noreste-baja",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-16-luz-gas-dos-meses-cuyo-22-noreste-baja.html",
+      "tema": "luz y gas por region, septiembre a noviembre de 2026, con la nueva Zona Fria (modo reserva: dato oficial del IPC de noviembre que toca lo que paga el lector) / INDEC IPC 04.5 acumulado dos meses Cuyo +21,7, Patagonia +20,4, Pampeana +19,2, GBA +9,3, Noroeste +4,6, Noreste -4,4 contra nivel general nacional +3,7",
+      "angulo": "NUEVO frente a la nota del 12/11 (solo octubre): el acumulado de dos meses recalculado desde la serie, noviembre del Noreste como nueva minima mensual (-2,3), Cuyo y GBA aceleran en noviembre, Noreste primero en 12 meses (81,3%). Contraste ENReGE: factura R1 de 50 m3 del hogar de la ampliacion sin SEF, dif 70% a plena +43% a +58% (sep a nov). Enlaza a 2026-11-12-zona-fria-inflacion-octubre-luz-gas-regiones. Retomable con el IPC de diciembre y las tarifas de diciembre del ENReGE."
+    },
+    {
+      "fecha": "2026-12-16",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redaccion del 16/12/2026 07:01 (MODO RESERVA, corrida 2 del turno). No se barrieron portadas. agenda.py: hoy INDEC avance del nivel de actividad 3T, UCII octubre e indice de salarios octubre a las 16:00 (aun sin publicar); HOY NO HAY NOTA DE EMPRESAS.",
+      "angulo": "EMPRESAS (cupo con ventaja, descartadas con razon): Pampa Energia HR 15/12 compra a AES de Central Termica Guillermo Brown y participaciones en TSM y TMB (leido: la carta no trae precio ni porcentajes finales y esta sujeta a condiciones precedentes; no cambia nada para el lector comun); AES Argentina HR 14/12 requerimiento por noticia de venta (misma operacion); recompras de Macro, BYMA, IRSA y Loma Negra (rutina, cubiertas 22/11); dividendos de Caja de Valores (rutina); IMPSA canje de ON (sin efecto para el lector); Hijos de Salvador Munoz y Rosenbusch (balances de empresas chicas, Rosenbusch ya cubierta). Elegida: luz y gas por region (IPC noviembre). Indice de salarios y EMAE: salen despues de esta corrida o el 21/12, retomables con el documento publicado."
     }
   ]
 }

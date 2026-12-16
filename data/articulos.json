@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-15T21:18:26-03:00",
+    "actualizado": "2026-12-16T07:09:05-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-16-luz-gas-dos-meses-cuyo-22-noreste-baja",
+      "titulo": "En dos meses, la luz y el gas subieron 22% en Cuyo y bajaron 4% en el Noreste",
+      "bajada": "Con la nueva Zona Fría, el rubro electricidad, gas y otros combustibles del hogar acumula desde septiembre 21,7% en Cuyo, 20,4% en la Patagonia y 19,2% en la región pampeana, contra 3,7% de inflación nacional. En el Noreste bajó 4,4%.",
+      "titulo_busqueda": "Luz y gas: cuánto subieron en cada región desde la nueva Zona Fría",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "21,7%",
+      "numero_label": "suba de la luz, el gas y otros combustibles del hogar en Cuyo entre septiembre y noviembre de 2026",
+      "fecha": "2026-12-16",
+      "hora": "09:00",
+      "archivo": "articulos/2026-12-16-luz-gas-dos-meses-cuyo-22-noreste-baja.html",
+      "verificacion": "verificada",
+      "fuentes": 9,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "INDEC serie_ipc_aperturas.csv (bajada 16/12/2026), codigo 04.5 Cuyo: sep-26 23.301,87; oct 25.613,2127; nov 28.357,0938 = +21,69% (oct +9,92 y nov +10,71, publicados 9,9 y 10,7 en cuadro 21 del informe ipc_12_26B18011914A.pdf). Patagonia 27.952,9748 -> 33.663,3389 (+20,43); Pampeana 17.698,4558 -> 21.087,8785 (+19,15); GBA +9,31; Noroeste +4,55; Noreste 29.728,0801 -> 28.406,7758 (-4,44). Mensuales nov publicados 4,7 7,5 -2,3 1,7 10,7 8,4 (GBA, Pamp, NEA, NOA, Cuyo, Pat) reproducidos; 12 meses 60,8 70,1 81,3 53,6 68,6 61,5. Nivel general nacional 12.514,1508 -> 12.980,678 (+3,73). Mismos meses 2025: Cuyo +13,23, Pat +13,47, Pamp +7,74, GBA +5,90, NOA +5,64, NEA +2,63. Superlativos: NEA nov -2,3 y oct -2,2 minimos mensuales de la serie (previo -1,4 dic-18); 2 meses Cuyo y Pampeana maximos desde ventana terminada jul-24, Patagonia desde feb-26. Contraste ENReGE tarifas-gn-20260901/20261001/20261101.xlsx, R1 50 m3 cargo fijo + 50 x variable: BA Camuzzi Pampeana 13.748,32 (dif 70%) -> 21.663,09 plena (+57,6); Cordoba 14.884,79 -> 23.563,97 (+58,3); Mendoza 15.467,29 -> 22.147,12 (+43,2); Neuquen dif 50% 9.238,91 -> 12.757,41 (+38,1); Chaco +6,1; Corrientes -3,9."
+    },
     {
       "id": "2026-12-15-inflacion-noviembre-sin-comida",
       "titulo": "La inflación de noviembre bajó por la comida: sin ella, los precios subieron 2,1%",
