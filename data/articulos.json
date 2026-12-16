@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-16T07:09:05-03:00",
+    "actualizado": "2026-12-16T12:09:03-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-16-pension-discapacidad-trabajo-en-blanco-tope-812800",
+      "titulo": "Es ley: la pensión por discapacidad se cobra trabajando en blanco, hasta ganar $812.800",
+      "bajada": "La Ley 27.829, publicada hoy, mantiene la compatibilidad entre la pensión y un empleo formal o el monotributo, pero con un corte seco en el tope: dos salarios mínimos, $812.800 en diciembre. Quien lo supera pierde la pensión de $317.658 por mes; para quedar igual que en el tope tendría que ganar 39% más.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "$317.658",
+      "numero_label": "pensión por discapacidad de diciembre de 2026 (70% de la mínima): lo que se pierde por mes si el ingreso pasa de dos salarios mínimos, $812.800",
+      "fecha": "2026-12-16",
+      "hora": "12:40",
+      "archivo": "articulos/2026-12-16-pension-discapacidad-trabajo-en-blanco-tope-812800.html",
+      "verificacion": "verificada",
+      "fuentes": 7,
+      "lectura": "30 seg → 5 min",
+      "numero_fuente": "Ley 27.829 (BO 16/12/2026) art. 6: 70% del haber minimo; art. 9: compatible con empleo formal/monotributo hasta 2 SMVM, suspension automatica si superan. ANSES Res 327/2026 (BO 01/12): minimo dic-26 453.796,70 -> 317.657,69; PUAM 363.037,36 = 80% (control). Consejo del Salario Res 4/2026 (BO 02/09): SMVM dic-26 406.400 -> tope 812.800; total en el tope 1.130.457,69; gana 850.000 -> -280.457,69; 317.657,69/812.800 = 39,08%. Oct-26: 435.748,51 x 70% = 305.024 (nota 27/09). Contraste prensa: blogdelcontador (453.796,70), Canal26 (406.400); no independientes."
+    },
     {
       "id": "2026-12-16-luz-gas-dos-meses-cuyo-22-noreste-baja",
       "titulo": "En dos meses, la luz y el gas subieron 22% en Cuyo y bajaron 4% en el Noreste",
