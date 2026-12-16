@@ -1,11 +1,119 @@
 {
-  "generado": "2026-12-15T12:02",
+  "generado": "2026-12-15T21:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3603650",
+      "fuente": "CNV",
+      "fecha": "2026-12-15T18:35",
+      "entidad": "BANCO MACRO SA",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/ED934C84-ED6A-449D-9D4E-A039D456D9B4"
+    },
+    {
+      "id": "cnv-3603643",
+      "fuente": "CNV",
+      "fecha": "2026-12-15T18:31",
+      "entidad": "PAMPA ENERGÍA S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN COMERCIAL - HECHO RELEVANTE - ADQUISICIÓN PARTICIPACIONES SOCIETARIAS",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/B75B4366-8005-4110-A110-C4AEBE6241D8"
+    },
+    {
+      "id": "cnv-3603641",
+      "fuente": "CNV",
+      "fecha": "2026-12-15T18:23",
+      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/75FBA5EB-A1BB-4714-B191-0D1318940150"
+    },
+    {
+      "id": "cnv-3603576",
+      "fuente": "CNV",
+      "fecha": "2026-12-15T17:19",
+      "entidad": "BANCO COMAFI S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO ACWI-CAT-EFA-ESGU-EWJ-FXI-IBB-IEG-IEMG-IEUR-IJH-ILF-ILIT-IVE-IVV-IVW-NUE-ORCL-T",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/8141FF14-D770-4E9B-9D20-B1825431190F"
+    },
+    {
+      "id": "cnv-3603154",
+      "fuente": "CNV",
+      "fecha": "2026-12-15T16:43",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8707",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/D3F0CAD4-5AFD-43FB-88F2-BDD2837F22E9"
+    },
+    {
+      "id": "cnv-3603152",
+      "fuente": "CNV",
+      "fecha": "2026-12-15T16:43",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8723",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/0F53EABD-B1EA-47D8-AF89-F3E08538C1F2"
+    },
+    {
+      "id": "cnv-3603150",
+      "fuente": "CNV",
+      "fecha": "2026-12-15T16:43",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8551",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/87495117-A607-4D89-8D05-A6A476E9242D"
+    },
+    {
+      "id": "cnv-3603468",
+      "fuente": "CNV",
+      "fecha": "2026-12-15T15:57",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8707",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/4EB13049-950E-48C1-BB5C-CA69D12CD0F4"
+    },
+    {
+      "id": "cnv-3603466",
+      "fuente": "CNV",
+      "fecha": "2026-12-15T15:57",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8723",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/6745E33D-FA62-4526-880D-05E8FE41861D"
+    },
+    {
+      "id": "cnv-3603465",
+      "fuente": "CNV",
+      "fecha": "2026-12-15T15:57",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8551",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/4C6782AA-FA51-4A5C-A3F2-D808CBA226C6"
+    },
+    {
+      "id": "cnv-3603463",
+      "fuente": "CNV",
+      "fecha": "2026-12-15T15:56",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8724",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/98BB8D54-1324-4DC8-A7B8-56FA5B095D20"
+    },
+    {
+      "id": "cnv-3603462",
+      "fuente": "CNV",
+      "fecha": "2026-12-15T15:56",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8552",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/408CCB7D-ABAF-484C-8D5A-D02248F843F8"
+    },
     {
       "id": "cnv-3603167",
       "fuente": "CNV",
@@ -1477,6 +1585,8 @@
     "sec-0001104659-26-136281": "2026-12-10",
     "sec-0001104659-26-136805": "2026-12-14",
     "sec-0001104659-26-137005": "2026-12-14",
+    "sec-0001104659-26-137240": "2026-12-15",
+    "sec-0001104659-26-137406": "2026-12-15",
     "sec-0001114700-26-000085": "2026-11-16",
     "sec-0001114700-26-000087": "2026-11-24",
     "sec-0001114700-26-000091": "2026-12-04",
@@ -1504,6 +1614,7 @@
     "sec-0001292814-26-005442": "2026-12-01",
     "sec-0001292814-26-005454": "2026-12-03",
     "sec-0001292814-26-005482": "2026-12-10",
+    "sec-0001292814-26-005556": "2026-12-15",
     "sec-0001517399-26-000036": "2026-11-30",
     "sec-0001554855-26-002449": "2026-11-30",
     "sec-0001711375-26-000063": "2026-11-17",

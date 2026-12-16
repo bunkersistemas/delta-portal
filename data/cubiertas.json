@@ -11480,6 +11480,15 @@
       "archivo": "cola/2026-12-15-canasta-indigencia-baja-papa.html",
       "tema": "canasta basica alimentaria nov-2026 (-0,5%, mayor baja de la serie) y efecto de la papa (dato del dia: INDEC canastas e IPC del 15/12; toca lo que paga el lector)",
       "angulo": "Cuenta propia: 6,51 kg de papa por adulto equivalente (informe INDEC cuadro 3) x precio GBA = -1,2 pp de la CBA en noviembre; sin papa +0,7% (estimado, metodo validado contra 11 meses de 2026). Papa explica 4,8 de los 33,8 pp interanuales. Contraste IDECBA y IPC GBA verduras. Distinto de las notas del 14/10 (papa +167%) y 02/12 (canasta vs sueldo)."
+    },
+    {
+      "fecha": "2026-12-15",
+      "estado": "en_cola",
+      "id": "2026-12-15-inflacion-noviembre-sin-comida",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-15-inflacion-noviembre-sin-comida.html",
+      "tema": "IPC de noviembre 2026 (1,5%, dato del dia en todas las portadas) leido sin alimentos: el resto de la canasta subio 2,1% (estimado); servicios 2,8% vs bienes 0,8%",
+      "angulo": "Cuenta propia: indices nacionales de las 11 divisiones sin alimentos con ponderadores ENGHo 2004/05 (metodo reproduce el IPC oficial mensual dic-25 a nov-26 con diferencia maxima 0,05 pp). La comida puso 0,02 de los 1,5 puntos; sin ella 2,1%, igual que el promedio jun-oct (2,0). Contraste IPCBA (alimentos 0,1, resto 1,8, regulados 2,9). Distinto de la nota de hoy de la canasta (papa) y de la del 14/11 (Milei vs Fernandez 35 meses). Retomable con el IPC de diciembre (enero 2027)."
     }
   ]
 }

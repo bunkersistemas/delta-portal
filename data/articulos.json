@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-15T17:09:23-03:00",
+    "actualizado": "2026-12-15T21:18:26-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-15-inflacion-noviembre-sin-comida",
+      "titulo": "La inflación de noviembre bajó por la comida: sin ella, los precios subieron 2,1%",
+      "bajada": "El IPC de noviembre fue 1,5%, el más bajo desde mayo de 2025. Pero la comida subió apenas 0,1% (la papa y las verduras bajaron) y explica casi toda la baja: el resto de la canasta subió 2,1% (estimado), igual que el promedio de junio a octubre. Los servicios subieron 2,8% en el mes y 42,1% en un año; los bienes, 0,8% y 26,8%.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "2,1%",
+      "numero_label": "inflación de noviembre de 2026 sin alimentos, estimada con los índices del INDEC (con alimentos: 1,5%)",
+      "fecha": "2026-12-15",
+      "hora": "21:00",
+      "archivo": "articulos/2026-12-15-inflacion-noviembre-sin-comida.html",
+      "verificacion": "verificada",
+      "fuentes": 4,
+      "lectura": "30 seg → 5 min",
+      "numero_fuente": "IPC nov-26 nacional 1,5% mensual / 28,3% acum / 31,9% i.a.; alimentos 0,1% (INDEC informe ipc_12_26B18011914A cuadros 1-6; serie_ipc_divisiones.csv recalculada: 12980,678/12785,932; 13658,328/13647,832). Sin alimentos 2,10% = indices nacionales de las 11 divisiones x ponderadores nacionales ENGHo 2004/05 (data/ipc-divisiones.json); el mismo metodo con las 12 reproduce el IPC oficial mensual dic-25 a nov-26 con diferencia maxima 0,05 pp (nov 1,52 vs 1,5; oct 2,19 vs 2,2). Promedio jun-oct sin alimentos 2,02 vs oficial 1,96. Incidencia alimentos nov 0,02 pp; vivienda 0,38. Contraste IPCBA nov-26: general 1,6, alimentos 0,1, regulados 2,9, resto 1,8 (Perfil / iProfesional 10/12/2026). Superlativo: 1,5% = may-25 (1,5), jun-25 1,6, sin meses menores desde entonces (serie_ipc_divisiones.csv)."
+    },
     {
       "id": "2026-12-15-canasta-indigencia-baja-papa",
       "titulo": "La canasta de la indigencia bajó 0,5% en noviembre; sin la papa, habría subido 0,7%",
