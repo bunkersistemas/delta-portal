@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T21:00",
+  "generado": "2026-12-17T07:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
@@ -1511,106 +1511,6 @@
       "tipo": "hecho",
       "descripcion": "HECHO RELEVANTE",
       "url": "https://aif2.cnv.gov.ar/Presentations/publicview/BB3C5C45-37E8-4D60-8D7F-E4CFE3ED32AB"
-    },
-    {
-      "id": "cnv-3593762",
-      "fuente": "CNV",
-      "fecha": "2026-11-16T19:46",
-      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - NOTA CNV - BYMA - HECHO RELEVANTE - ACTIVIDAD DE LIQUIDACION 11-11-26",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/CDFF73AD-B62D-4912-9FB0-AAB577A44722"
-    },
-    {
-      "id": "cnv-3593746",
-      "fuente": "CNV",
-      "fecha": "2026-11-16T18:33",
-      "entidad": "BANCO MACRO SA",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICIÓN DE ACCIONES PROPIAS EN LOS TÉRMINOS DEL ARTÍCULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE LA CNV",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/1470ADB8-8263-4478-9496-F9368C2C01F0"
-    },
-    {
-      "id": "cnv-3593727",
-      "fuente": "CNV",
-      "fecha": "2026-11-16T18:22",
-      "entidad": "GRUPO SUPERVIELLE S.A",
-      "tipo": "hecho",
-      "descripcion": "HECHO RELEVANTE",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/3BC32409-0018-4B15-83DB-B519C9308E87"
-    },
-    {
-      "id": "cnv-3593738",
-      "fuente": "CNV",
-      "fecha": "2026-11-16T18:08",
-      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/7A5783E4-AEC9-4BA6-95B5-0AE9C54BE6AE"
-    },
-    {
-      "id": "cnv-3593734",
-      "fuente": "CNV",
-      "fecha": "2026-11-16T18:05",
-      "entidad": "INVAP S.A.U",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - HECHO RELEVANTE INVAP SAU 16-11-2026 EMISIÓN ON",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/B5DA2051-FF0C-4F1F-818C-AF26EAD349CB"
-    },
-    {
-      "id": "cnv-3593718",
-      "fuente": "CNV",
-      "fecha": "2026-11-16T17:44",
-      "entidad": "A3 MERCADOS S.A",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - 16.11.2026 - INFORME DIARIO PROGRAMA RECOMPRA DE ACCIONES PROPIAS",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/FF06521D-178E-422F-8E97-F9F24FD4273D"
-    },
-    {
-      "id": "cnv-3593678",
-      "fuente": "CNV",
-      "fecha": "2026-11-16T17:10",
-      "entidad": "GRUPO FINANCIERO GALICIA S.A",
-      "tipo": "judicial",
-      "descripcion": "INFORMACIÓN JUDICIAL - GRUPO FINANCIERO FINANCIERO S.A. - HR BGBA DEMANDA COLECTIVA",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/6E3B0FF8-E5D1-4D5F-A6A8-F41AB289DC77"
-    },
-    {
-      "id": "cnv-3593478",
-      "fuente": "CNV",
-      "fecha": "2026-11-16T13:20",
-      "entidad": "LOS GROBO AGROPECUARIA S.A",
-      "tipo": "hecho",
-      "descripcion": "HECHOS O SITUACIONES QUE AFECTEN LA ACTIVIDAD DE LA ENTIDAD - ACUERDO MARCO DE COOPERACIÓN COMERCIAL 2027 Y 2028 CON AMAGGI ARGENTINA S.A.",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/78772FF5-806C-4EDE-A3C0-CE62AD0C538A"
-    },
-    {
-      "id": "cnv-3593282",
-      "fuente": "CNV",
-      "fecha": "2026-11-16T10:09",
-      "entidad": "NEWSAN S.A",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - HECHO RELEVANTE POR ADQUISICIÓN DE VEH ARGENTINA S.A. Y VEH MFG ARGENTINA S.A.",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/20BB228E-4D8B-4A38-B68D-19573D4576E8"
-    },
-    {
-      "id": "cnv-3593248",
-      "fuente": "CNV",
-      "fecha": "2026-11-16T09:14",
-      "entidad": "PAPEL PRENSA S.A",
-      "tipo": "balance",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - ANXO II - ESTADOS FINANCIEROS CONDENSADOS AL 30-09-2026",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/DCA5A9EB-97AA-4CE0-A80E-6749A261E112"
-    },
-    {
-      "id": "sec-0001104659-26-127265",
-      "fuente": "SEC",
-      "fecha": "2026-11-16",
-      "entidad": "Telecom Argentina",
-      "ticker": "TEO",
-      "tipo": "balance",
-      "descripcion": "6-K Unaudited condensed consolidated financial statements as of September 30, 2026 2. Operating and financial review and prospects as of September 30, 2026 TELECOM ARGENTINA S.A. Una",
-      "url": "https://www.sec.gov/Archives/edgar/data/932470/000110465926127265/tm2629648d2_6k.htm"
     }
   ],
   "anuncios": [],
@@ -1628,9 +1528,6 @@
     "sec-0000933267-26-000103": "2026-12-16",
     "sec-0001034957-26-000085": "2026-11-20",
     "sec-0001034957-26-000090": "2026-12-14",
-    "sec-0001104659-26-127298": "2026-11-16",
-    "sec-0001104659-26-127621": "2026-11-16",
-    "sec-0001104659-26-128487": "2026-11-16",
     "sec-0001104659-26-129015": "2026-11-17",
     "sec-0001104659-26-129103": "2026-11-17",
     "sec-0001104659-26-129109": "2026-11-17",
@@ -1662,10 +1559,8 @@
     "sec-0001104659-26-137406": "2026-12-15",
     "sec-0001104659-26-137710": "2026-12-16",
     "sec-0001104659-26-137935": "2026-12-16",
-    "sec-0001114700-26-000085": "2026-11-16",
     "sec-0001114700-26-000087": "2026-11-24",
     "sec-0001114700-26-000091": "2026-12-04",
-    "sec-0001193125-26-461971": "2026-11-16",
     "sec-0001193125-26-466167": "2026-11-18",
     "sec-0001193125-26-467770": "2026-11-19",
     "sec-0001193125-26-469270": "2026-11-20",

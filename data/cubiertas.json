@@ -11546,6 +11546,12 @@
       "id": "",
       "tema": "descartes de la corrida de redaccion del 16/12/2026 21:00 (portadas no barridas en esta corrida: se priorizo el dato del dia del INDEC publicado 16:00)",
       "angulo": "UCII octubre (cubierta 15/10 y 19/07, sin documento de octubre leido); EMPRESAS cupo con ventaja, descartadas con razon: Pampa-AES (HR sin precio, ya descartada 12:00), Nuevo Banco de Entre Rios fusion (sin efecto para el lector, sin documento leido), recompras Macro/BYMA/IRSA/Transener (rutina, cubiertas 22/11), dividendos Caja de Valores (rutina), IMPSA canje (sin efecto), Fiplasto/Telecom HR (cubiertas 07/11 y 14/10 sin dato nuevo). Elegida: salarios octubre."
+    },
+    {
+      "fecha": "2026-12-17",
+      "estado": "descartada",
+      "tema": "descartes de la corrida de redaccion del 17/12/2026 07:00 (SIN_TEMA). Portadas: infobae, ambito y La Nacion con WebFetch (Clarin no accesible). agenda.py: SIPM, canasta de crianza e ICC salen hoy 16:00 (no publicados a las 07:00); HOY NO HAY NOTA DE EMPRESAS, build_empresas 0 hechos nuevos utiles.",
+      "angulo": "PROBADAS Y FRENADAS: (1) empleo asalariado privado SIPA septiembre (informe trabajoregistrado_2609: 6,068 M, -2,1% i.a., -131,2 mil; industria -53,3 mil y comercio -43,6 mil): tema cubierto 5+ veces (13/11 RIFL abril-agosto, 03/10 industria, 13/10, 23/09); la actualizacion de un mes no cambia la tesis; retomable con el dato de octubre si trae quiebre. (2) UCII octubre INDEC (59,3% vs 60,9%; cinco bloques bajo 50%): cubierta 19/07, 23/07 y 15/10, sin cruce nuevo. (3) costo/ahorro de suspender las PASO: politica, sin documento oficial unico (150-200 M de dolares segun el Gobierno vs estudio posterior), no pasa filtro 2b. (4) plazo fijo tras 'eliminacion de la tasa minima obligatoria' (ambito 17/12): no se hallo la norma de diciembre de 2026 (la tasa minima se elimino en 2024, Com. A 7978), sin documento primario. (5) FMI crecimiento 3% 2027 / riesgo pais / swap con EEUU / Bessent: sin cuenta propia para el bolsillo en esta corrida; retomable leyendo el staff report. Recesion tecnica 3T ya cubierta el 16/12."
     }
   ]
 }
