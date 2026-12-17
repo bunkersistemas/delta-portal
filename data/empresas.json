@@ -1,11 +1,20 @@
 {
-  "generado": "2026-12-17T07:03",
+  "generado": "2026-12-17T12:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3604301",
+      "fuente": "CNV",
+      "fecha": "2026-12-17T10:25",
+      "entidad": "IRSA INVERSIONES Y REPRESENTACIONES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - IRSA HR RECOMPRA 16-12-26",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/67936F9D-A30A-4397-8641-AD0FF0203D82"
+    },
     {
       "id": "cnv-3604178",
       "fuente": "CNV",
@@ -1526,6 +1535,7 @@
     "sec-0000933267-26-000099": "2026-12-15",
     "sec-0000933267-26-000101": "2026-12-15",
     "sec-0000933267-26-000103": "2026-12-16",
+    "sec-0000933267-26-000105": "2026-12-17",
     "sec-0001034957-26-000085": "2026-11-20",
     "sec-0001034957-26-000090": "2026-12-14",
     "sec-0001104659-26-129015": "2026-11-17",
@@ -1581,6 +1591,7 @@
     "sec-0001193125-26-495212": "2026-12-14",
     "sec-0001193125-26-496704": "2026-12-15",
     "sec-0001193125-26-498434": "2026-12-16",
+    "sec-0001193125-26-500282": "2026-12-17",
     "sec-0001292814-26-005396": "2026-11-25",
     "sec-0001292814-26-005442": "2026-12-01",
     "sec-0001292814-26-005454": "2026-12-03",
