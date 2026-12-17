@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-16T17:07:04-03:00",
+    "actualizado": "2026-12-16T21:17:40-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-16-salarios-empatan-inflacion-sueldo-blanco-pierde",
+      "titulo": "Los salarios empataron con la inflación, pero el sueldo privado en blanco perdió 1,5%",
+      "bajada": "El índice de salarios del INDEC empató con los precios entre octubre de 2025 y octubre de 2026: ambos subieron 33,1%. Pero el empate lo sostiene el sueldo en negro (+39,6%, medido con cinco meses de rezago). El sueldo privado registrado subió 31,2% y compra 1,5% menos que hace un año, menos de la mitad de la pérdida que tenía en julio (3,1%).",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "−1,5%",
+      "numero_label": "poder de compra del sueldo privado registrado en un año, de octubre de 2025 a octubre de 2026, mientras el índice total empata con la inflación",
+      "fecha": "2026-12-16",
+      "hora": "21:00",
+      "archivo": "articulos/2026-12-16-salarios-empatan-inflacion-sueldo-blanco-pierde.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 7 min",
+      "numero_fuente": "INDEC indice_salarios.csv: privado registrado oct-25 8.061,11 -> oct-26 10.574,77 (+31,18%, igual a variacion_indice_salarios.csv); IPC nacional serie_ipc_divisiones.csv 9.603,86 -> 12.785,93 (+33,1%); real 1,3118/1,3313 = -1,47%. Total indice +33,1 vs IPC 33,1; total registrado real -1,40; publico -1,27; no registrado +4,85 (rezago 5 meses, ponderador 19,93%, informe salarios jul-26). Contraste RIPTE oct-25 1.593.047,33 -> oct-26 2.075.243,68 (+30,27%, real -2,15%). Jul-26 i.a. real -3,10; feb-26 -4,11; 2026 dic-oct -0,83; vs nov-23 -2,37; vs ene-25 -3,03. IPC nov m/m 1,52 (serie)."
+    },
     {
       "id": "2026-12-16-economia-mas-grande-inversion-menor",
       "titulo": "La economía es 3,7% más grande que a fines de 2023, pero se invierte 8,8% menos",
