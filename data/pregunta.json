@@ -1,14 +1,14 @@
 {
  "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
- "fecha": "2026-12-16",
- "pregunta": "En Cuyo la luz y el gas subieron 9,9% en octubre y 10,7% en noviembre. ¿Cuánto subieron en los dos meses juntos?",
+ "fecha": "2026-12-17",
+ "pregunta": "Contra fines de 2023, la economía produce 3,7% más y la inversión es 8,8% menor. ¿Qué pasó con el peso de la inversión dentro de la economía?",
  "opciones": [
-  "20,6%, la suma de los dos porcentajes.",
-  "Cerca de 21,7%, porque la segunda suba se aplica sobre un precio que ya subió.",
-  "10,3%, el promedio de los dos meses."
+  "Bajó cerca de 12%: la inversión creció menos que el resto, así que ocupa una porción más chica.",
+  "Bajó 5,1%, la resta entre 8,8% y 3,7%.",
+  "No cambió, porque las dos cifras se compensan."
  ],
- "correcta": 1,
- "explicacion": "Los aumentos mensuales no se suman: se componen. 1,099 × 1,107 = 1,2166, o sea 21,7%. Sumar da 20,6% y se queda corto, porque el 10,7% de noviembre se calcula sobre un precio que en octubre ya había subido. El promedio (10,3%) es lo que subió por mes, no en los dos meses.",
- "nota": "articulos/2026-12-16-luz-gas-dos-meses-cuyo-22-noreste-baja.html",
+ "correcta": 0,
+ "explicacion": "Para saber qué porción ocupa algo dentro del total hay que dividir, no restar. La inversión quedó en 0,912 de lo que era y la economía en 1,037: 0,912 ÷ 1,037 = 0,879, o sea que pesa cerca de 12% menos que a fines de 2023. Restar los porcentajes (5,1%) mezcla dos bases distintas. Y las cifras no se compensan: una cayó y la otra subió, y por eso la inversión pesa menos.",
+ "nota": "articulos/2026-12-16-economia-mas-grande-inversion-menor.html",
  "leccion": ""
 }

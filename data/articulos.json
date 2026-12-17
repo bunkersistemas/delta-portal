@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-16T21:17:40-03:00",
+    "actualizado": "2026-12-17T07:12:02-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-17-mas-de-45-horas-por-semana-cobran-menos-por-mes",
+      "titulo": "Los que trabajan más de 45 horas por semana cobran menos por mes que los de 35 a 45",
+      "bajada": "Trabajar más de 45 horas por semana no se traduce en más ingreso mensual. En el segundo trimestre de 2026, los ocupados que lo hicieron en su ocupación principal (55,8 en promedio) cobraron $1.289.362 por mes, 8,2% menos que los que trabajaron entre 35 y 45 horas (40,1), que cobraron $1.404.360. Por hora, la diferencia es de 32,3%: $5.484 contra $8.096. La Encuesta Anual de Hogares de la Ciudad de Buenos Aires, otra encuesta de otro organismo, muestra lo mismo: 35,0% menos por hora.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "32,3%",
+      "numero_label": "menos por hora cobran, en promedio, los ocupados que trabajan más de 45 horas semanales que los de 35 a 45 (31 aglomerados, 2T 2026)",
+      "fecha": "2026-12-17",
+      "hora": "07:30",
+      "archivo": "articulos/2026-12-17-mas-de-45-horas-por-semana-cobran-menos-por-mes.html",
+      "verificacion": "verificada",
+      "fuentes": 4,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "INDEC, informe mercado de trabajo EPH 2T-2026 (17/9/2026) cuadro 1.5: sobreocupados 27,6%; recalculo microdatos EPH (INTENSI=3, PONDERA) 27,575%. Cuenta propia con microdatos EPH 2T-2026 (ESTADO=1, P21>0, PP3E_TOT 1-167, PONDIIO; 15.690 casos): >45 h (4.112 casos, 3,10 M) 55,8 h, $1.289.362/mes, $5.484/h; 35-45 h (4.829 casos, 4,33 M) 40,1 h, $1.404.360/mes, $8.096/h; brecha hora media -32,3% (IC90 -36,0 a -28,4, 200 remuestreos CODUSU), mediana -28,8%; mensual media -8,2% (IC90 -13,2 a -3,1), mediana -15,3%. Por grupo (hora/mes): asalariados con descuento -28,5/-5,2; sin descuento -32,0/-6,1; cuenta propia -35,7/-9,4. Estabilidad: 2T-25 -32,9, 1T-26 -35,1. Contraste independiente: EAH 2025 CABA (IDECBA, base usuarios ampliada, ioph_neto_2, sem_hs todas las ocupaciones, fexp; 4.974 casos): hora -35,0 media / -36,1 mediana, mes -11,9, horas +39,0%; sin otra ocupacion -36,3/-14,6."
+    },
     {
       "id": "2026-12-16-salarios-empatan-inflacion-sueldo-blanco-pierde",
       "titulo": "Los salarios empataron con la inflación, pero el sueldo privado en blanco perdió 1,5%",

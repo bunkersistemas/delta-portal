@@ -11552,6 +11552,21 @@
       "estado": "descartada",
       "tema": "descartes de la corrida de redaccion del 17/12/2026 07:00 (SIN_TEMA). Portadas: infobae, ambito y La Nacion con WebFetch (Clarin no accesible). agenda.py: SIPM, canasta de crianza e ICC salen hoy 16:00 (no publicados a las 07:00); HOY NO HAY NOTA DE EMPRESAS, build_empresas 0 hechos nuevos utiles.",
       "angulo": "PROBADAS Y FRENADAS: (1) empleo asalariado privado SIPA septiembre (informe trabajoregistrado_2609: 6,068 M, -2,1% i.a., -131,2 mil; industria -53,3 mil y comercio -43,6 mil): tema cubierto 5+ veces (13/11 RIFL abril-agosto, 03/10 industria, 13/10, 23/09); la actualizacion de un mes no cambia la tesis; retomable con el dato de octubre si trae quiebre. (2) UCII octubre INDEC (59,3% vs 60,9%; cinco bloques bajo 50%): cubierta 19/07, 23/07 y 15/10, sin cruce nuevo. (3) costo/ahorro de suspender las PASO: politica, sin documento oficial unico (150-200 M de dolares segun el Gobierno vs estudio posterior), no pasa filtro 2b. (4) plazo fijo tras 'eliminacion de la tasa minima obligatoria' (ambito 17/12): no se hallo la norma de diciembre de 2026 (la tasa minima se elimino en 2024, Com. A 7978), sin documento primario. (5) FMI crecimiento 3% 2027 / riesgo pais / swap con EEUU / Bessent: sin cuenta propia para el bolsillo en esta corrida; retomable leyendo el staff report. Recesion tecnica 3T ya cubierta el 16/12."
+    },
+    {
+      "fecha": "2026-12-17",
+      "estado": "en_cola",
+      "id": "2026-12-17-mas-de-45-horas-por-semana-cobran-menos-por-mes",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-17-mas-de-45-horas-por-semana-cobran-menos-por-mes.html",
+      "tema": "cuánto cobra por mes y por hora quien trabaja más de 45 horas semanales (modo reserva: dato oficial del INDEC EPH 2T-2026 que toca el sueldo y el trabajo del lector; sobreocupados 27,6% de los ocupados, cuadro 1.5)",
+      "angulo": "Cuenta propia que el informe del INDEC no hace: >45 h (55,8 h) cobra $1.289.362/mes, 8,2% menos que 35-45 h (40,1 h, $1.404.360), y por hora $5.484 contra $8.096 (-32,3%, IC90 -36,0 a -28,4; mediana -28,8%); aparece dentro de asalariados con descuento (-28,5%), sin descuento (-32,0%) y cuenta propia (-35,7%); estable en 2T-25 (-32,9%) y 1T-26 (-35,1%). Contraste independiente: EAH 2025 de la Ciudad (IDECBA) -35,0% por hora y -11,9% por mes. Distinto de 2026-10-16 (trabajadores en negro), 2026-11-23 (desempleo encubierto) y 2026-12-14 (brecha por hora entre mujeres y varones): ninguna mide horas largas."
+    },
+    {
+      "fecha": "2026-12-17",
+      "estado": "descartada",
+      "tema": "descartes de la corrida de redaccion del 17/12/2026 07:03 (MODO RESERVA, corrida 2 del turno; la de las 07:00 termino SIN_TEMA). No se barrieron portadas. agenda.py: SIPM, canasta de crianza e ICC salen hoy 16:00; HOY NO HAY NOTA DE EMPRESAS (las presentaciones CNV son las ya descartadas el 14, 15, 16 y 17/12).",
+      "angulo": "PROBADA Y ELEGIDA: horas largas y paga por hora (EPH 2T-2026 + EAH CABA 2025). NO PROBADAS (sin investigar, ya cubiertas o sin dato nuevo): recaudacion de noviembre (cubierta 10/11 y 05/11); mora e incobrables de bancos (cubiertos 23/11; el Informe sobre Bancos sale manana 18/12, retomable); morosidad y deuda de familias; combustibles, colectivos y seguros (cubiertos varias veces)."
     }
   ]
 }
