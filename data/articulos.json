@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-17T12:10:25-03:00",
+    "actualizado": "2026-12-17T17:08:20-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-17-mayorista-cero-petroleo-campo-manufacturas-suben",
+      "titulo": "La inflación mayorista dio 0% por el petróleo y el campo: lo fabricado subió 1,7%",
+      "bajada": "El índice mayorista del INDEC no subió en noviembre (-0,0%), el primer mes sin suba desde mayo de 2025. Pero el petróleo y el gas bajaron 9,9% y los productos agropecuarios 3,4%: sin esos dos rubros, el resto empujó el índice 1,4 puntos hacia arriba. Los productos manufacturados subieron 1,7% y los alimentos y bebidas de fábrica 1,4%, contra 0,1% en el IPC de alimentos.",
+      "titulo_busqueda": "Inflación mayorista de noviembre de 2026: qué subió y qué bajó en los precios por mayor",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "1,7%",
+      "numero_label": "suba en noviembre de los precios mayoristas de los productos manufacturados, el mes en que el índice general dio -0,0% (INDEC)",
+      "fecha": "2026-12-17",
+      "hora": "17:30",
+      "archivo": "articulos/2026-12-17-mayorista-cero-petroleo-campo-manufacturas-suben.html",
+      "verificacion": "verificada",
+      "fuentes": 6,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "INDEC SIPM nov-2026 (17/12/2026) cuadros 1-5: IPIM -0,0% m/m, 27,7% i.a., 24,7% acum.; manufacturados 1,7%; petróleo y gas -9,9% (incidencia -1,05 pp); agropecuarios -3,4% (-0,38 pp); alimentos y bebidas 1,4%. Recalculado con indice_ipim.csv: -0,03 / 1,70 / -9,94 / -3,42 / 1,38. Último mes con variación <=0 antes: may-2025 (-0,26). Contraste: Brent EIA 126,35 (15/10) -> 95,17 (13/11) = -24,7%; A3500 1.513,93 -> 1.547,03 (+2,2%); IPC alimentos INDEC nov +0,1% (13.647,83 -> 13.658,33), acum. dic-nov 27,1% vs IPIM alimentos 18,5%."
+    },
     {
       "id": "2026-12-17-titulo-superior-paga-58-por-ciento-mas-que-secundario",
       "titulo": "Un título superior paga 58% más por mes que el secundario",

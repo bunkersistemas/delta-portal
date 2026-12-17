@@ -1,11 +1,38 @@
 {
-  "generado": "2026-12-17T12:01",
+  "generado": "2026-12-17T17:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3604439",
+      "fuente": "CNV",
+      "fecha": "2026-12-17T15:14",
+      "entidad": "NUEVO BANCO DE SANTA FE S. A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - REORGANIZACIÓN SOCIETARIA – APROBACIÓN DEL PROYECTO DE COMPROMISO PREVIO DE FUSIÓN",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/DC509FAB-F639-41CE-B20D-49EC646DD864"
+    },
+    {
+      "id": "cnv-3604312",
+      "fuente": "CNV",
+      "fecha": "2026-12-17T12:31",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8624 DICIEMBRE 2",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/44077826-595F-4076-9D4A-98B90D84930D"
+    },
+    {
+      "id": "cnv-3604311",
+      "fuente": "CNV",
+      "fecha": "2026-12-17T12:31",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8624 DICIEMBRE",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/E0F27FE0-9600-4E27-AAB0-B05678459E64"
+    },
     {
       "id": "cnv-3604301",
       "fuente": "CNV",
