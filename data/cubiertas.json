@@ -11573,6 +11573,15 @@
       "estado": "descartada",
       "tema": "descartes de la corrida de redaccion del 17/12/2026 12:00 (SIN_TEMA). Portadas: infobae, ambito, La Nacion. agenda.py: SIPM, canasta de crianza e ICC salen hoy 16:00 (aun sin publicar); HOY NO HAY NOTA DE EMPRESAS.",
       "angulo": "PROBADAS Y FRENADAS: (1) FMI (revision, pedido de actualizar el IPC y ley de independencia del INDEC, crecimiento 3% 2027): tema del dia pero sin cuenta propia para el bolsillo; retomable leyendo el staff report. (2) Cupos de hibridos y electricos 2027 por marca: cubierto el tema de autos electricos (Decreto 1128/2026), sin cuenta para el lector. (3) Medicamentos +3,3% en noviembre (SAFyB, consultora): sin documento oficial propio y molde agotado. (4) Pampa Energia financiamiento urea US$1.585 M y compra a AES: empresas ya descartadas el 17/12 y urea cubierta 09/11. (5) Empleo privado formal septiembre, PBI 3T, UCII, PASO: cubiertos. Paritaria UOCRA y paro CGT: sueldo de gremio / politica, filtro A. Retomar manana: Informe sobre Bancos BCRA, ICA, mercado de trabajo 3T."
+    },
+    {
+      "fecha": "2026-12-17",
+      "estado": "en_cola",
+      "id": "2026-12-17-titulo-superior-paga-58-por-ciento-mas-que-secundario",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-17-titulo-superior-paga-58-por-ciento-mas-que-secundario.html",
+      "tema": "cuánto más cobra por mes quien termina el superior o la universidad que quien termina el secundario, y si el premio cambió desde 2017 (modo reserva: dato oficial del INDEC EPH 2T-2026 que toca el sueldo del lector)",
+      "angulo": "Cuenta propia que el informe del INDEC no hace: ocupados 25-64, superior/univ completo $1.674.074/mes contra $1.059.283 del secundario completo (+58,0%, IC90 47,1-66,9; por hora +76,7%); empezar y no terminar suma solo 15,5%, terminar suma otro 36,9%; el premio de 2T-2017 (50,8%) a 2T-2026 no cambia dentro del margen de error (serie 2017-2026 entre 50,8% y 62,3%). Control: composicion por nivel de ocupados recalculada exacta contra el informe INDEC 2T-26. Contraste independiente: EAH 2025 Ciudad de Buenos Aires +76,6% por mes y +78,6% por hora. Distinto de 2026-12-14 (brecha mujeres-varones), 2026-12-17 (horas largas), 2026-12-01 (IA y carreras expuestas) y 2026-11-10 (desempleo de recien recibidos): ninguna mide el ingreso por nivel educativo."
     }
   ]
 }

@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-17T07:12:02-03:00",
+    "actualizado": "2026-12-17T12:10:25-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-17-titulo-superior-paga-58-por-ciento-mas-que-secundario",
+      "titulo": "Un título superior paga 58% más por mes que el secundario",
+      "bajada": "Quien terminó el nivel superior o la universidad cobra bastante más que quien terminó el secundario: en el segundo trimestre de 2026, los ocupados de 25 a 64 años del primer grupo ganaron en promedio $1.674.074 por mes en su ocupación principal, 58,0% más que los del segundo ($1.059.283). En 2017 la diferencia era de 50,8%, y el cambio cae dentro del margen de error. Una encuesta de otro organismo, la Encuesta Anual de Hogares de la Ciudad de Buenos Aires, da 76,6%.",
+      "titulo_busqueda": "Cuánto más cobra quien termina la universidad que quien termina el secundario",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "58%",
+      "numero_label": "más cobra por mes, en promedio, quien terminó el superior o la universidad que quien terminó el secundario (ocupados de 25 a 64 años, 2T 2026)",
+      "fecha": "2026-12-17",
+      "hora": "12:30",
+      "archivo": "articulos/2026-12-17-titulo-superior-paga-58-por-ciento-mas-que-secundario.html",
+      "verificacion": "verificada",
+      "fuentes": 4,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "INDEC, informe mercado de trabajo EPH 2T-2026 (17/9/2026): ocupados por nivel educativo superior/univ completo 25,2%, secundario completo 32,6%; recalculo con microdatos EPH (ESTADO=1, NIVEL_ED, PONDERA): 25,20% y 32,61%, demas niveles a menos de 0,1 pt. Ingreso por nivel es calculo propio con microdatos EPH 2T-2026 (ESTADO=1, 25-64 anios, P21>0, PONDIIO; 13.803 casos): superior/univ completo $1.674.074/mes ($12.122/h; 3.658 casos, 3,06 M) vs secundario completo $1.059.283 ($6.860/h; 4.515 casos, 3,59 M): +58,0% por mes (IC90 47,1-66,9; 200 remuestreos CODUSU), +76,7% por hora (66,5-87,3); mediana $1.300.000 vs $930.000 (+39,8%). Hasta sec. incompleto $797.214 ($5.686/h); sup/univ incompleto $1.223.201 ($8.407/h). Asalariados: +54,4% mes (45,1-64,4). Serie 2T-2017 a 2T-2026 (cociente mensual D/B): 50,8; 51,9; 60,9; 61,5; 62,3; 53,0; 58,5; 60,2; 60,9; 58,0; dif 2017-2026 +7,2 pts mes (IC90 -6,2 a +19,6), hora +1,1 (-13,1 a +13,7): sin cambio apreciable. Contraste independiente: EAH 2025 CABA (IDECBA, base usuarios ampliada, variable nivel 1-4/5/6/7, ioph_neto_2 con codioph_neto=1, fexp; 4.282 casos 25-64): +76,6% mes, +78,6% hora (sec sobre sin sec +30,6% mes, +27,6% hora); EPH hora dentro del IC, mes por encima del IC nacional."
+    },
     {
       "id": "2026-12-17-mas-de-45-horas-por-semana-cobran-menos-por-mes",
       "titulo": "Los que trabajan más de 45 horas por semana cobran menos por mes que los de 35 a 45",
