@@ -11625,6 +11625,13 @@
       "id": "",
       "tema": "descartes de la corrida de redaccion del 18/12/2026 07:02 (MODO RESERVA, corrida 2 del turno). No se barrieron portadas. agenda.py: ICA y mercado de trabajo 3T salen hoy 16:00; HOY NO HAY NOTA DE EMPRESAS (CNV: recompras, dividendos y HR ya descartados).",
       "angulo": "PROBADA Y ELEGIDA: feriados 2027. NO ELEGIDAS: Informe sobre Bancos de octubre (el anexo xlsx del BCRA todavia termina en septiembre; el PDF 2026-10 da 404); Com. A 8513/8523 BCRA (registro de proveedores no financieros de credito: norma sin dato propio, cubierto el 26/11); plazo fijo contra inflacion (cubierto 7 veces, 24/09 a 07/12); remedios con IPC de noviembre (cubierto 15/10, sin angulo nuevo); ICC en dolares (una sola fuente, retomable). Retomar tras las 16:00: ICA noviembre, mercado de trabajo 3T, y el lunes EMAE octubre."
+    },
+    {
+      "fecha": "2026-12-18",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redaccion del 18/12/2026 12:00 (SIN_TEMA, tercera del dia). Portadas: infobae, ambito, cronista (WebFetch; clarin no accesible). agenda.py: ICA y mercado de trabajo 3T salen hoy 16:00 (despues de la corrida); HOY NO HAY NOTA DE EMPRESAS.",
+      "angulo": "PROBADAS Y FRENADAS: (1) Escalas de Monotributo y Ganancias 2027 (Cronista): saturado (monotributo 21/07, 15/10, 16/10, 14/12; Ganancias 02/10, 05/10, 03/12, 04/12, 06/12, 08/12) y sin norma publicada. (2) Certificado digital de ingresos para casas particulares (RG ARCA 5936/2026, vigente 16/12): norma de tramite sin dato propio ni cuenta para el bolsillo. (3) Costo de la construccion de noviembre (ambito, +2,1%): no aparecio el informe de prensa del INDEC (icc_11_26) en busqueda ni en la pagina del organismo; solo prensa; sin ancla primaria. Retomable con el PDF (ultima nuestra 23/09, contraste Camarco). (4) Ley Hojarasca, Super RIGI, Presupuesto 2027 en el Senado, cupo de autos electricos, compras en Chile, ingreso disponible (consultora), colocaciones corporativas: no pasan el filtro 2b (sin documento propio leido o sin cuenta para el lector) o una sola fuente privada. (5) Empresas: CNV de hoy son recompras, dividendos y HR ya descartados en las corridas de las 07:00. Retomar tras las 16:00: ICA noviembre, mercado de trabajo 3T, y el lunes EMAE octubre."
     }
   ]
 }

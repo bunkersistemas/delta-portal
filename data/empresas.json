@@ -1,11 +1,38 @@
 {
-  "generado": "2026-12-18T07:00",
+  "generado": "2026-12-18T12:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3604665",
+      "fuente": "CNV",
+      "fecha": "2026-12-18T11:46",
+      "entidad": "EBUCAR S.A",
+      "tipo": "balance",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - RETRASO EN LA PRESENTACION DE LOS ESTADOS CONTABLES AL 30 DE SEPTIEMBRE DE 2026",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/5F206B40-FB9C-4120-9E94-845DDC1FD7A7"
+    },
+    {
+      "id": "cnv-3604631",
+      "fuente": "CNV",
+      "fecha": "2026-12-18T10:28",
+      "entidad": "IRSA INVERSIONES Y REPRESENTACIONES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - IRSA HR RECOMPRA 17-12-26",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/2C3590D2-C1DD-4078-8268-8493F0D51366"
+    },
+    {
+      "id": "cnv-3604612",
+      "fuente": "CNV",
+      "fecha": "2026-12-18T08:58",
+      "entidad": "S.A. MOLINOS FENIX",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - DISTRIBUCIÓN DE DIVIDENDOS EN EFECTIVO RESUELTO POR ASAMBLEA ORDINARIA CELEBRADA EL 17 DE DICIEMBRE DE 2026",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/9E4E4331-5F71-48E0-8A6A-1A442FF6DF6D"
+    },
     {
       "id": "cnv-3604596",
       "fuente": "CNV",
@@ -1536,6 +1563,7 @@
     "sec-0000933267-26-000101": "2026-12-15",
     "sec-0000933267-26-000103": "2026-12-16",
     "sec-0000933267-26-000105": "2026-12-17",
+    "sec-0000933267-26-000109": "2026-12-18",
     "sec-0001034957-26-000085": "2026-11-20",
     "sec-0001034957-26-000090": "2026-12-14",
     "sec-0001104659-26-129793": "2026-11-18",
@@ -1565,6 +1593,7 @@
     "sec-0001104659-26-137710": "2026-12-16",
     "sec-0001104659-26-137935": "2026-12-16",
     "sec-0001104659-26-138524": "2026-12-17",
+    "sec-0001104659-26-138605": "2026-12-18",
     "sec-0001114700-26-000087": "2026-11-24",
     "sec-0001114700-26-000091": "2026-12-04",
     "sec-0001193125-26-466167": "2026-11-18",
@@ -1588,6 +1617,7 @@
     "sec-0001193125-26-496704": "2026-12-15",
     "sec-0001193125-26-498434": "2026-12-16",
     "sec-0001193125-26-500282": "2026-12-17",
+    "sec-0001193125-26-502091": "2026-12-18",
     "sec-0001292814-26-005396": "2026-11-25",
     "sec-0001292814-26-005442": "2026-12-01",
     "sec-0001292814-26-005454": "2026-12-03",
