@@ -1,11 +1,65 @@
 {
-  "generado": "2026-12-17T17:00",
+  "generado": "2026-12-17T21:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3604596",
+      "fuente": "CNV",
+      "fecha": "2026-12-17T19:21",
+      "entidad": "CIA. DE TRANSPORTE DE ENERGIA ELECTRICA",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE_ RECOMPRA DIARIA DE ACCIONES",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/7291C757-CC45-4D3A-8417-F9F348038565"
+    },
+    {
+      "id": "cnv-3604586",
+      "fuente": "CNV",
+      "fecha": "2026-12-17T18:41",
+      "entidad": "BANCO MACRO SA",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/AD3BB545-A823-4CB6-A9D7-D828747F4D8B"
+    },
+    {
+      "id": "cnv-3604578",
+      "fuente": "CNV",
+      "fecha": "2026-12-17T18:22",
+      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/B83A4234-7344-47F8-A290-C34E59B0A1F0"
+    },
+    {
+      "id": "cnv-3604551",
+      "fuente": "CNV",
+      "fecha": "2026-12-17T17:48",
+      "entidad": "ARCOR SAIC",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - HECHO RELEVANTE DEL 17 DE DICIEMBRE DEL 2026",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/4E169D09-5C9B-4417-AC28-376CDA375D4F"
+    },
+    {
+      "id": "cnv-3604422",
+      "fuente": "CNV",
+      "fecha": "2026-12-17T17:35",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8696 RECTIFICATIVO",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/B51E41D2-0E52-45D9-B8DE-26E3D8E9F556"
+    },
+    {
+      "id": "cnv-3604516",
+      "fuente": "CNV",
+      "fecha": "2026-12-17T17:03",
+      "entidad": "EMPRESA DISTRIBUIDORA SUR S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN FINANCIERA - EL DIRECTORIO DE LA SOCIEDAD APROBÓ EN EL DÍA DE LA FECHA LA CELEBRACIÓN DE UN NUEVO CONTRATO DE FINANCIAMIENTO. ARTÍCULOS 72 Y 73 DE LA LEY N° 26.831.-",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/45DF6D7A-D239-41C5-8DD7-0BBCC3106388"
+    },
     {
       "id": "cnv-3604439",
       "fuente": "CNV",
@@ -1596,6 +1650,7 @@
     "sec-0001104659-26-137406": "2026-12-15",
     "sec-0001104659-26-137710": "2026-12-16",
     "sec-0001104659-26-137935": "2026-12-16",
+    "sec-0001104659-26-138524": "2026-12-17",
     "sec-0001114700-26-000087": "2026-11-24",
     "sec-0001114700-26-000091": "2026-12-04",
     "sec-0001193125-26-466167": "2026-11-18",
