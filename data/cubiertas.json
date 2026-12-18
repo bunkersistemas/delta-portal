@@ -11641,6 +11641,15 @@
       "archivo": "cola/2026-12-18-patente-caba-2027-no-sube-rebaja-solo-personas.html",
       "tema": "patentes de la Ciudad en 2027: Ley Impositiva 7.020 (BO 16/12/2026), escala 1,5%-5% contra 1,6%-8%, tope contra 2026 y empresas sin rebaja (modo reserva, corrida 3 del dia 18/12/2026 12:02: norma publicada hace dos dias que toca lo que paga el lector con auto en CABA)",
       "angulo": "Retomada: la Ley Tarifaria/Impositiva 2027 de la Ciudad estaba congelada desde el 04/12 por falta del texto; salio en el BOCBA del 16/12. Cuenta propia: las dos escalas sobre la misma valuacion (-6% a -37%) y la suba de valuacion que borra la rebaja (29-38% de $10 M a $80 M; 5-7% en autos baratos). Hallazgo del texto: personas no humanas pagan igual que 2026 (clausula transitoria primera). NO afirmado: cuanto paga cada auto (falta la tabla AGIP 2027), cantidad de vehiculos por situacion (cifra del Gobierno via prensa). ABL solo como dato de la ley (5,5% personas humanas; escala +31,6%; minimo +30%). Retomable cuando la AGIP publique la tabla de valuaciones 2027 (primeras boletas de enero) con ejemplos de modelos. Scripts _privado/patente_calc.py."
+    },
+    {
+      "fecha": "2026-12-18",
+      "estado": "en_cola",
+      "id": "2026-12-18-desocupados-266-mil-mas-gran-mayoria-ya-habia-trabajado",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-18-desocupados-266-mil-mas-gran-mayoria-ya-habia-trabajado.html",
+      "tema": "desocupacion 3T 2026 (INDEC EPH, 18/12/2026): 8,3% y 266.000 desocupados mas en 31 aglomerados, con apertura por ocupacion anterior y contraste SIPA (corrida 17:00)",
+      "angulo": "Dato del dia en todas las portadas (infobae, ambito). Aporte propio: personas en vez de tasa (1.224,2 vs 958,0 mil), apertura por ocupacion anterior (estimacion, cota >=208 mil de 266), significancia con IC (desocupados si, ocupados no) y contraste SIPA (-135.200 asalariados privados registrados jul-sep). NO afirmado: caida del empleo total (no significativa), cifra de 1,8-1,9 millones de la prensa (total urbano, no recalculable), formal/informal de la ocupacion anterior. Cuadros en _privado/eph_12_26.xls; scripts _privado/gen_eph3t.py. Informe de prensa PDF del INDEC no hallado: se usan los cuadros."
     }
   ]
 }

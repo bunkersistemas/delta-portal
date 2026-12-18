@@ -1,11 +1,74 @@
 {
-  "generado": "2026-12-18T12:00",
+  "generado": "2026-12-18T17:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3604776",
+      "fuente": "CNV",
+      "fecha": "2026-12-18T15:17",
+      "entidad": "CAMUZZI GAS DEL SUR S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - HECHE RELEVANTE - CONTRATO POR MONTO RELEVANTE",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/2D923B00-821C-45DE-9D6B-83A5AA000F14"
+    },
+    {
+      "id": "cnv-3604667",
+      "fuente": "CNV",
+      "fecha": "2026-12-18T13:17",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV Y BYMA DIGITAL 8611",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/F2375DE6-E394-4FAC-8B53-C049AB442A7D"
+    },
+    {
+      "id": "cnv-3604659",
+      "fuente": "CNV",
+      "fecha": "2026-12-18T13:17",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "HECHO RELEVANTE",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/05650522-9EFA-48F5-897E-3DE9B3813C78"
+    },
+    {
+      "id": "cnv-3604656",
+      "fuente": "CNV",
+      "fecha": "2026-12-18T13:17",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8555",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/EF976498-C6EE-4C5B-99A8-802FE2192119"
+    },
+    {
+      "id": "cnv-3604653",
+      "fuente": "CNV",
+      "fecha": "2026-12-18T13:17",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8724 RECTIFICATIVO",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/2E232EA8-46F9-41EE-8351-A3128919582E"
+    },
+    {
+      "id": "cnv-3604692",
+      "fuente": "CNV",
+      "fecha": "2026-12-18T12:36",
+      "entidad": "CAMUZZI GAS PAMPEANA S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - HECHO RELEVANTE - CONTRATO POR MONTO RELEVANTE",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/63F69474-277B-48C2-9369-80D70906A05E"
+    },
+    {
+      "id": "cnv-3604690",
+      "fuente": "CNV",
+      "fecha": "2026-12-18T12:33",
+      "entidad": "CAMUZZI GAS PAMPEANA S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - HECHO RELEVANTE - CONTRATO CON PARTE RELACIONADA (CGP-CGS)",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/5F5CCE78-1B1B-4E9B-BF98-0A3D08C8475B"
+    },
     {
       "id": "cnv-3604665",
       "fuente": "CNV",

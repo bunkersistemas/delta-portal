@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-18T12:11:08-03:00",
+    "actualizado": "2026-12-18T17:06:50-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-18-desocupados-266-mil-mas-gran-mayoria-ya-habia-trabajado",
+      "titulo": "Hay 266.000 desocupados más que hace un año, y la gran mayoría ya había trabajado",
+      "bajada": "El aumento de la desocupación viene sobre todo de personas que ya tuvieron un empleo, no de quienes buscan el primero. En las 31 ciudades que mide el INDEC la tasa subió a 8,3% en el tercer trimestre: 1,22 millones de personas buscan trabajo, contra 958.000 un año antes. La encuesta no mide una caída del empleo total, pero el registro de aportes sí ve menos puestos en blanco.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "266.000",
+      "numero_label": "desocupados más que hace un año en los 31 aglomerados urbanos que mide el INDEC: 1,22 millones contra 958.000 (3T 2026)",
+      "fecha": "2026-12-18",
+      "hora": "17:00",
+      "archivo": "articulos/2026-12-18-desocupados-266-mil-mas-gran-mayoria-ya-habia-trabajado.html",
+      "verificacion": "verificada",
+      "fuentes": 4,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "INDEC EPH 3T 2026 (cuadros_tasas_indicadores_eph_12_26.xls, cuadro 1.3): desocupados 1.224,2 mil sobre PEA 14.692,7 = 8,33%; 3T 2025 958,0 sobre 14.564,0 = 6,58%; diferencia 266,2 mil. IC 90% (coeficientes_variacion_mdt_12_26/12_25.xlsx): 1.126-1.322 mil vs 886-1.030 mil, no se superponen; tasa 7,7-8,9 vs 6,1-7,0. Ocupados 13.468,5 vs 13.606,0 (-137,5, no significativo). Con ocupacion anterior (cuadro 1.7) 80,8% vs 75,5%: ~989 vs ~723 mil (+265,9), estimacion con IC que se tocan; cota prudente >=208 mil. Contraste SIPA A.1 (trabajoregistrado_2609): asalariados privados jul-sep 6.071,9 vs 6.207,1 mil = -135,2 mil (-2,2%); sep -131,2. Superlativo: 8,3% maximo desde 2T 2021 (9,6%); 3T desde 2020 (11,7%); serie cuadro 1.1."
+    },
     {
       "id": "2026-12-18-patente-caba-2027-no-sube-rebaja-solo-personas",
       "titulo": "En 2027 la patente porteña no puede subir, y la rebaja es solo para las personas",
