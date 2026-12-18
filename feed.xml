@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 17:08:00 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:26:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>Con dos trabajos se cobra 37% más por mes, pero se trabaja 19% más</title>
+      <link>https://coninteres.com/articulos/2026-12-17-dos-trabajos-37-por-ciento-mas-por-mes-19-mas-horas.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-17-dos-trabajos-37-por-ciento-mas-por-mes-19-mas-horas.html</guid>
+      <pubDate>Thu, 17 Dec 2026 21:05:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>Quienes tienen más de un trabajo cobran 37,4% más por mes que quienes tienen uno solo, pero trabajan 18,6% más horas: por hora, la ventaja es de 14,5%. En el segundo trimestre de 2026 eran 1.562.519 ocupados de los 31 aglomerados urbanos (11,7%). Sumando todos sus empleos cobraron en promedio $1.557.289 por mes, contra $1.133.066 de quienes tienen uno solo, y trabajaron 43,5 horas por semana contra 36,7.</description>
+      <ci:numero>37,4%</ci:numero>
+      <ci:numeroEtiqueta>más cobra por mes, sumando todos sus empleos, quien tiene más de un trabajo que quien tiene uno (31 aglomerados, 2T 2026)</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-17-dos-trabajos-37-por-ciento-mas-por-mes-19-mas-horas.png" length="58766" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-17-dos-trabajos-37-por-ciento-mas-por-mes-19-mas-horas.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>La inflación mayorista dio 0% por el petróleo y el campo: lo fabricado subió 1,7%</title>
       <link>https://coninteres.com/articulos/2026-12-17-mayorista-cero-petroleo-campo-manufacturas-suben.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>de alquiler equivale el anticipo (25% del precio) para comprar con un hipotecario un dos ambientes usado en la Ciudad de Buenos Aires</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-05-hipotecario-30-anos-cuesta-como-alquilar-anticipo.png" length="58726" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-05-hipotecario-30-anos-cuesta-como-alquilar-anticipo.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>Desde 2024, la inflación de los más pobres fue 15 puntos menor que la de los más ricos</title>
-      <link>https://coninteres.com/articulos/2026-12-05-inflacion-mas-pobres-mas-ricos-quintiles.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-05-inflacion-mas-pobres-mas-ricos-quintiles.html</guid>
-      <pubDate>Sat, 05 Dec 2026 17:40:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>Se suele decir que la inflación siempre golpea más a los pobres. Desde 2024 no fue así. Con los precios del INDEC y lo que gasta cada quinto de hogares según su ingreso, calculamos que de enero de 2024 a octubre de 2026 la canasta del 20% con menos ingresos subió 265,2% y la del 20% con más ingresos, 280,6%. La comida, que pesa el doble en los hogares pobres, subió menos que el resto. En 2023 había sido al revés.</description>
-      <ci:numero>15 puntos</ci:numero>
-      <ci:numeroEtiqueta>cuánto menos subió la canasta del 20% de hogares con menos ingresos que la del 20% con más ingresos, de enero de 2024 a octubre de 2026</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-05-inflacion-mas-pobres-mas-ricos-quintiles.png" length="63527" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-05-inflacion-mas-pobres-mas-ricos-quintiles.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>

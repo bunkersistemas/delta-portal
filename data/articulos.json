@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-17T17:08:20-03:00",
+    "actualizado": "2026-12-17T21:26:33-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-17-dos-trabajos-37-por-ciento-mas-por-mes-19-mas-horas",
+      "titulo": "Con dos trabajos se cobra 37% más por mes, pero se trabaja 19% más",
+      "bajada": "Quienes tienen más de un trabajo cobran 37,4% más por mes que quienes tienen uno solo, pero trabajan 18,6% más horas: por hora, la ventaja es de 14,5%. En el segundo trimestre de 2026 eran 1.562.519 ocupados de los 31 aglomerados urbanos (11,7%). Sumando todos sus empleos cobraron en promedio $1.557.289 por mes, contra $1.133.066 de quienes tienen uno solo, y trabajaron 43,5 horas por semana contra 36,7.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "37,4%",
+      "numero_label": "más cobra por mes, sumando todos sus empleos, quien tiene más de un trabajo que quien tiene uno (31 aglomerados, 2T 2026)",
+      "fecha": "2026-12-17",
+      "hora": "21:05",
+      "archivo": "articulos/2026-12-17-dos-trabajos-37-por-ciento-mas-por-mes-19-mas-horas.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "Microdatos EPH 2T-2026 (ESTADO=1, PP03C 1/2, PONDERA; 19.711 casos, 2.135 con >1 ocupacion): 1.562.519 de 13.308.257 = 11,74%. Ingreso total (P21+TOT_P12, PONDIIO) $1.557.289 vs $1.133.066 (+37,4%, IC90 +27,7 a +49,8, 200 remuestreos CODUSU); horas 43,5 vs 36,7 (+18,6%); por hora 8.890 vs 7.767 (+14,5%); primer trabajo 1.081.717 (-4,5%, IC -12,2 a +4,1). Serie 2T 2017-2026 8,49 a 11,74%. Contraste ETOI IDECBA ir_2026_2036 (1T-26): 13,0% de 1.592.000 = ~207 mil vs EPH CABA 1T-26 210.083; Fundacion Encuentro EPH 4T-25 12,2%/15,5%/9,5% vs recalculo propio 12,15/15,52/9,47."
+    },
     {
       "id": "2026-12-17-mayorista-cero-petroleo-campo-manufacturas-suben",
       "titulo": "La inflación mayorista dio 0% por el petróleo y el campo: lo fabricado subió 1,7%",
