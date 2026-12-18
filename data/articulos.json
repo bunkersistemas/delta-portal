@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-18T07:25:05-03:00",
+    "actualizado": "2026-12-18T12:11:08-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-18-patente-caba-2027-no-sube-rebaja-solo-personas",
+      "titulo": "En 2027 la patente porteña no puede subir, y la rebaja es solo para las personas",
+      "bajada": "La patente porteña de 2027 no puede subir, pero la rebaja no es para todos. La Ley Impositiva baja la alícuota máxima de 8% a 5% y manda que nadie pague más que en 2026; a las empresas, en cambio, les fija exactamente el monto de 2026, sin rebaja. Cuánto paga cada auto lo decide una tabla de valuaciones que todavía no se publicó.",
+      "titulo_busqueda": "Patente CABA 2027: cuánto se paga y quién queda sin rebaja",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "5%",
+      "numero_label": "alícuota máxima de la patente porteña en 2027, por ley (8% en 2026)",
+      "fecha": "2026-12-18",
+      "hora": "12:30",
+      "archivo": "articulos/2026-12-18-patente-caba-2027-no-sube-rebaja-solo-personas.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 5 min",
+      "numero_fuente": "Ley 7.020 (Impositiva 2027, BO CABA 16/12/2026 Nº 7515, Decreto 445/26) anexo art. 51 vs anexo Ley Impositiva 2026 art. 50: 7 tramos 1,6%-8% a 8 tramos 1,5%-5%; tope efectivo 6% igual; minimo 13.300 a 11.600; clausula transitoria primera (2027 <= 2026; no personas humanas = igual a 2026). Recalculo propio de ambas escalas (cuotas fijas 2027 coinciden; 2026 difieren hasta $1.500): $20 M 635.175 a 398.700 (-37,2%); equilibrio de valuacion 29-38% entre $10 M y $80 M, 5-7% en autos baratos. Contraste: iProfesional 04/12/2026 (1,6-8% a 1,5-5%; 50/40/10) y Bloomberg Linea 23/09/2026. Tabla de valuaciones AGIP 2027 sin publicar en BO 16-18/12."
+    },
     {
       "id": "2026-12-18-feriados-2027-doce-entre-semana-puentes-sin-fijar",
       "titulo": "El 2027 tiene 12 feriados entre semana, tres menos que 2026, y los puentes siguen sin fijar",

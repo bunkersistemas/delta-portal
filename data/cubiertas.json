@@ -11632,6 +11632,15 @@
       "id": "",
       "tema": "descartes de la corrida de redaccion del 18/12/2026 12:00 (SIN_TEMA, tercera del dia). Portadas: infobae, ambito, cronista (WebFetch; clarin no accesible). agenda.py: ICA y mercado de trabajo 3T salen hoy 16:00 (despues de la corrida); HOY NO HAY NOTA DE EMPRESAS.",
       "angulo": "PROBADAS Y FRENADAS: (1) Escalas de Monotributo y Ganancias 2027 (Cronista): saturado (monotributo 21/07, 15/10, 16/10, 14/12; Ganancias 02/10, 05/10, 03/12, 04/12, 06/12, 08/12) y sin norma publicada. (2) Certificado digital de ingresos para casas particulares (RG ARCA 5936/2026, vigente 16/12): norma de tramite sin dato propio ni cuenta para el bolsillo. (3) Costo de la construccion de noviembre (ambito, +2,1%): no aparecio el informe de prensa del INDEC (icc_11_26) en busqueda ni en la pagina del organismo; solo prensa; sin ancla primaria. Retomable con el PDF (ultima nuestra 23/09, contraste Camarco). (4) Ley Hojarasca, Super RIGI, Presupuesto 2027 en el Senado, cupo de autos electricos, compras en Chile, ingreso disponible (consultora), colocaciones corporativas: no pasan el filtro 2b (sin documento propio leido o sin cuenta para el lector) o una sola fuente privada. (5) Empresas: CNV de hoy son recompras, dividendos y HR ya descartados en las corridas de las 07:00. Retomar tras las 16:00: ICA noviembre, mercado de trabajo 3T, y el lunes EMAE octubre."
+    },
+    {
+      "fecha": "2026-12-18",
+      "estado": "en_cola",
+      "id": "2026-12-18-patente-caba-2027-no-sube-rebaja-solo-personas",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-18-patente-caba-2027-no-sube-rebaja-solo-personas.html",
+      "tema": "patentes de la Ciudad en 2027: Ley Impositiva 7.020 (BO 16/12/2026), escala 1,5%-5% contra 1,6%-8%, tope contra 2026 y empresas sin rebaja (modo reserva, corrida 3 del dia 18/12/2026 12:02: norma publicada hace dos dias que toca lo que paga el lector con auto en CABA)",
+      "angulo": "Retomada: la Ley Tarifaria/Impositiva 2027 de la Ciudad estaba congelada desde el 04/12 por falta del texto; salio en el BOCBA del 16/12. Cuenta propia: las dos escalas sobre la misma valuacion (-6% a -37%) y la suba de valuacion que borra la rebaja (29-38% de $10 M a $80 M; 5-7% en autos baratos). Hallazgo del texto: personas no humanas pagan igual que 2026 (clausula transitoria primera). NO afirmado: cuanto paga cada auto (falta la tabla AGIP 2027), cantidad de vehiculos por situacion (cifra del Gobierno via prensa). ABL solo como dato de la ley (5,5% personas humanas; escala +31,6%; minimo +30%). Retomable cuando la AGIP publique la tabla de valuaciones 2027 (primeras boletas de enero) con ejemplos de modelos. Scripts _privado/patente_calc.py."
     }
   ]
 }
