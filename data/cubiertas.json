@@ -11603,6 +11603,12 @@
       "archivo": "cola/2026-12-17-dos-trabajos-37-por-ciento-mas-por-mes-19-mas-horas.html",
       "tema": "pluriempleo: cuánto cobra y cuántas horas trabaja quien tiene más de un trabajo (modo reserva, corrida 2 del turno 17/12/2026 21:04; ocupados con más de una ocupación, EPH 2T-2026, serie 2017-2026)",
       "angulo": "NUEVO: la nota del 24/09 frenó el pluriempleo por falta de documento y de segunda fuente. Ahora: recálculo propio de microdatos EPH (PP03C) + contraste ETOI IDECBA 1T-26 (13,0% de 1.592.000, ~207 mil vs EPH CABA 210.083) + Fundación Encuentro EPH 4T-25 (12,2%, 15,5%/9,5%) vs recálculo propio 12,15%, 15,52%/9,47%. Cuenta propia: ingreso total +37,4%, horas +18,6%, por hora +14,5%; el primer trabajo no paga distinto (-4,5%, no significativo). No se afirma récord (2T25 11,91% > 2T26 11,74%)."
+    },
+    {
+      "fecha": "2026-12-18",
+      "estado": "descartada",
+      "tema": "descartes de la corrida de redaccion del 18/12/2026 07:00 (SIN_TEMA). Portadas: infobae, lanacion, ambito y cronista (WebFetch). agenda.py: ICA y mercado de trabajo 3T salen hoy 16:00 (despues de la corrida); HOY NO HAY NOTA DE EMPRESAS.",
+      "angulo": "PROBADAS Y FRENADAS: (1) Pampa Energia compra a AES las participaciones en CT Guillermo Brown (100%), Termoelectrica San Martin (6,372%) y Manuel Belgrano (7,169%) (HR CNV 15/12, leido el PDF): sin precio ni monto en el documento y filtro A debil (no le cambia nada al lector comun). (2) Corporacion America compra el 100% del aeropuerto de Brasilia por US$59 M: no se hallo el documento primario (6-K) con esa cifra; solo el anuncio de junio sobre la licitacion; sin ancla. (3) Banco Masventas suspendido: ya descartado el 17/12 y sin documento nuevo hallado. (4) Superavit fiscal de noviembre y meta FMI: cubierto 16/11 y 27/09; el comunicado de noviembre 2026 no aparecio en la busqueda, sin ancla primaria. (5) Canasta de crianza noviembre: molde agotado (14/09, 16/10, 19/10). (6) Pluriempleo, reservas record, swap, riesgo pais: ya cubierto 17/12 o sin cuenta propia para el bolsillo. Retomar tras las 16:00: ICA noviembre, mercado de trabajo 3T, y el lunes EMAE octubre."
     }
   ]
 }
