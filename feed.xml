@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 21:26:00 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:25:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>El 2027 tiene 12 feriados entre semana, tres menos que 2026, y los puentes siguen sin fijar</title>
+      <link>https://coninteres.com/articulos/2026-12-18-feriados-2027-doce-entre-semana-puentes-sin-fijar.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-18-feriados-2027-doce-entre-semana-puentes-sin-fijar.html</guid>
+      <pubDate>Fri, 18 Dec 2026 07:30:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>Por ley, 12 de los 16 feriados nacionales de 2027 caen de lunes a viernes; en 2026 fueron 15. Cuatro caen en fin de semana (1 de mayo, 20 de junio, 20 de noviembre y 25 de diciembre). Quedan 249 días de lunes a viernes sin feriado, tres más que en 2026, y el Gobierno todavía no fijó los tres días puente que la ley le permite: el plazo venció hace 37 días.</description>
+      <ci:numero>12</ci:numero>
+      <ci:numeroEtiqueta>feriados nacionales caen de lunes a viernes en 2027, por ley (15 en 2026)</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-18-feriados-2027-doce-entre-semana-puentes-sin-fijar.png" length="53964" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-18-feriados-2027-doce-entre-semana-puentes-sin-fijar.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>Con dos trabajos se cobra 37% más por mes, pero se trabaja 19% más</title>
       <link>https://coninteres.com/articulos/2026-12-17-dos-trabajos-37-por-ciento-mas-por-mes-19-mas-horas.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>sueldo bruto por mes desde el que paga Ganancias en 2026 un empleado soltero que alquila un dos ambientes en la Ciudad y deduce el 40% del alquiler</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-06-alquilar-sube-piso-ganancias-inquilinos.png" length="60866" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-06-alquilar-sube-piso-ganancias-inquilinos.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>Un hipotecario a 30 años cuesta casi lo mismo que alquilar; la traba es el anticipo</title>
-      <link>https://coninteres.com/articulos/2026-12-05-hipotecario-30-anos-cuesta-como-alquilar-anticipo.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-05-hipotecario-30-anos-cuesta-como-alquilar-anticipo.html</guid>
-      <pubDate>Sat, 05 Dec 2026 22:00:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>Lo que separa a un inquilino de la Ciudad de Buenos Aires de comprar no es la cuota: es el anticipo. La primera cuota de un hipotecario UVA a 30 años por un dos ambientes usado es de $789.494, 4% menos que el alquiler del mismo departamento; a 20 años, es 12% más cara. El anticipo, US$25.189, equivale a 49 meses de alquiler.</description>
-      <ci:numero>49 meses</ci:numero>
-      <ci:numeroEtiqueta>de alquiler equivale el anticipo (25% del precio) para comprar con un hipotecario un dos ambientes usado en la Ciudad de Buenos Aires</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-05-hipotecario-30-anos-cuesta-como-alquilar-anticipo.png" length="58726" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-05-hipotecario-30-anos-cuesta-como-alquilar-anticipo.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>

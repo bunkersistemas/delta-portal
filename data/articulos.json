@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-17T21:26:33-03:00",
+    "actualizado": "2026-12-18T07:25:05-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-18-feriados-2027-doce-entre-semana-puentes-sin-fijar",
+      "titulo": "El 2027 tiene 12 feriados entre semana, tres menos que 2026, y los puentes siguen sin fijar",
+      "bajada": "Por ley, 12 de los 16 feriados nacionales de 2027 caen de lunes a viernes; en 2026 fueron 15. Cuatro caen en fin de semana (1 de mayo, 20 de junio, 20 de noviembre y 25 de diciembre). Quedan 249 días de lunes a viernes sin feriado, tres más que en 2026, y el Gobierno todavía no fijó los tres días puente que la ley le permite: el plazo venció hace 37 días.",
+      "titulo_busqueda": "Feriados 2027 en la Argentina: cuántos son y cuáles caen entre semana",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "12",
+      "numero_label": "feriados nacionales caen de lunes a viernes en 2027, por ley (15 en 2026)",
+      "fecha": "2026-12-18",
+      "hora": "07:30",
+      "archivo": "articulos/2026-12-18-feriados-2027-doce-entre-semana-puentes-sin-fijar.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 5 min",
+      "numero_fuente": "Cálculo propio sobre la Ley 27.399 (arts. 1, 6, 7; argentina.gob.ar/normativa ley-27399-281835) y Decreto 614/2025 (BO 28/8/2025): 16 feriados nacionales (Carnaval = 2 días); 2027: Pascua 28/3 (Viernes Santo 26/3, Carnaval 8 y 9/2), Güemes 17/6 jueves -> lunes 21/6, San Martín 17/8 martes -> lunes 16/8, Diversidad 12/10 martes -> lunes 11/10, 20/11 sábado (sin definir); caen en fin de semana 1/5 (sáb), 20/6 (dom), 20/11 (sáb), 25/12 (sáb) -> 12 en día de semana. 2026: solo 20/6 (sáb) -> 15; lunes a viernes 261 en ambos años -> 249 vs 246. Contraste independiente: calendario de Despegar 2027 (16 feriados, 24/3 mié, 26/3 vie, 1/5 sáb, 25/5 mar, 11/10 lun, 20/11 sáb, 8/12 mié, 25/12 sáb). Plazo art. 7: 50 días antes de fin de año = 11/11; Decreto 1027/2024 BO 21/11/2024 (+10 días), Res. JGM 164/2025 BO 26/12/2025 (+45); sin norma 2027 al 18/12 (+37); revisión de títulos del BO 9/11-18/12/2026 sin hallazgo."
+    },
     {
       "id": "2026-12-17-dos-trabajos-37-por-ciento-mas-por-mes-19-mas-horas",
       "titulo": "Con dos trabajos se cobra 37% más por mes, pero se trabaja 19% más",

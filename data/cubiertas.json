@@ -11609,6 +11609,22 @@
       "estado": "descartada",
       "tema": "descartes de la corrida de redaccion del 18/12/2026 07:00 (SIN_TEMA). Portadas: infobae, lanacion, ambito y cronista (WebFetch). agenda.py: ICA y mercado de trabajo 3T salen hoy 16:00 (despues de la corrida); HOY NO HAY NOTA DE EMPRESAS.",
       "angulo": "PROBADAS Y FRENADAS: (1) Pampa Energia compra a AES las participaciones en CT Guillermo Brown (100%), Termoelectrica San Martin (6,372%) y Manuel Belgrano (7,169%) (HR CNV 15/12, leido el PDF): sin precio ni monto en el documento y filtro A debil (no le cambia nada al lector comun). (2) Corporacion America compra el 100% del aeropuerto de Brasilia por US$59 M: no se hallo el documento primario (6-K) con esa cifra; solo el anuncio de junio sobre la licitacion; sin ancla. (3) Banco Masventas suspendido: ya descartado el 17/12 y sin documento nuevo hallado. (4) Superavit fiscal de noviembre y meta FMI: cubierto 16/11 y 27/09; el comunicado de noviembre 2026 no aparecio en la busqueda, sin ancla primaria. (5) Canasta de crianza noviembre: molde agotado (14/09, 16/10, 19/10). (6) Pluriempleo, reservas record, swap, riesgo pais: ya cubierto 17/12 o sin cuenta propia para el bolsillo. Retomar tras las 16:00: ICA noviembre, mercado de trabajo 3T, y el lunes EMAE octubre."
+    },
+    {
+      "fecha": "2026-12-18",
+      "estado": "en_cola",
+      "id": "2026-12-18-feriados-2027-doce-entre-semana-puentes-sin-fijar",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-18-feriados-2027-doce-entre-semana-puentes-sin-fijar.html",
+      "tema": "feriados 2027: cuántos caen entre semana y estado de los días puente (modo reserva, corrida 2 del turno 18/12/2026 07:02; plazo y calendario que tocan al trabajador; sin cubrir antes) / Ley 27.399, Decreto 614/2025, Decreto 1027/2024, Res. JGM 164/2025",
+      "angulo": "Cuenta propia: 12 feriados de ley en día de semana en 2027 contra 15 en 2026 (4 caen en fin de semana: 1/5, 20/6, 20/11, 25/12); 249 días lun-vie sin feriado contra 246; puentes sin fijar, plazo vencido el 11/11 (37 días), antecedentes tardíos (+10 y +45 días). Contraste: calendario de Despegar. Retomar si sale la norma de puentes o la definición del 20/11."
+    },
+    {
+      "fecha": "2026-12-18",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redaccion del 18/12/2026 07:02 (MODO RESERVA, corrida 2 del turno). No se barrieron portadas. agenda.py: ICA y mercado de trabajo 3T salen hoy 16:00; HOY NO HAY NOTA DE EMPRESAS (CNV: recompras, dividendos y HR ya descartados).",
+      "angulo": "PROBADA Y ELEGIDA: feriados 2027. NO ELEGIDAS: Informe sobre Bancos de octubre (el anexo xlsx del BCRA todavia termina en septiembre; el PDF 2026-10 da 404); Com. A 8513/8523 BCRA (registro de proveedores no financieros de credito: norma sin dato propio, cubierto el 26/11); plazo fijo contra inflacion (cubierto 7 veces, 24/09 a 07/12); remedios con IPC de noviembre (cubierto 15/10, sin angulo nuevo); ICC en dolares (una sola fuente, retomable). Retomar tras las 16:00: ICA noviembre, mercado de trabajo 3T, y el lunes EMAE octubre."
     }
   ]
 }
