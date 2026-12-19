@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-19T17:19:20-03:00",
+    "actualizado": "2026-12-19T19:37:14-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-19-masventas-perdio-3718-millones-antes-suspension",
+      "titulo": "Masventas perdió $3.718 millones en nueve meses antes de que el BCRA lo suspendiera",
+      "bajada": "El Banco Central suspendió al Banco Masventas desde el cierre del 17 de diciembre, pero el balance de septiembre que publica el propio BCRA ya mostraba una pérdida de $3.718 millones en nueve meses, un patrimonio 30% más chico que en diciembre y préstamos que se habían duplicado mientras los depósitos crecían apenas 10%. Según el BCRA, los depósitos están garantizados (menos los de los accionistas) y los absorbería el Galicia.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "$3.718 millones",
+      "numero_label": "lo que perdió el Banco Masventas entre enero y septiembre de 2026, según el balance publicado por el BCRA; el patrimonio neto cayó 30% desde diciembre",
+      "fecha": "2026-12-19",
+      "hora": "19:30",
+      "archivo": "articulos/2026-12-19-masventas-perdio-3718-millones-antes-suspension.html",
+      "verificacion": "verificada",
+      "fuentes": 6,
+      "lectura": "30 seg → 5 min",
+      "numero_fuente": "BCRA Informacion de Entidades Financieras sep-2026 (202609e.pdf) p.230: resultado integral acumulado del periodo -3.717,9 M; patrimonio neto 6.986,6 (dic-25) -> 4.920,4 (sep-26) = -29,6%; prestamos sector privado 11.101,7 -> 22.802,6 (+105%); depositos privados 20.095,4 -> 22.177,9 (+10%); p.231 indicadores: ROE -77,76% (sistema 8,72%), irregular 11,26% (6,94%), previsiones/irregular 66,19% (88,36%), apalancamiento 6,7 (3,2), tasa implicita depositos 20,32% (12,24%). Comunicacion B 13275 (17/12/2026): suspension total desde cierre 17/12 y excepciones (no menciona 30 dias ni Galicia: datos del BCRA via infobae y Ambito, coinciden en ~8.000 cuentas; balance sep: 8.096; activos 38.066 y pasivos 33.145 vs 37.000/32.000 de la prensa). Garantia $50.000.000 Com. A 8407 vigente 01/04/2026. Fondo SEDESA 30/09 $10.506.155 M, 31/10 $10.725.700 M. Calculos propios: ver nota."
+    },
     {
       "id": "2026-12-19-mora-octubre-impagos-fuera-de-balance",
       "titulo": "Según el BCRA, sin los impagos sacados del balance la mora de octubre habría subido",

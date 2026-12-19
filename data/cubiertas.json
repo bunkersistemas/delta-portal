@@ -11673,6 +11673,15 @@
       "fecha": "2026-12-19",
       "estado": "publicada",
       "articulo_id": "2026-12-19-mora-octubre-impagos-fuera-de-balance"
+    },
+    {
+      "fecha": "2026-12-19",
+      "estado": "en_cola",
+      "id": "2026-12-19-masventas-perdio-3718-millones-antes-suspension",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-19-masventas-perdio-3718-millones-antes-suspension.html",
+      "tema": "suspension del Banco Masventas por el BCRA (Com. B 13275, 17/12/2026; infobae y Ambito 19/12) y lo que decia su balance publico de septiembre 2026 / perdida acumulada -3.717,9 M, patrimonio -30%, prestamos +105%",
+      "angulo": "Cuenta propia desde el Informe de Entidades Financieras sep-2026: perdida de 9 meses, patrimonio neto -29,6% desde dic-25, prestamos al sector privado +105% contra depositos +10% (personales 6,8 veces), indicadores contra el sistema (irregular 11,26 vs 6,94; ROE -77,8 vs 8,7; previsiones 66 vs 88), fondo de garantia 474 veces los depositos privados del banco. No se afirma insolvencia (el BCRA dice que no lo esta). Retomable cuando se concrete el traspaso a Galicia o salga el balance de octubre."
     }
   ]
 }

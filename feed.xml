@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 17:19:00 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:37:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>Masventas perdió $3.718 millones en nueve meses antes de que el BCRA lo suspendiera</title>
+      <link>https://coninteres.com/articulos/2026-12-19-masventas-perdio-3718-millones-antes-suspension.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-19-masventas-perdio-3718-millones-antes-suspension.html</guid>
+      <pubDate>Sat, 19 Dec 2026 19:30:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>El Banco Central suspendió al Banco Masventas desde el cierre del 17 de diciembre, pero el balance de septiembre que publica el propio BCRA ya mostraba una pérdida de $3.718 millones en nueve meses, un patrimonio 30% más chico que en diciembre y préstamos que se habían duplicado mientras los depósitos crecían apenas 10%. Según el BCRA, los depósitos están garantizados (menos los de los accionistas) y los absorbería el Galicia.</description>
+      <ci:numero>$3.718 millones</ci:numero>
+      <ci:numeroEtiqueta>lo que perdió el Banco Masventas entre enero y septiembre de 2026, según el balance publicado por el BCRA; el patrimonio neto cayó 30% desde diciembre</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-19-masventas-perdio-3718-millones-antes-suspension.png" length="70710" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-19-masventas-perdio-3718-millones-antes-suspension.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>Según el BCRA, sin los impagos sacados del balance la mora de octubre habría subido</title>
       <link>https://coninteres.com/articulos/2026-12-19-mora-octubre-impagos-fuera-de-balance.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>hogares de la Ciudad que no ganan lo que pide el banco para la cuota de un hipotecario a 30 años por un dos ambientes usado</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-07-seis-de-cada-diez-hogares-portenos-no-ganan-hipotecario.png" length="61037" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-07-seis-de-cada-diez-hogares-portenos-no-ganan-hipotecario.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>Ir al médico particular sube más que la inflación por tercer año seguido</title>
-      <link>https://coninteres.com/articulos/2026-12-07-medico-particular-sube-mas-que-inflacion-tercer-ano.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-07-medico-particular-sube-mas-que-inflacion-tercer-ano.html</guid>
-      <pubDate>Mon, 07 Dec 2026 08:30:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>Las consultas médicas y odontológicas y los análisis que se pagan de bolsillo subieron más que el resto de los precios en cada uno de los últimos tres años, después de haber perdido contra la inflación seis años seguidos en el Gran Buenos Aires. En la Ciudad de Buenos Aires aumentaron 41,0% entre octubre de 2025 y octubre de 2026, contra una inflación de 32,5%, según el índice porteño; en el Gran Buenos Aires, con los índices del INDEC, 42,3% contra 33,0%. Los remedios, en el mismo período, subieron menos que la inflación.</description>
-      <ci:numero>41,0%</ci:numero>
-      <ci:numeroEtiqueta>suba en un año de las consultas médicas y odontológicas y los análisis pagados de bolsillo en la Ciudad, octubre de 2026 (inflación: 32,5%)</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-07-medico-particular-sube-mas-que-inflacion-tercer-ano.png" length="56021" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-07-medico-particular-sube-mas-que-inflacion-tercer-ano.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>
