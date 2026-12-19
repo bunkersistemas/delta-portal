@@ -11650,6 +11650,22 @@
       "archivo": "cola/2026-12-18-desocupados-266-mil-mas-gran-mayoria-ya-habia-trabajado.html",
       "tema": "desocupacion 3T 2026 (INDEC EPH, 18/12/2026): 8,3% y 266.000 desocupados mas en 31 aglomerados, con apertura por ocupacion anterior y contraste SIPA (corrida 17:00)",
       "angulo": "Dato del dia en todas las portadas (infobae, ambito). Aporte propio: personas en vez de tasa (1.224,2 vs 958,0 mil), apertura por ocupacion anterior (estimacion, cota >=208 mil de 266), significancia con IC (desocupados si, ocupados no) y contraste SIPA (-135.200 asalariados privados registrados jul-sep). NO afirmado: caida del empleo total (no significativa), cifra de 1,8-1,9 millones de la prensa (total urbano, no recalculable), formal/informal de la ocupacion anterior. Cuadros en _privado/eph_12_26.xls; scripts _privado/gen_eph3t.py. Informe de prensa PDF del INDEC no hallado: se usan los cuadros."
+    },
+    {
+      "fecha": "2026-12-19",
+      "estado": "en_cola",
+      "id": "2026-12-19-runa-transferir-usado-registro-20-menos",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-19-runa-transferir-usado-registro-20-menos.html",
+      "tema": "RUNA Ciudadano: transferencia de autos usados entre particulares desde el 04/01/2027 (anuncio del Ministerio de Justicia 18/12/2026; infobae portada, Los Andes, Rosario3); arancel 0,8% (mínimo 26 MRPA) contra 1% (mínimo 32) de la Res. MJ 586/2026",
+      "angulo": "ángulo distinto de la nota del 02/12 (motos 0 km): la cuenta para quien vende o compra un usado. Ahorro = 0,2% del valor de tabla; por debajo de ~3.200-3.250 MRPA (~$3,4 M) el ahorro es fijo (6 MRPA, $6.240-$6.540); ejemplos de la tabla DNRPA 01/12/2026; cédula solo digital; valor = mayor entre tabla y formulario 08. Sin norma propia de RUNA Ciudadano: fecha por el Ministerio vía prensa."
+    },
+    {
+      "fecha": "2026-12-19",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redacción del 19/12/2026 12:00 (pasó la primera candidata probada: RUNA Ciudadano). Portadas: infobae, La Nación, ámbito, Cronista, iProfesional con WebFetch (Clarín bloqueado). agenda.py: sin publicación oficial hoy (sábado); nota de EMPRESAS: ninguna hoy.",
+      "angulo": "Lista: (1) RUNA Ciudadano [infobae; Rosario3, Los Andes]: ELEGIDA. (2) Pampa Energía financiamiento proyecto urea [La Nación; HR CNV 16/12]: la página del HR de la CNV no abre sin sesión y el tema ya salió tres veces (urea 09/11, Profertil); sin cifra propia. (3) desocupación 8,3% y superávit comercial de noviembre [todas las portadas]: ya publicada la desocupación el 18/12; el comercio exterior es dato sin documento leído. (4) Ganancias y Monotributo 2027 con inflación de diciembre de 1,5% [ámbito]: proyección sin norma, ARCA no publicó las escalas. (5) AUH enero 2027 [La Nación]: molde agotado de monto y aumento. (6) jubilados con fórmulas de Macri y Alberto [Cronista]: ya cubierto por contrafactual de movilidad, sin dato nuevo. (7) ingreso disponible, mora bancaria, paro de la CGT, Ley Hojarasca, Super RIGI: no pasan el filtro 2b (sin documento propio o sin cuenta para el lector)."
     }
   ]
 }

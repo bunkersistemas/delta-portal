@@ -1,11 +1,47 @@
 {
-  "generado": "2026-12-18T17:00",
+  "generado": "2026-12-19T12:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3604880",
+      "fuente": "CNV",
+      "fecha": "2026-12-18T19:13",
+      "entidad": "CABLEVISIÓN HOLDING S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN FINANCIERA - COBRO DE DIVIDENDOS DE LA SUBSIDIARIA TELECOM ARGENTINA S.A.",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/CF4868D8-FE7A-4F81-9937-D6E0F00C972F"
+    },
+    {
+      "id": "cnv-3604904",
+      "fuente": "CNV",
+      "fecha": "2026-12-18T18:45",
+      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS.",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/7D5E4079-1130-4701-B137-4898CA4C8518"
+    },
+    {
+      "id": "cnv-3604896",
+      "fuente": "CNV",
+      "fecha": "2026-12-18T18:34",
+      "entidad": "BANCO MACRO SA",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/130524AC-43AD-4670-A3B6-4F9E8A1E8738"
+    },
+    {
+      "id": "cnv-3604847",
+      "fuente": "CNV",
+      "fecha": "2026-12-18T18:05",
+      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA MODIFICACIÓN DEL PROGRAMA DE ADQUISICIÓN DE ACCIONES PROPIAS 2026",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/0158597A-6116-4940-8511-7190647AE8E7"
+    },
     {
       "id": "cnv-3604776",
       "fuente": "CNV",
@@ -1565,51 +1601,6 @@
       "tipo": "hecho",
       "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICIÓN DE ACCIONES PROPIAS EN LOS TÉRMINOS DEL ARTÍCULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE LA CNV",
       "url": "https://aif2.cnv.gov.ar/Presentations/publicview/80C39E4C-668D-482C-89F0-B1B3CF129EB3"
-    },
-    {
-      "id": "cnv-3594797",
-      "fuente": "CNV",
-      "fecha": "2026-11-18T18:34",
-      "entidad": "BANCO MACRO SA",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/59A1A7C1-A218-4D26-9504-FF5FC519E6D6"
-    },
-    {
-      "id": "cnv-3594793",
-      "fuente": "CNV",
-      "fecha": "2026-11-18T18:22",
-      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/2E4F2229-371B-4609-8C6F-830C5FD0582B"
-    },
-    {
-      "id": "cnv-3594771",
-      "fuente": "CNV",
-      "fecha": "2026-11-18T17:59",
-      "entidad": "LOS GROBO AGROPECUARIA S.A",
-      "tipo": "judicial",
-      "descripcion": "INFORMACIÓN FINANCIERA - PRESENTACIÓN DE PROPUESTA DE ACUERDO PREVENTIVO EN EL CONCURSO PREVENTIVO",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/9E72CE16-4E66-424D-8604-65ABD88C6214"
-    },
-    {
-      "id": "cnv-3594773",
-      "fuente": "CNV",
-      "fecha": "2026-11-18T17:52",
-      "entidad": "AGROFINA S.A",
-      "tipo": "judicial",
-      "descripcion": "INFORMACIÓN FINANCIERA - PRESENTACIÓN DE PROPUESTA DE ACUERDO PREVENTIVO EN EL CONCURSO PREVENTIVO",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/0981DA1C-578D-4502-A196-419D1C77010E"
-    },
-    {
-      "id": "cnv-3593806",
-      "fuente": "CNV",
-      "fecha": "2026-11-18T11:48",
-      "entidad": "DISTRIBUIDORA DE GAS CUYANA",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - DGCU_HECHO RELEVANTE_REFORMAS DE LOS ARTÍCULOS CUARTO, VIGÉSIMO Y VIGÉSIMO SEGUNDO DEL ESTATUTO SOCIAL",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/23EA2DD7-3E8E-4A75-9355-F43A8FFB4CB8"
     }
   ],
   "anuncios": [],
@@ -1629,7 +1620,7 @@
     "sec-0000933267-26-000109": "2026-12-18",
     "sec-0001034957-26-000085": "2026-11-20",
     "sec-0001034957-26-000090": "2026-12-14",
-    "sec-0001104659-26-129793": "2026-11-18",
+    "sec-0001034957-26-000093": "2026-12-18",
     "sec-0001104659-26-130143": "2026-11-19",
     "sec-0001104659-26-130195": "2026-11-19",
     "sec-0001104659-26-130664": "2026-11-20",
@@ -1657,9 +1648,9 @@
     "sec-0001104659-26-137935": "2026-12-16",
     "sec-0001104659-26-138524": "2026-12-17",
     "sec-0001104659-26-138605": "2026-12-18",
+    "sec-0001104659-26-139184": "2026-12-18",
     "sec-0001114700-26-000087": "2026-11-24",
     "sec-0001114700-26-000091": "2026-12-04",
-    "sec-0001193125-26-466167": "2026-11-18",
     "sec-0001193125-26-467770": "2026-11-19",
     "sec-0001193125-26-469270": "2026-11-20",
     "sec-0001193125-26-470918": "2026-11-23",

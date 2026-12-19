@@ -1,14 +1,14 @@
 {
- "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
- "fecha": "2026-12-18",
- "pregunta": "En 2027, 12 de los 16 feriados nacionales caen de lunes a viernes. ¿Cuántos días de lunes a viernes sin feriado tiene el año, antes de los días puente?",
- "opciones": [
-  "249: 261 días de lunes a viernes menos 12 feriados.",
-  "245: 261 menos los 16 feriados.",
-  "261: los feriados no cambian los días de lunes a viernes."
- ],
- "correcta": 0,
- "explicacion": "Solo hay que restar los feriados que caen de lunes a viernes: 261 - 12 = 249. Restar los 16 sería contar dos veces días que ya son sábado o domingo (1 de mayo, 20 de junio, 20 de noviembre y 25 de diciembre). Y los feriados sí cambian la cuenta: en 2026 fueron 15 y quedaron 246 días.",
- "nota": "articulos/2026-12-18-feriados-2027-doce-entre-semana-puentes-sin-fijar.html",
- "leccion": ""
+  "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
+  "fecha": "2026-12-19",
+  "pregunta": "Un auto usado vale $10.051.900 en la tabla oficial. Si se transfiere por internet (RUNA), el registro cobra 0,8% del valor, con un mínimo de 26 módulos de $1.040. ¿Cuánto es el arancel?",
+  "opciones": [
+    "$80.415: el 0,8% del valor, porque supera el mínimo de 26 módulos ($27.040).",
+    "$100.519: el 1%, que es lo que se cobra en un registro.",
+    "$27.040: el mínimo de 26 módulos, que siempre se paga."
+  ],
+  "correcta": 0,
+  "explicacion": "El arancel es el mayor entre el 0,8% del valor ($80.415) y el mínimo de 26 módulos ($27.040): como el valor es alto, manda el porcentaje. En un registro serían $100.519, o sea $20.104 más. El mínimo solo manda en autos de menos de unos $3,4 millones.",
+  "nota": "articulos/2026-12-19-runa-transferir-usado-registro-20-menos.html",
+  "leccion": ""
 }

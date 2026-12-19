@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-18T17:06:50-03:00",
+    "actualizado": "2026-12-19T12:05:50-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-19-runa-transferir-usado-registro-20-menos",
+      "titulo": "Desde el 4 de enero, el registro cobra 20% menos por transferir un auto usado por internet",
+      "bajada": "El arancel por internet es 20% más bajo que en un registro, pero cuánto se ahorra depende del valor del auto: $20.104 en un Gol Trend 2015 y unos $6.000 en uno que vale menos de unos $3,4 millones. El Ministerio de Justicia anunció que desde el lunes 4 de enero de 2027 un particular puede transferir un auto o una moto usados sin ir al registro, con un arancel de 0,8% del valor de tabla en lugar de 1%.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Cuenta hecha",
+      "numero": "−20%",
+      "numero_label": "baja del arancel del registro al transferir un auto usado por internet (RUNA): 0,8% del valor de tabla en lugar de 1%, desde el 4 de enero de 2027",
+      "fecha": "2026-12-19",
+      "hora": "12:00",
+      "archivo": "articulos/2026-12-19-runa-transferir-usado-registro-20-menos.html",
+      "verificacion": "verificada",
+      "fuentes": 7,
+      "lectura": "30 seg → 5 min",
+      "numero_fuente": "Res. MJ 586/2026 (BO 02/12/2026) anexo I, arancel 2D: 0,80% del valor con mínimo 26 MRPA, contra 2A: 1% con mínimo 32 MRPA (sin cambio respecto del anexo de la Res. 412/2026, BO 31/08/2026); 0,8/1 = 0,8. Contraste: tabla de valuación DNRPA 01/12/2026 (VW Gol Trend 1.6 2015 $10.051.900: 1% $100.519 vs 0,8% $80.415, diferencia $20.104 con MRPA $1.040) y anuncio del Ministerio reproducido por Rosario3 y Los Andes (0,8%, mínimos 26 y 32, inicio 04/01/2027)."
+    },
     {
       "id": "2026-12-18-desocupados-266-mil-mas-gran-mayoria-ya-habia-trabajado",
       "titulo": "Hay 266.000 desocupados más que hace un año, y la gran mayoría ya había trabajado",

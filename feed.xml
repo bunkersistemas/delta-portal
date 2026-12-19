@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 17:07:00 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:06:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>Desde el 4 de enero, el registro cobra 20% menos por transferir un auto usado por internet</title>
+      <link>https://coninteres.com/articulos/2026-12-19-runa-transferir-usado-registro-20-menos.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-19-runa-transferir-usado-registro-20-menos.html</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>El arancel por internet es 20% más bajo que en un registro, pero cuánto se ahorra depende del valor del auto: $20.104 en un Gol Trend 2015 y unos $6.000 en uno que vale menos de unos $3,4 millones. El Ministerio de Justicia anunció que desde el lunes 4 de enero de 2027 un particular puede transferir un auto o una moto usados sin ir al registro, con un arancel de 0,8% del valor de tabla en lugar de 1%.</description>
+      <ci:numero>−20%</ci:numero>
+      <ci:numeroEtiqueta>baja del arancel del registro al transferir un auto usado por internet (RUNA): 0,8% del valor de tabla en lugar de 1%, desde el 4 de enero de 2027</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-19-runa-transferir-usado-registro-20-menos.png" length="64070" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-19-runa-transferir-usado-registro-20-menos.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>Hay 266.000 desocupados más que hace un año, y la gran mayoría ya había trabajado</title>
       <link>https://coninteres.com/articulos/2026-12-18-desocupados-266-mil-mas-gran-mayoria-ya-habia-trabajado.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>cuánto menos compra el sueldo privado en blanco promedio que en 2017 (enero a mayo de cada año, todo el país)</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-06-sueldo-en-blanco-compra-menos-que-2017-salvo-neuquen.png" length="58951" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-06-sueldo-en-blanco-compra-menos-que-2017-salvo-neuquen.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>Sin moratoria, hay 28,7% menos jubiladas de 60 y 61 años que hace un año</title>
-      <link>https://coninteres.com/articulos/2026-12-06-sin-moratoria-jubiladas-60-61-caen-29-por-ciento.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-06-sin-moratoria-jubiladas-60-61-caen-29-por-ciento.html</guid>
-      <pubDate>Sun, 06 Dec 2026 17:50:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>Las mujeres de 60 y 61 años son más que hace un año, pero las jubiladas de esa edad son menos: en septiembre de 2026 la ANSES pagaba 141.886 jubilaciones a ese grupo, 57.003 menos que un año antes. Son las que cumplieron 60 después de que venció la moratoria, en marzo de 2025. Entre los varones el cambio se ve en otro lado: a los 65 y 66 años, más de uno de cada cinco ya no cobra una jubilación sino la PUAM, que paga el 80% de la mínima: $363.037 en diciembre.</description>
-      <ci:numero>-28,7%</ci:numero>
-      <ci:numeroEtiqueta>cuánto bajaron las jubilaciones de la ANSES de mujeres de 60 y 61 años, de septiembre de 2025 a septiembre de 2026</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-06-sin-moratoria-jubiladas-60-61-caen-29-por-ciento.png" length="62996" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-06-sin-moratoria-jubiladas-60-61-caen-29-por-ciento.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>
