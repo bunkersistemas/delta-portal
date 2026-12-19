@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-19T12:05:50-03:00",
+    "actualizado": "2026-12-19T17:19:20-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-19-mora-octubre-impagos-fuera-de-balance",
+      "titulo": "Según el BCRA, sin los impagos sacados del balance la mora de octubre habría subido",
+      "bajada": "La mora del crédito bancario bajó 0,21 puntos en octubre, de 7,50% a 7,28%. Pero el propio Banco Central estima que el pasaje de préstamos impagos a partidas fuera de balance le restó 0,38 puntos: sin ese movimiento, la mora habría quedado cerca de 7,66%, por encima de septiembre. Una parte de la mejora es real (entran menos préstamos en mora); otra, contable.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "0,21 puntos",
+      "numero_label": "lo que bajó la mora bancaria en octubre de 2026, de 7,50% a 7,28%; el BCRA estima que los impagos sacados del balance le restaron 0,38 puntos",
+      "fecha": "2026-12-19",
+      "hora": "17:00",
+      "archivo": "articulos/2026-12-19-mora-octubre-impagos-fuera-de-balance.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 5 min",
+      "numero_fuente": "BCRA Informe sobre Bancos oct-2026 (informe-bancos-2026-10.pdf) p.3 y p.7: irregularidad credito al sector privado 7,28% (-0,21 p.p.), nota 3 p.7: pasaje de cartera irregular a partidas fuera de balance, impacto estimado 0,38 p.p. en el mes (ESTIMACION del BCRA, no recalculable); sep-2026 7,50% (informe-bancos-2026-09.pdf p.3 y 7: \"en gran medida\" sin cifra). Recalculo anexo xlsx hoja Calidad de Cartera fila 9: sep 7,4988, oct 7,2849 (dif 0,214); numerador real -2,83% x 7,50 = 0,21. Cuenta propia: 7,28+0,38 = 7,66 > 7,50. PDE total 1,95% (-0,09, menor desde ago-25), familias 3,14%. Refinanciado 4% del credito a familias y 25,4% de lo irregular (promedios 10 anos 1% y 16%, informe sep p.7). Contraste: BBVA Argentina 6-K 3T26 (SEC, bbarpr3q26_6k.htm): NPL 6,09%->5,55%, write-offs 274.935 M vs 240.887 (2T26) y 83.779 (3T25), 1,46% vs 0,48% de cartera. Mora familias 11,71% del informe NO recalculable con las lineas del anexo (suma de lineas da 8,92%): no usada como ancla. Camino: estadistica oficial recalculada + contraste."
+    },
     {
       "id": "2026-12-19-runa-transferir-usado-registro-20-menos",
       "titulo": "Desde el 4 de enero, el registro cobra 20% menos por transferir un auto usado por internet",

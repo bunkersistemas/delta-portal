@@ -11666,6 +11666,13 @@
       "id": "",
       "tema": "descartes de la corrida de redacción del 19/12/2026 12:00 (pasó la primera candidata probada: RUNA Ciudadano). Portadas: infobae, La Nación, ámbito, Cronista, iProfesional con WebFetch (Clarín bloqueado). agenda.py: sin publicación oficial hoy (sábado); nota de EMPRESAS: ninguna hoy.",
       "angulo": "Lista: (1) RUNA Ciudadano [infobae; Rosario3, Los Andes]: ELEGIDA. (2) Pampa Energía financiamiento proyecto urea [La Nación; HR CNV 16/12]: la página del HR de la CNV no abre sin sesión y el tema ya salió tres veces (urea 09/11, Profertil); sin cifra propia. (3) desocupación 8,3% y superávit comercial de noviembre [todas las portadas]: ya publicada la desocupación el 18/12; el comercio exterior es dato sin documento leído. (4) Ganancias y Monotributo 2027 con inflación de diciembre de 1,5% [ámbito]: proyección sin norma, ARCA no publicó las escalas. (5) AUH enero 2027 [La Nación]: molde agotado de monto y aumento. (6) jubilados con fórmulas de Macri y Alberto [Cronista]: ya cubierto por contrafactual de movilidad, sin dato nuevo. (7) ingreso disponible, mora bancaria, paro de la CGT, Ley Hojarasca, Super RIGI: no pasan el filtro 2b (sin documento propio o sin cuenta para el lector)."
+    },
+    {
+      "tema": "mora bancaria de octubre de 2026 y el pasaje de impagos a fuera de balance / BCRA Informe sobre Bancos oct-2026: irregularidad del credito al sector privado 7,50% -> 7,28% (-0,21 p.p.), impacto estimado del pasaje a partidas fuera de balance 0,38 p.p. (nota 3, p.7); sin el pasaje 7,66%; PDE 1,95%; refinanciaciones 4% del credito a familias y 25,4% de lo irregular; contraste BBVA 3T26 write-offs $274.935 M vs $83.779 M (3T25)",
+      "angulo": "Corrida de redaccion del 19/12/2026 17:00 (portadas: infobae \"La mora de las familias volvio a caer, pero parte de los impagos dejo de figurar en los balances\", La Nacion mora bancaria bajo en octubre). Hallazgo propio: la nota al pie del propio informe cuantifica en 0,38 p.p. el pasaje a fuera de balance, mas que la baja de 0,21; sin eso la mora habria subido. Distinto de las notas de mora del 20/07, 01/09 y 22/11 (nivel y banco por banco hasta agosto): esta es la calidad de la baja de septiembre-octubre. NO afirmado: mora de familias 11,71% (no recalculable), que algun banco oculte deudas, ni que la mejora sea falsa (PDE tambien baja). Camino: estadistica oficial recalculada + contraste (BBVA). Retomable: con la edicion de noviembre del Informe sobre Bancos (enero 2027) para ver si el impacto del pasaje se repite.",
+      "fecha": "2026-12-19",
+      "estado": "publicada",
+      "articulo_id": "2026-12-19-mora-octubre-impagos-fuera-de-balance"
     }
   ]
 }
