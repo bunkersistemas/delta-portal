@@ -11744,6 +11744,14 @@
       "archivo": "cola/2026-12-20-informalidad-suba-mayor-parte-sector-informal.html",
       "tema": "informalidad laboral por sector, 4T-2023 a 3T-2026 (modo reserva, corrida 2 del 20/12/2026: dato oficial del INDEC del 18/12 que toca el trabajo del lector; EPH cuadro 2.2). Retoma la nota del 23/09 (informalidad 2T-2026) y la del 12/10 con el dato nuevo; id nuevo.",
       "angulo": "Cuenta propia que el informe no hace: de los +2,7 puntos de informalidad desde 4T-23, 2,3 estan en el sector informal y los informales dentro del sector formal pasaron de 12,4% a 12,2%. En el ultimo ano (43,3 -> 44,1) la suba esta dentro del margen de error (IC90 se superponen): declarado. Contraste SIPA: -137 mil personas con trabajo registrado 3T-25 -> 3T-26; EPH -189 mil estimado. NO afirmado: causas del pasaje, que hayan salido de empleos registrados, definicion del sector informal. Scripts _privado/gen_informal.py y manifiestos_informal.py."
+    },
+    {
+      "fecha": "2026-12-20",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redaccion del 20/12/2026 07:00 (SIN_TEMA). Portadas: infobae, La Nacion y ambito (WebFetch). agenda.py: nada oficial hasta el EMAE del 21/12 16:00; HOY NO HAY NOTA DE EMPRESAS (CNV: recompras, dividendos, HR de Camuzzi, Pampa urea, Telecom ya descartados).",
+      "angulo": "PROBADAS Y FRENADAS: (1) 530.000 adhesiones al Regimen Simplificado de Ganancias (dolares del colchon; La Nacion 19/12, 'datos a los que accedio'): sin documento primario con la cifra, no llega a CONFIRMADO. (2) Mora de familias y creditos fuera de balance: publicada el 19/12. (3) Cupo 2027 de autos electrificados sin arancel: ya frenada 01:30 (sin texto oficial). (4) Servicios publicos +6,4%, Ganancias/Monotributo 2027, jubilacion maxima, plazo fijo vs inflacion, riesgo pais, 2001, pobreza Salvia, recompra de deuda, FMI: molde agotado, saturado o sin cuenta propia. Retomar el lunes con EMAE octubre (21/12), balanza de pagos (22/12) y EPH ingresos (23/12).",
+      "motivo_descarte": "SIN_TEMA: ninguna candidata nueva pasa el filtro 2b con cifra ancla verificable"
     }
   ]
 }

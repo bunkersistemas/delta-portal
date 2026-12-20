@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19T23:30",
+  "generado": "2026-12-20T07:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
@@ -1574,33 +1574,6 @@
       "tipo": "balance",
       "descripcion": "6-K 6-K 1 irsaiq27.htm IRSA1QFY27 irsaiq27 IRSA Inversiones y Representaciones Sociedad Anónima Unaudited Condensed Interim Consolidated Financial Statements as of September 30, 2026 a",
       "url": "https://www.sec.gov/Archives/edgar/data/933267/000093326726000086/irsaiq27.htm"
-    },
-    {
-      "id": "cnv-3595129",
-      "fuente": "CNV",
-      "fecha": "2026-11-19T20:07",
-      "entidad": "CIA. DE TRANSPORTE DE ENERGIA ELECTRICA",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - HECHO RELEVANTE_ ADQUISICIÓN DE ACCIONES PROPIAS",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/5804BC58-1088-4D56-948E-43319EE33F3C"
-    },
-    {
-      "id": "cnv-3595117",
-      "fuente": "CNV",
-      "fecha": "2026-11-19T18:56",
-      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/687A36A2-70A3-4131-BE8C-ED4BA0444D42"
-    },
-    {
-      "id": "cnv-3595115",
-      "fuente": "CNV",
-      "fecha": "2026-11-19T18:47",
-      "entidad": "BANCO MACRO SA",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICIÓN DE ACCIONES PROPIAS EN LOS TÉRMINOS DEL ARTÍCULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE LA CNV",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/80C39E4C-668D-482C-89F0-B1B3CF129EB3"
     }
   ],
   "anuncios": [],
@@ -1621,8 +1594,6 @@
     "sec-0001034957-26-000085": "2026-11-20",
     "sec-0001034957-26-000090": "2026-12-14",
     "sec-0001034957-26-000093": "2026-12-18",
-    "sec-0001104659-26-130143": "2026-11-19",
-    "sec-0001104659-26-130195": "2026-11-19",
     "sec-0001104659-26-130664": "2026-11-20",
     "sec-0001104659-26-131670": "2026-11-24",
     "sec-0001104659-26-132135": "2026-11-25",
@@ -1651,7 +1622,6 @@
     "sec-0001104659-26-139184": "2026-12-18",
     "sec-0001114700-26-000087": "2026-11-24",
     "sec-0001114700-26-000091": "2026-12-04",
-    "sec-0001193125-26-467770": "2026-11-19",
     "sec-0001193125-26-469270": "2026-11-20",
     "sec-0001193125-26-470918": "2026-11-23",
     "sec-0001193125-26-473127": "2026-11-24",
