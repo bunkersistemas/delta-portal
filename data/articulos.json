@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-19T23:56:03-03:00",
+    "actualizado": "2026-12-20T01:50:08-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-20-informalidad-suba-mayor-parte-sector-informal",
+      "titulo": "La mayor parte de la suba de la informalidad laboral vino del sector informal",
+      "bajada": "De los 2,7 puntos que subió la informalidad laboral desde fines de 2023, 2,3 corresponden a ocupados del sector informal. En el tercer trimestre de 2026, 44,1 de cada 100 ocupados de los 31 aglomerados trabajaba sin aportes ni registro, según la EPH del INDEC; a fines de 2023 eran 41,4. Los informales dentro del sector formal pasaron de 12,4% a 12,2%.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "2,3 de 2,7",
+      "numero_label": "puntos de la suba de la informalidad laboral desde fines de 2023 corresponden al sector informal (EPH, 3T-2026)",
+      "fecha": "2026-12-20",
+      "hora": "02:10",
+      "archivo": "articulos/2026-12-20-informalidad-suba-mayor-parte-sector-informal.html",
+      "verificacion": "verificada",
+      "fuentes": 4,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "INDEC EPH mercado de trabajo 3T-2026 (18/12/2026), cuadros_tasas_indicadores_eph_12_26.xls cuadro 2.2: informalidad 41,4 (4T-23) -> 44,1 (3T-26) = +2,7; sector informal 20,9 -> 23,2 = +2,3; informales en sector formal 12,4 -> 12,2; hogares 4,9 -> 5,1; ns/nr sector 3,2 -> 3,6. Recalculo: 5.943/13.469 mil = 44,12% (coeficientes_variacion_mdt_12_26.xlsx); cuadro 2.3 23,2/(100-3,6)=24,07 vs 24,1; cuadro 2.1 19,7/44,6=44,2. IC90 informalidad 3T-26 43,0-45,3; 3T-25 42,2-44,4. Contraste: SIPA T.1 serie original, promedio jul-sep 12.865 mil (2025) vs 12.728 mil (2026) = -137 mil; EPH ocupados sin empleo informal 7.715 -> 7.526 mil = -189 mil (est.). La apertura por sector solo la mide la EPH: sin contraste independiente, declarado en la nota."
+    },
     {
       "id": "2026-12-19-estado-2023-faltaban-7-por-cada-100-2025-sobraron-5",
       "titulo": "En 2023 al Estado le faltaban $7 por cada $100 que cobraba; en 2025 le sobraron $5",
