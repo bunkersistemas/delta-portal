@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-19T21:23:48-03:00",
+    "actualizado": "2026-12-19T23:56:03-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-19-estado-2023-faltaban-7-por-cada-100-2025-sobraron-5",
+      "titulo": "En 2023 al Estado le faltaban $7 por cada $100 que cobraba; en 2025 le sobraron $5",
+      "bajada": "De cada $100 que Nación, provincias y municipios cobraron en impuestos y aportes, al Estado le sobraron $5,4 en 2025 después de pagar prestaciones y gastos corrientes; en 2023 le faltaban $6,8, según las cuentas que publicó el INDEC. El giro no vino de cobrar más, porque los impuestos pasaron de 19,1% a 19,4% del PIB: casi todo vino del gasto.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "$5,4",
+      "numero_label": "de cada $100 cobrados en impuestos y aportes le sobraron al Estado en 2025, antes de invertir; en 2023 le faltaban $6,8",
+      "fecha": "2026-12-19",
+      "hora": "23:50",
+      "archivo": "articulos/2026-12-19-estado-2023-faltaban-7-por-cada-100-2025-sobraron-5.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "INDEC cuentas por sectores institucionales (3/12/2026), cuadro 1: ahorro bruto 2025 12.598.291 M / (D2-D3 121.454.687 + D5 43.533.680 + D61 68.794.341 = 233.782.709) = 5,39; 2023 -3.423.700 / 50.719.029 = -6,75. Recalculo desde cuentas_sectores_institucionales.xls C1. Contrastes: Hacienda SPN 2025 superavit financiero 1.453.819 M vs INDEC central prestamo neto 1.609.514 M; Presupuesto Abierto 2025 prestaciones seg. social 56.586.050 + unidades familiares 18.306.267 = 74.892.317 vs INDEC D62 central 74.748.920; ARCA aportes y contribuciones 46.816.101 vs INDEC D61 central 47.052.431. Impuestos: ARCA 138,9 billones vs INDEC central 128,6 (netos de subvenciones), no descompuesto."
+    },
     {
       "id": "2026-12-19-salario-minimo-2001-superaba-canasta-pobreza-hoy-no",
       "titulo": "En 2001 el salario mínimo superaba la canasta de pobreza de un adulto; hoy no la alcanza",
