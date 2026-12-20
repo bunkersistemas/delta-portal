@@ -11803,6 +11803,22 @@
       "id": "",
       "tema": "descartes de la corrida de redaccion del 20/12/2026 17:02 (MODO RESERVA, corrida 2; FRENAR por verificacion). Portadas no barridas.",
       "angulo": "PROBADAS Y FRENADAS: (1) Ley Impositiva bonaerense 2027 y VFH 2027 de AGIP (para ABL): rebuscadas el 20/12, siguen sin publicarse (ultima ley en normas.gba.gob.ar del 02/12; AGIP solo tiene la Res. 599/25); sin ancla. (2) Costo de la construccion en dolares: ya publicado el 18/10. (3) Ocupados que buscan otro trabajo (EPH 3T): sin contraste independiente. (4) Hipotecarios y escrituras: cubiertos en 05/12 y varias veces antes. (5) Cupo de autos sin arancel: falla filtro A. Retomar: ley PBA y VFH 2027 cuando salgan; lunes EMAE (21/12), balanza de pagos (22/12), EPH ingresos (23/12)."
+    },
+    {
+      "fecha": "2026-12-20",
+      "estado": "en_cola",
+      "id": "2026-12-20-asalariados-de-75-a-71-de-cada-100-ocupados",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-20-asalariados-de-75-a-71-de-cada-100-ocupados.html",
+      "tema": "composicion del empleo por categoria ocupacional, 3T-2023 a 3T-2026 (modo reserva, corrida 3 del 20/12/2026: dato oficial del INDEC del 18/12 que toca el trabajo del lector; EPH cuadro 1.5): asalariados 74,8% -> 70,8% de los ocupados, cuenta propia 21,6% -> 24,8%",
+      "angulo": "Cuenta propia que el informe no hace: personas por categoria (porcentaje x ocupados del cuadro 1.3): asalariados -485 mil, cuentapropistas +447 mil (estimado). Ancla = asalariados 70,8% con contraste SIPA (-418 mil asalariados registrados, jul-sep). La suba de cuentapropistas NO tiene contraste (SIPA: aut+mono +199 mil, monotributo social -392 mil sin explicacion en la planilla): declarado, no es ancla. IC90 2026 declarado; sin IC de 2023. No afirmado: causas ni pasaje de asalariado a cuenta propia. Scripts _privado/cp_calc4.py y cp_nota.py. Complementa la nota del 20/12 de informalidad (otra tabla, otro angulo)."
+    },
+    {
+      "fecha": "2026-12-20",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redaccion del 20/12/2026 17:03 (MODO RESERVA, corrida 3 del turno; pasó la candidata de categoria ocupacional EPH + SIPA). Portadas no barridas.",
+      "angulo": "PROBADA Y ELEGIDA: composicion del empleo (asalariados vs cuenta propia, EPH cuadro 1.5 + SIPA). NO ELEGIDAS: canasta de crianza noviembre (cubierta 14/09, 16/10, 19/10, 28/10), ICC en dolares (una sola fuente, filtro A debil), ocupados que buscan otro trabajo (sin contraste independiente, ya frenada hoy). Retomar el lunes con EMAE octubre (21/12), balanza de pagos (22/12) y EPH ingresos (23/12)."
     }
   ]
 }
