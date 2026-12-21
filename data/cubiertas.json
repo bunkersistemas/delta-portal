@@ -11850,6 +11850,14 @@
       "angulo": "agenda.py: EMAE octubre sale hoy 16:00 (aun no publicado a las 07:00, sin dato primario). Candidatas: (1) aumento jubilaciones enero 2027 (1,52%, minima 460.694): resolucion ANSES no publicada, solo medios, y molde agotado: no llega a CONFIRMADO. (2) 530.000 adhesiones dolares del colchon: ya frenada el 19/12 por falta de documento primario. (3) Ingresos Brutos PBA a cinco sectores industriales (ambito): sin norma primaria localizada, no verificable. (4) canasta de servicios publicos +6,4% dic / 1.016% desde dic-2023 (ambito) e Infobae $310.000 hogar AMBA: cifras de consultora, tarifas ya cubiertas el 16/12. (5) recompra de deuda / swap China / riesgo pais: recompra ya publicada el 08/12, resto sin angulo propio. Empresas: CNV sin balance ni hecho con material propio (recompras, dividendos de rutina). Ninguna cumple A y B del filtro 2b con documento primario.",
       "fecha": "2026-12-21",
       "estado": "descartada"
+    },
+    {
+      "fecha": "2026-12-21",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redaccion del 21/12/2026 07:02 (MODO RESERVA, corrida 2; FRENAR por verificacion). Portadas no barridas. agenda.py: EMAE octubre sale hoy 16:00 (aun sin dato); HOY NO HAY NOTA DE EMPRESAS (CNV: recompras, dividendos, HR ya descartados).",
+      "angulo": "PROBADAS Y FRENADAS: (1) Ocupados que buscan otro trabajo (EPH 3T): los microdatos EPH_usu_3_Trim_2026 siguen sin publicarse (INDEC devuelve HTML) y la ETOI 3T-26 de IDECBA no aparece indexada: sigue sin contraste independiente. (2) Seguro de desempleo octubre (retomar nota del 17/10): la pagina BESS sigue en la edicion de septiembre (xlsx 10-2026 y 11-2026 dan 404). (3) Beneficiarios del seguro de desempleo por provincia (boletin_provincias_desempleo_2026.xlsx, mayo 2026: 113.989 en total; Chubut 3.105 vs promedio 2025 1.987, Tierra del Fuego 1.463 vs 740): compara un mes contra un promedio anual, sin base de mayo 2025 (boletin 2025 da 404) ni contraste independiente. (4) Tarjeta Alimentar/AUH, recaudacion, autos y motos, tarjetas y creditos: cubiertos en noviembre-diciembre. Retomar: EMAE octubre 21/12 16:00, balanza de pagos 22/12, EPH ingresos 23/12; microdatos EPH 3T cuando salgan.",
+      "motivo_descarte": "FRENAR: ninguna candidata llega a CONFIRMADO (sin contraste independiente o sin dato nuevo)"
     }
   ]
 }
