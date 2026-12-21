@@ -11844,6 +11844,12 @@
       "tema": "descartes de la corrida de redaccion del 20/12/2026 21:01 (MODO RESERVA, corrida 2 del turno; la de las 21:00 termino SIN_TEMA; paso la candidata de empleo industrial SIPA + IPI). Portadas no barridas.",
       "angulo": "PROBADA Y ELEGIDA: empleo asalariado registrado de la industria (SIPA sep-26) contra IPI. NO ELEGIDAS: ocupados que buscan otro trabajo (EPH 3T): el contraste de IDECBA/CABA 3T-26 no esta publicado y el de 2T-26 solo esta en prensa (presion 14,8% de la PEA, sin documento primario leido); retomable cuando salga la ETOI 3T de CABA. ICA noviembre (superavit 27.876 M, terminos del intercambio +3.833 M, cantidades importadas -9,8%): comercio exterior ya cubierto el 03/11, 19/10 y 22/07, sin cuenta propia para el lector. Fletes de importacion (+31,8% por tonelada, China +90,9%): cubierto el 20/11. Retomar el lunes con EMAE octubre (21/12), balanza de pagos (22/12) y EPH ingresos (23/12).",
       "motivo_descarte": "ver angulo"
+    },
+    {
+      "tema": "descartes de la corrida de redaccion del 21/12/2026 07:00 (SIN_TEMA). Portadas: infobae, La Nacion, ambito (WebFetch; Clarin no cargo).",
+      "angulo": "agenda.py: EMAE octubre sale hoy 16:00 (aun no publicado a las 07:00, sin dato primario). Candidatas: (1) aumento jubilaciones enero 2027 (1,52%, minima 460.694): resolucion ANSES no publicada, solo medios, y molde agotado: no llega a CONFIRMADO. (2) 530.000 adhesiones dolares del colchon: ya frenada el 19/12 por falta de documento primario. (3) Ingresos Brutos PBA a cinco sectores industriales (ambito): sin norma primaria localizada, no verificable. (4) canasta de servicios publicos +6,4% dic / 1.016% desde dic-2023 (ambito) e Infobae $310.000 hogar AMBA: cifras de consultora, tarifas ya cubiertas el 16/12. (5) recompra de deuda / swap China / riesgo pais: recompra ya publicada el 08/12, resto sin angulo propio. Empresas: CNV sin balance ni hecho con material propio (recompras, dividendos de rutina). Ninguna cumple A y B del filtro 2b con documento primario.",
+      "fecha": "2026-12-21",
+      "estado": "descartada"
     }
   ]
 }
