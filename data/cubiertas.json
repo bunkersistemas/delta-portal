@@ -11819,6 +11819,14 @@
       "id": "",
       "tema": "descartes de la corrida de redaccion del 20/12/2026 17:03 (MODO RESERVA, corrida 3 del turno; pasó la candidata de categoria ocupacional EPH + SIPA). Portadas no barridas.",
       "angulo": "PROBADA Y ELEGIDA: composicion del empleo (asalariados vs cuenta propia, EPH cuadro 1.5 + SIPA). NO ELEGIDAS: canasta de crianza noviembre (cubierta 14/09, 16/10, 19/10, 28/10), ICC en dolares (una sola fuente, filtro A debil), ocupados que buscan otro trabajo (sin contraste independiente, ya frenada hoy). Retomar el lunes con EMAE octubre (21/12), balanza de pagos (22/12) y EPH ingresos (23/12)."
+    },
+    {
+      "fecha": "2026-12-20",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redaccion del 20/12/2026 21:00 (SIN_TEMA). Portadas: infobae, ambito, La Nacion, Cronista, iProfesional (WebFetch). agenda.py: nada oficial hasta el EMAE del 21/12 16:00; HOY NO HAY NOTA DE EMPRESAS (CNV: recompras, dividendos, HR de Camuzzi/Pampa/Fiplasto ya descartados o sin cuenta propia).",
+      "angulo": "PROBADAS Y FRENADAS: (1) Regimen Simplificado de Ganancias 530.000 adheridos: sin cifra de ARCA, ya frenada. (2) Canasta de servicios publicos +6,4%, plazo fijo vs inflacion, jubilaciones segun formulas Macri/Fernandez (movilidad ya cubierta), AUH/jubilacion enero: molde agotado o sin resolucion. (3) Cupo de autos sin arancel, Atucha III, ley textil, Ingresos Brutos PBA: falla filtro A o sin texto oficial leido. (4) Morosidad de familias, desocupacion, 2001, Masventas: ya publicados. (5) Riesgo pais, inflacion de diciembre, FMI, cepo 2027, proyecciones: sin documento primario propio. Retomar el lunes con EMAE octubre (21/12), balanza de pagos (22/12) y EPH ingresos (23/12).",
+      "motivo_descarte": "SIN_TEMA: ninguna candidata nueva pasa el filtro 2b con cifra ancla verificable"
     }
   ]
 }
