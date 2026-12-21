@@ -1,14 +1,14 @@
 {
   "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
-  "fecha": "2026-12-20",
-  "pregunta": "La informalidad laboral pasó de 41,4% a 44,1% de los ocupados entre fines de 2023 y el tercer trimestre de 2026: 2,7 puntos más. ¿Dónde está la mayor parte de esa suba?",
+  "fecha": "2026-12-21",
+  "pregunta": "La Ley 27.834, publicada hoy en el Boletín Oficial, regula las apuestas en línea. ¿Cuál de estos medios de pago admite para apostar?",
   "opciones": [
-    "En el sector informal: de 20,9% a 23,2% de los ocupados, 2,3 de los 2,7 puntos.",
-    "En empleados sin aportes dentro del sector formal: se mantuvieron cerca del 12%, no explican la suba.",
-    "En el sector hogares: de 4,9% a 5,1%, apenas 0,2 puntos."
+    "La tarjeta de crédito, con un límite diario.",
+    "La tarjeta de débito o la billetera virtual con saldo, con un tope diario igual al del cajero.",
+    "Cualquier cuenta bancaria, incluidas las que se abren para cobrar ayuda social."
   ],
-  "correcta": 0,
-  "explicacion": "El INDEC reparte a los ocupados informales según dónde trabajan. Los del sector informal subieron 2,3 puntos; los informales dentro del sector formal bajaron de 12,4% a 12,2% y el sector hogares sumó 0,2. Por eso la informalidad no es una sola cosa: la cifra total esconde que la suba está concentrada en un tipo de ocupación. Y conviene recordar el margen de error: la EPH es una encuesta, y los cambios de menos de un punto entre trimestres pueden ser ruido.",
-  "nota": "articulos/2026-12-20-informalidad-suba-mayor-parte-sector-informal.html",
+  "correcta": 1,
+  "explicacion": "El artículo 29 admite solo la tarjeta de débito y la billetera con dinero en cuenta, con un límite diario equivalente al tope de extracción en cajero que fije el banco. El artículo 31 prohíbe la tarjeta de crédito y el 30, los medios de pago asociados a cuentas abiertas a solicitud de ANSES o del ente que pague para acreditar prestaciones de ayuda social. La ley rige desde el 22 de diciembre, y el BCRA tiene 120 días desde la promulgación para tomar las medidas que garanticen su cumplimiento.",
+  "nota": "articulos/2026-12-21-apuestas-online-ley-sin-tarjeta-credito-ayuda-social.html",
   "leccion": ""
 }

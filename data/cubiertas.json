@@ -11858,6 +11858,15 @@
       "tema": "descartes de la corrida de redaccion del 21/12/2026 07:02 (MODO RESERVA, corrida 2; FRENAR por verificacion). Portadas no barridas. agenda.py: EMAE octubre sale hoy 16:00 (aun sin dato); HOY NO HAY NOTA DE EMPRESAS (CNV: recompras, dividendos, HR ya descartados).",
       "angulo": "PROBADAS Y FRENADAS: (1) Ocupados que buscan otro trabajo (EPH 3T): los microdatos EPH_usu_3_Trim_2026 siguen sin publicarse (INDEC devuelve HTML) y la ETOI 3T-26 de IDECBA no aparece indexada: sigue sin contraste independiente. (2) Seguro de desempleo octubre (retomar nota del 17/10): la pagina BESS sigue en la edicion de septiembre (xlsx 10-2026 y 11-2026 dan 404). (3) Beneficiarios del seguro de desempleo por provincia (boletin_provincias_desempleo_2026.xlsx, mayo 2026: 113.989 en total; Chubut 3.105 vs promedio 2025 1.987, Tierra del Fuego 1.463 vs 740): compara un mes contra un promedio anual, sin base de mayo 2025 (boletin 2025 da 404) ni contraste independiente. (4) Tarjeta Alimentar/AUH, recaudacion, autos y motos, tarjetas y creditos: cubiertos en noviembre-diciembre. Retomar: EMAE octubre 21/12 16:00, balanza de pagos 22/12, EPH ingresos 23/12; microdatos EPH 3T cuando salgan.",
       "motivo_descarte": "FRENAR: ninguna candidata llega a CONFIRMADO (sin contraste independiente o sin dato nuevo)"
+    },
+    {
+      "fecha": "2026-12-21",
+      "estado": "en_cola",
+      "id": "2026-12-21-apuestas-online-ley-sin-tarjeta-credito-ayuda-social",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-21-apuestas-online-ley-sin-tarjeta-credito-ayuda-social.html",
+      "tema": "Ley 27.834 de prevención de la ludopatía y regulación de apuestas en línea (BO 21/12/2026, rige desde el 22/12): medios de pago (débito y billetera con saldo, sin tarjeta de crédito ni cuentas de ayuda social), plazos de 120 días del BCRA y del Ejecutivo y multa de 500 a 1.000.000 UVA (modo reserva, corrida 3 del 21/12/2026: norma publicada hoy que toca lo que paga el lector que apuesta)",
+      "angulo": "Cuenta propia que la cobertura de la ley no hace: lectura completa del texto oficial, solo la parte de bolsillo (arts. 29 a 33) en vez de la prohibición de publicidad, calendario de plazos con fechas calculadas (17/04/2027 y 21/04/2027), multa en pesos con la UVA del día ($1,1 M a $2.250 M) y lo que la ley no define (tope diario = el del cajero de cada banco, autoridad de aplicación sin nombrar). Sin nota previa sobre esta ley; la del 08/10 trató la recaudación de ARCA por apuestas."
     }
   ]
 }

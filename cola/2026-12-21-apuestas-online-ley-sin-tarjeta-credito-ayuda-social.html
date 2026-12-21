@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<title>La nueva ley prohíbe apostar online con tarjeta de crédito o con cuentas de ayuda social — CON INTERÉS</title>
+<meta name="description" content="La Ley 27.834, publicada hoy, rige desde mañana: solo tarjeta de débito o billetera con saldo, con tope diario igual al del cajero, y ninguna cuenta de ayuda social. El BCRA tiene 120 días para hacerlo cumplir y la multa va de $1,1 millones a $2.250 millones.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#FAF8F4; --ink:#16130F; --ink-soft:#3C3833;
+    --teal:#0E7C86; --teal-deep:#0A5C63; --amber:#C4701F; --amber-bright:#E8833A;
+    --red:#C0392B; --green:#2E8B6F; --muted:#6B6560; --faint:#8A847C;
+    --grid:#E7E1D7; --rule:#DCD6CC; --card:#FFFFFF; --card-edge:#EAE4DA;
+    --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+    --sans:"Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:var(--sans);line-height:1.65;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:0 22px}
+
+  /* ---------- Draft ribbon (se quita al aprobar) ---------- */
+  .draft-ribbon{background:#7A2E12;color:#FBE7D6;font-family:var(--mono);font-size:12px;
+    letter-spacing:.03em;text-align:center;padding:9px 14px;line-height:1.4}
+  .draft-ribbon b{color:#fff;font-weight:600}
+  .borrador{background:#FBEFE4;border:1px solid #E8CBAE;border-left:3px solid var(--amber);border-radius:10px;padding:14px 16px;margin:20px 0 4px}
+  .borrador-in{font-size:14px;line-height:1.55;color:#7A4A22}
+  .borrador-in b{color:#5E3410;font-weight:600}
+
+  /* ---------- Masthead ---------- */
+  .masthead{border-bottom:2px solid var(--ink);position:sticky;top:0;background:var(--paper);z-index:50}
+  .masthead .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;max-width:960px}
+  .brand{font-family:var(--serif);font-weight:700;font-size:26px;letter-spacing:-.01em;display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+  .brand .tri{color:var(--teal);font-size:22px;transform:translateY(-1px)}
+  .brand .tag{font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;border-left:1px solid var(--rule);padding-left:8px;margin-left:2px;font-weight:500}
+  .mh-date{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.04em}
+
+  /* ---------- Article header ---------- */
+  article{padding-top:34px}
+  .kicker{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal-deep);font-weight:600;margin-bottom:16px}
+  .kicker .sep{color:var(--rule);margin:0 8px}
+  .kicker .fmt{color:var(--amber)}
+  h1{font-family:var(--serif);font-weight:700;font-size:40px;line-height:1.12;letter-spacing:-.015em;margin:0 0 18px}
+  .standfirst{font-family:var(--serif);font-size:20px;line-height:1.5;color:var(--ink-soft);font-weight:400;margin:0 0 24px}
+  .byline{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:12px 0;margin-bottom:8px}
+  .byline b{color:var(--ink);font-weight:600}
+  .byline .dot{width:3px;height:3px;border-radius:50%;background:var(--faint)}
+
+  /* ---------- Layer selector ---------- */
+  .layers{position:sticky;top:56px;background:var(--paper);z-index:40;padding:14px 0 12px;border-bottom:1px solid var(--rule);margin-bottom:8px}
+  .layers .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-bottom:8px}
+  .layer-btns{display:flex;gap:8px;flex-wrap:wrap}
+  .layer-btns button{font-family:var(--mono);font-size:12px;border:1px solid var(--rule);background:var(--card);color:var(--ink-soft);padding:7px 13px;border-radius:999px;cursor:pointer;transition:.15s;font-weight:500}
+  .layer-btns button:hover{border-color:var(--teal)}
+  .layer-btns button.active{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .layer-btns button .t{color:var(--faint);margin-left:6px}
+  .layer-btns button.active .t{color:#B9B3A9}
+
+  /* ---------- Body prose ---------- */
+  .prose p{font-size:18px;line-height:1.7;margin:0 0 22px}
+  .prose p.lead:first-letter{font-family:var(--serif);float:left;font-size:60px;line-height:.82;font-weight:700;padding:4px 10px 0 0;color:var(--teal)}
+  .block{scroll-margin-top:120px;margin:0 0 10px}
+  .block-tag{display:flex;align-items:center;gap:10px;margin:44px 0 20px}
+  .block-tag .num{font-family:var(--mono);font-weight:600;font-size:13px;color:var(--paper);background:var(--teal);width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+  .block-tag .txt{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  .block-tag .rule{flex:1;height:1px;background:var(--rule)}
+
+  /* ---------- The number (hero) ---------- */
+  .hero-num{background:var(--ink);color:var(--paper);border-radius:14px;padding:34px 32px;margin:6px 0 30px;position:relative;overflow:hidden}
+  .hero-num .big{font-family:var(--mono);font-weight:600;font-size:70px;line-height:1;letter-spacing:-.03em;color:#fff}
+  .hero-num .big .u{font-size:34px;color:var(--teal);margin-left:4px}
+  .hero-num .cap{font-family:var(--sans);font-size:15px;color:#CFC9BF;margin-top:12px;max-width:430px;line-height:1.5}
+  .hero-num .cap b{color:#fff;font-weight:600}
+  .hero-num .sparkrow{display:flex;gap:26px;margin-top:22px;padding-top:20px;border-top:1px solid #2E2A25;flex-wrap:wrap}
+  .hero-num .sr{display:flex;flex-direction:column}
+  .hero-num .sr .v{font-family:var(--mono);font-size:22px;font-weight:600;color:#fff}
+  .hero-num .sr .v.up{color:var(--amber-bright)}
+  .hero-num .sr .v.dn{color:#4FC0A4}
+  .hero-num .sr .k{font-size:11px;color:#A39D93;margin-top:3px;letter-spacing:.02em;max-width:190px}
+
+  /* ---------- Figure / chart ---------- */
+  figure{margin:10px 0 30px;background:var(--card);border:1px solid var(--card-edge);border-radius:14px;padding:22px 20px 16px}
+  figure .fig-head{margin-bottom:16px}
+  figure .fig-kick{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-deep);font-weight:600;margin-bottom:6px}
+  figure h3{font-family:var(--serif);font-size:20px;font-weight:600;margin:0 0 4px;line-height:1.25}
+  figure .fig-sub{font-size:13px;color:var(--muted);margin:0}
+  figure figcaption{font-size:12px;color:var(--faint);margin-top:14px;padding-top:12px;border-top:1px solid var(--grid);line-height:1.5;font-family:var(--mono)}
+  figure figcaption b{color:var(--muted);font-weight:600}
+  .chart-svg{width:100%;height:auto;display:block;overflow:visible}
+
+  /* tabla de medios de pago */
+  .tbl{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 26px}
+  .tbl th{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:left;padding:8px 10px;border-bottom:2px solid var(--ink);font-weight:600}
+  .tbl td{padding:10px;border-bottom:1px solid var(--grid);vertical-align:top;color:var(--ink-soft);line-height:1.5}
+  .tbl td.si{color:var(--green);font-weight:600;white-space:nowrap}
+  .tbl td.no{color:var(--red);font-weight:600;white-space:nowrap}
+
+  /* ---------- Sources / cocina ---------- */
+  .cocina{background:#F3EFE7;border:1px solid var(--card-edge);border-left:3px solid var(--teal);border-radius:10px;padding:18px 20px;margin:8px 0 26px}
+  .cocina h4{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-deep);margin:0 0 10px;font-weight:600}
+  .cocina p{font-size:15px;line-height:1.6;margin:0 0 10px;color:var(--ink-soft)}
+  .cocina p:last-child{margin-bottom:0}
+  .cocina .meta{display:flex;gap:20px;flex-wrap:wrap;margin-top:12px;padding-top:12px;border-top:1px dashed var(--rule);font-family:var(--mono);font-size:12px;color:var(--muted)}
+  .cocina .meta span b{color:var(--ink);font-weight:600}
+
+  /* ¿cómo te afecta? */
+  .afecta{background:#F3EFE7;border:1px solid var(--card-edge);border-left:3px solid var(--amber);border-radius:10px;padding:18px 20px;margin:8px 0 26px}
+  .afecta h4{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin:0 0 10px;font-weight:600}
+  .afecta p{font-size:15px;line-height:1.6;margin:0 0 10px;color:var(--ink-soft)}
+  .afecta p:last-child{margin-bottom:0}
+  .afecta b{color:var(--ink);font-weight:600}
+
+  /* deep dive collapsible */
+  .deep{border:1px solid var(--card-edge);border-radius:12px;overflow:hidden;margin:8px 0 20px;background:var(--card)}
+  .deep>summary{list-style:none;cursor:pointer;padding:16px 20px;display:flex;align-items:center;justify-content:space-between;font-family:var(--mono);font-size:13px;font-weight:600;color:var(--ink)}
+  .deep>summary::-webkit-details-marker{display:none}
+  .deep>summary .plus{color:var(--teal);font-size:20px;transition:.2s}
+  .deep[open]>summary .plus{transform:rotate(45deg)}
+  .deep .deep-body{padding:2px 20px 18px}
+  .deep .deep-body p{font-size:16px;line-height:1.65;margin:0 0 16px;color:var(--ink-soft)}
+
+  /* footer */
+  footer{border-top:2px solid var(--ink);margin-top:50px;padding:28px 0 60px}
+  footer .wrap{max-width:720px}
+  footer .src h4{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+  footer .src ul{margin:0;padding:0;list-style:none;font-size:13px;line-height:1.9}
+  footer .src a{color:var(--teal-deep);text-decoration:none;border-bottom:1px solid var(--grid)}
+  footer .src a:hover{border-color:var(--teal)}
+  footer .foot-brand{font-family:var(--serif);font-weight:700;font-size:18px;margin-top:24px;color:var(--ink)}
+  footer .foot-brand .tri{color:var(--teal)}
+  footer .disc{font-size:12px;color:var(--faint);margin-top:6px;max-width:520px;line-height:1.5}
+
+  b.hl{background:linear-gradient(transparent 62%, #F3D9A8 62%);font-weight:600;padding:0 1px}
+
+  @media(max-width:600px){
+    h1{font-size:30px}.standfirst{font-size:18px}.prose p{font-size:17px}
+    .hero-num .big{font-size:52px}.hero-num{padding:26px 22px}
+    .wrap{padding:0 16px}
+    .tbl{font-size:14px}.tbl td.si,.tbl td.no{white-space:normal}
+  }
+  /* graficos estaticos de esta nota */
+  .cl{font-family:var(--sans);font-size:13px;fill:var(--ink-soft)}
+  .clB{font-family:var(--sans);font-size:13px;fill:var(--ink);font-weight:600}
+  .cv{font-family:var(--mono);font-size:12px;fill:var(--muted)}
+  .cf{font-family:var(--mono);font-size:11px;fill:var(--faint)}
+  .gg{stroke:var(--grid);stroke-width:1}
+  .lbl{font-family:var(--mono);font-size:12px;fill:var(--teal-deep);font-weight:600}
+  .lblS{font-family:var(--mono);font-size:12px;fill:var(--amber);font-weight:600}
+</style>
+</head>
+<body data-palette="#0E7C86,#C4701F,#E8833A,#6B6560">
+
+<div class="draft-ribbon"><b>BORRADOR</b> · en revisión, todavía no publicado</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><span class="tri">%</span>Con Interés<span class="tag">La economía, con interés</span></a>
+    <a href="../index.html" class="mh-date" style="text-decoration:none">&larr; Portada</a>
+  </div>
+</header>
+
+<div class="wrap">
+<article>
+  <div class="kicker">ECONOMÍA <span class="sep">/</span> <span class="fmt">Anatomía de una medida</span></div>
+
+  <h1>La nueva ley prohíbe apostar online con tarjeta de crédito o con cuentas de ayuda social</h1>
+
+  <p class="standfirst">La ley no prohíbe apostar en línea: cambia con qué plata se puede hacer. La Ley 27.834 se publicó hoy y rige desde mañana, y para apostar solo valen la tarjeta de débito o la billetera con saldo, con un tope diario igual al del cajero. El BCRA tiene 120 días para hacerlo cumplir. La multa por infringirla va de $1,1 millones a $2.250 millones.</p>
+
+  <div class="byline">
+    <span>Por <b>Redacción Con Interés</b></span><span class="dot"></span>
+    <span>21 de diciembre de 2026</span><span class="dot"></span>
+    <span>Lectura: 30 seg &rarr; 5 min</span>
+  </div>
+
+  <div class="borrador"><div class="borrador-in"><b>Borrador en revisión.</b> Esta nota todavía no fue aprobada por el editor.</div></div>
+
+  <div class="layers">
+    <div class="lbl">Elegí cuánto querés bajar &darr;</div>
+    <div class="layer-btns">
+      <button data-go="b1" class="active">El número <span class="t">30s</span></button>
+      <button data-go="b2">La noticia <span class="t">1m</span></button>
+      <button data-go="b3">En contexto <span class="t">2m</span></button>
+      <button data-go="b4">Cómo lo sabemos <span class="t">2m</span></button>
+      <button data-go="b5">Por qué importa <span class="t">1m</span></button>
+      <button data-go="b6">Más profundo <span class="t">+</span></button>
+    </div>
+  </div>
+
+  <div class="block" id="b1">
+    <div class="hero-num">
+      <div class="big">120<span class="u"> días</span></div>
+      <div class="cap">Es <b>el plazo que la ley le da al Banco Central</b> para tomar las medidas que hagan cumplir las reglas de pago: desde la promulgación, el 18 de diciembre, hasta el <b>17 de abril de 2027</b>. El Poder Ejecutivo tiene otros 120 días, desde mañana, para reglamentar la ley.</div>
+      <div class="sparkrow">
+        <div class="sr"><span class="v dn">0</span><span class="k">tarjetas de crédito: el artículo 31 las prohíbe en las plataformas de juego en línea</span></div>
+        <div class="sr"><span class="v">$1,1 M</span><span class="k">multa mínima: 500 UVA, con la UVA de hoy a $2.250,40</span></div>
+        <div class="sr"><span class="v up">$2.250 M</span><span class="k">multa máxima: 1.000.000 de UVA, a la UVA de hoy</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="block prose" id="b2">
+    <div class="block-tag"><span class="num">2</span><span class="txt">La noticia</span><span class="rule"></span></div>
+    <p class="lead">La ley rige mañana, pero lo que cambia depende de medidas que todavía no existen. El Boletín Oficial publicó este lunes la <b>Ley 27.834, de prevención de la ludopatía y regulación de los juegos de azar y apuestas en línea</b>. El Congreso la sancionó el 26 de noviembre; quedó promulgada de hecho el 18 de diciembre, y el artículo 50 la pone en vigencia <b>desde el día siguiente al de su publicación</b>: mañana, martes 22 de diciembre.</p>
+    <p>Lo que más se comentó es la prohibición de la publicidad: el artículo 8 veta la publicidad, la promoción y el patrocinio de las apuestas en línea en redes, medios, vía pública, estadios y camisetas, y los bonos de bienvenida. Lo que le toca al bolsillo de quien apuesta está en otro capítulo, el de los <b>medios de pago</b> (artículos 29 a 33).</p>
+    <p>Según el artículo 29, solo valen dos medios: la <b>tarjeta de débito</b> y la <b>billetera virtual con dinero en cuenta</b>, ambas con un límite diario igual al tope de extracción en cajero que fije el banco. El 30 prohíbe los medios de pago asociados a cuentas abiertas a pedido de ANSES, o del ente que pague, para acreditar prestaciones de ayuda social. El 31 prohíbe las tarjetas de crédito. Y el 33 le da al BCRA 120 días para garantizar que se cumpla. Falta ver cuánto de eso queda fijado en el texto y cuánto depende de otros.</p>
+  </div>
+
+  <div class="block prose" id="b3">
+    <div class="block-tag"><span class="num">3</span><span class="txt">El dato en contexto</span><span class="rule"></span></div>
+    <p>Medio por medio, lo que dice el texto de la ley:</p>
+
+    <table class="tbl">
+      <thead><tr><th>Medio de pago</th><th>¿Se puede?</th><th>Qué dice la ley</th></tr></thead>
+      <tbody>
+        <tr><td>Tarjeta de débito</td><td class="si">Sí, con tope</td><td>Con un límite diario equivalente al tope de extracción diario en cajero que fije cada banco (art. 29 a).</td></tr>
+        <tr><td>Billetera virtual</td><td class="si">Sí, con saldo</td><td>Solo con dinero en cuenta, mismo tope diario, y sin la función crédito (art. 29 b).</td></tr>
+        <tr><td>Tarjeta de crédito</td><td class="no">No</td><td>Prohibida en las plataformas de juego en línea (art. 31).</td></tr>
+        <tr><td>Cuentas de ayuda social</td><td class="no">No</td><td>Prohibidos los medios de pago asociados a cuentas abiertas a solicitud de ANSES o del ente que pague, para acreditar prestaciones de ayuda social (art. 30).</td></tr>
+        <tr><td>Retirar lo ganado</td><td class="si">Sí</td><td>Con identidad y datos biométricos validados, "sin restricciones ni condicionamientos de ninguna índole" (art. 32).</td></tr>
+      </tbody>
+    </table>
+
+    <p>El tope diario no es un número de la ley: es el del cajero, y lo fija cada banco. La ley no dice cuánto es. Quien tenga el límite de extracción alto tendrá un tope alto para apostar.</p>
+
+    <p>El otro dato es el calendario. La ley rige mañana, pero buena parte de lo que cambia depende de que alguien lo ponga en marcha:</p>
+
+    <figure>
+      <div class="fig-head">
+        <div class="fig-kick">Ley 27.834 · plazos que fija el texto</div>
+        <h3>La ley rige mañana; el BCRA y el Ejecutivo tienen 120 días</h3>
+        <p class="fig-sub">Del 18 de diciembre de 2026 al 21 de abril de 2027, en días corridos.</p>
+      </div>
+<svg class="chart-svg" viewBox="0 0 900 200" role="img" aria-label="Línea de tiempo de la Ley 27.834. 18 de diciembre de 2026: promulgada de hecho. 21 de diciembre: publicada en el Boletín Oficial. 22 de diciembre: entra en vigencia. 17 de abril de 2027: vence el plazo de 120 días del BCRA para las medidas de pago. 21 de abril de 2027: vence el plazo de 120 días para reglamentar la ley.">
+<line x1="40" y1="100" x2="860" y2="100" stroke="#DCD6CC" stroke-width="3"/>
+<line x1="66.5" y1="100" x2="833.6" y2="100" stroke="#0E7C86" stroke-width="3"/>
+<text x="450" y="90" text-anchor="middle" class="lbl">120 días corridos</text>
+<line x1="40" y1="100" x2="40" y2="40" stroke="#8A847C" stroke-width="1"/>
+<circle cx="40" cy="100" r="6" fill="#8A847C"/>
+<text x="34" y="26" class="clB">18/12</text><text x="34" y="42" class="cf" dx="0">promulgada de hecho</text>
+<line x1="66.5" y1="100" x2="66.5" y2="64" stroke="#0E7C86" stroke-width="1"/>
+<circle cx="66.5" cy="100" r="6" fill="#0E7C86"/>
+<text x="76" y="62" class="clB">22/12</text><text x="76" y="78" class="cf">entra en vigencia (art. 50)</text>
+<line x1="59.8" y1="100" x2="59.8" y2="140" stroke="#8A847C" stroke-width="1"/>
+<circle cx="59.8" cy="100" r="6" fill="#8A847C"/>
+<text x="54" y="156" class="clB">21/12</text><text x="54" y="172" class="cf">publicada en el Boletín Oficial</text>
+<line x1="833.6" y1="100" x2="833.6" y2="64" stroke="#C4701F" stroke-width="1"/>
+<circle cx="833.6" cy="100" r="6" fill="#C4701F"/>
+<text x="826" y="48" text-anchor="end" class="lblS">17/04/2027</text><text x="826" y="64" text-anchor="end" class="cf">vence el plazo del BCRA (art. 33)</text>
+<line x1="860" y1="100" x2="860" y2="140" stroke="#C4701F" stroke-width="1"/>
+<circle cx="860" cy="100" r="6" fill="#C4701F"/>
+<text x="860" y="156" text-anchor="end" class="lblS">21/04/2027</text><text x="860" y="172" text-anchor="end" class="cf">vence el plazo para reglamentar (art. 53)</text>
+</svg>
+      <figcaption><b>Fuente:</b> Ley 27.834, Boletín Oficial del 21/12/2026: certificación de promulgación de hecho del 18/12/2026 y artículos 33, 50 y 53. <b>Cálculo propio: 120 días desde el 18/12/2026 (promulgación, art. 33) dan el 17/04/2027, un sábado; 120 días desde el 22/12/2026 (vigencia, art. 53) dan el 21/04/2027.</b></figcaption>
+    </figure>
+
+    <p>El artículo 33 cuenta los 120 días del BCRA "a partir de la promulgación"; el 53 cuenta los del Ejecutivo "desde su entrada en vigencia". El artículo 50 da otros 120 días para que las jurisdicciones adecuen las plataformas que hoy violan las "prohibiciones especiales", sin decir desde cuándo. Y el artículo 7 deja sin nombre a la autoridad de aplicación: la define el Poder Ejecutivo.</p>
+
+    <p>La multa, en pesos. El artículo 41 la fija entre <b>500 y 1.000.000 de UVA</b>, al valor de la UVA "al momento de la sanción", con un 50% más si el incumplimiento afecta a menores. El 21 de diciembre la UVA vale $2.250,40 (BCRA): son <b>$1.125.200 de piso y $2.250.400.000 de techo</b>, y $3.375.600.000 si hay menores. Como la UVA sube con la inflación, esos montos son los de hoy, no los de cuando se aplique.</p>
+  </div>
+
+  <div class="block" id="b4">
+    <div class="block-tag"><span class="num">4</span><span class="txt">Cómo lo sabemos</span><span class="rule"></span></div>
+    <div class="cocina">
+      <h4>&#9651; La cocina del dato</h4>
+      <p><b>Camino de verificación: documento oficial, recálculo y contraste.</b> Una ley no es una estadística: es un texto, y lo que vale es lo que dice.</p>
+      <p><b>1. Está en el documento oficial.</b> Leímos completo el texto publicado en el Boletín Oficial del 21/12/2026 (Ley 27.834, 15 páginas). Los artículos 29, 30, 31 y 32 fijan los medios de pago, el 33 el plazo de 120 días del BCRA, el 41 la multa de 500 a 1.000.000 de UVA, el 50 la vigencia y el 53 el plazo de reglamentación. La certificación al pie dice que fue "promulgada de hecho el día 18 de diciembre de 2026".</p>
+      <p><b>2. Se recalcula.</b> La UVA del 21/12/2026 es $2.250,40, de la API de estadísticas del BCRA (variable 31). 500 × 2.250,40 = $1.125.200; 1.000.000 × 2.250,40 = $2.250.400.000; 1.500.000 × 2.250,40 = $3.375.600.000. Las fechas: 18/12/2026 + 120 días = 17/04/2027; 22/12/2026 + 120 días = 21/04/2027. Como control de la UVA: el 31/08/2026 valía $2.096,27, y la mitad redondeada hacia abajo a la decena da $1.040, el valor del módulo registral que usamos en otra nota; el cálculo cierra.</p>
+      <p><b>3. El contraste.</b> Dos lecturas independientes de la ley coinciden con la nuestra en lo esencial. El estudio Marval O'Farrell Mairal (nota del 14/12/2026) resume que se prohíben las tarjetas de crédito, que solo se admiten tarjetas de débito y billeteras virtuales con saldo, y que la ley rige desde el día siguiente al de su publicación en el Boletín Oficial. El Estudio Vilaplana (28/11/2026) resume la prohibición de usar cuentas vinculadas con prestaciones de ayuda social para financiar apuestas y los 120 días para reglamentar la ley. Ninguno de los dos publica el monto de la multa en UVA: ese dato sale solo del texto de la ley.</p>
+      <p><b>Qué no afirmamos.</b> No decimos cuánto es el tope diario: lo fija cada banco. No decimos desde cuándo un banco o una billetera va a bloquear un pago: eso depende de las medidas del BCRA, que todavía no se dictaron. El artículo 30 habla de cuentas "abiertas a solicitud de ANSES o del ente administrador de los pagos"; no sabemos cómo se va a aplicar a quien cobra en una cuenta común. La multa en pesos es la de hoy: se calcula con la UVA del día de la sanción.</p>
+      <div class="meta"><span>Fuentes <b>Boletín Oficial, BCRA, Marval y Vilaplana</b></span><span>Verificación <b>documento oficial + recálculo + contraste</b></span></div>
+    </div>
+  </div>
+
+  <div class="block prose" id="b5">
+    <div class="block-tag"><span class="num">5</span><span class="txt">Por qué importa</span><span class="rule"></span></div>
+    <p>Porque la ley toca la forma de pagar, no solo la de anunciar. El artículo 31 prohíbe la tarjeta de crédito en las plataformas de juego en línea, y el 29 limita la billetera al dinero que ya está en la cuenta: la ley no permite apostar con plata que todavía no se tiene. Y el 30 deja afuera las cuentas donde se cobra ayuda social.</p>
+    <p>También porque hay un hueco entre el papel y la práctica. Rige mañana, pero el BCRA tiene hasta el 17 de abril para tomar las medidas que garanticen el cumplimiento de los pagos y el Ejecutivo hasta el 21 de abril para reglamentar la ley. Lo que no sabemos es cómo y desde cuándo se va a controlar en la práctica. Las plataformas que hoy violan las "prohibiciones especiales" del artículo 13 tienen 120 días para adecuarse, y el que opere sin autorización arriesga, según el artículo 43, de 3 a 8 años de prisión.</p>
+    <p>Hay una última pieza que no es de plata: cada inicio de sesión, y el momento de cobrar un premio, exigen validar la identidad con reconocimiento facial contra el RENAPER (artículo 10).</p>
+    <p>En suma, la ley define qué medios de pago valen y cuáles no, y deja para después quién controla y desde cuándo. Esa es la pregunta abierta: la autoridad de aplicación todavía no tiene nombre y las medidas del BCRA todavía no se dictaron.</p>
+    <div class="afecta">
+      <h4>&#9651; ¿Cómo te afecta?</h4>
+      <p data-perfil="trabajador"><b>Si apostás en línea,</b> la ley deja la tarjeta de débito y la billetera con saldo, con un tope diario igual al del cajero de tu banco. Con la tarjeta de crédito, o con la función crédito de la billetera, no. Cuándo empiece a bloquearse en la práctica lo definirá el BCRA, antes del 17 de abril de 2027.</p>
+      <p data-perfil="ahorrista"><b>Si cobrás una prestación de ayuda social,</b> el artículo 30 prohíbe usar para apostar los medios de pago asociados a las cuentas abiertas a pedido de ANSES o del ente que pague. La ley deja a la autoridad de aplicación la forma de ponerlo en práctica.</p>
+      <p><b>Si un familiar tiene problemas con el juego,</b> el cónyuge, el conviviente, los padres, los hijos y los abuelos y nietos pueden pedir su inclusión en el Registro Nacional de Autoexclusión (artículos 25 a 27). La ley crea el registro; lo pone en marcha la autoridad de aplicación, que todavía no tiene nombre.</p>
+    </div>
+  </div>
+
+  <div class="block" id="b6">
+    <div class="block-tag"><span class="num">6</span><span class="txt">Para ir más profundo</span><span class="rule"></span></div>
+    <details class="deep">
+      <summary>Qué más prohíbe el texto <span class="plus">+</span></summary>
+      <div class="deep-body">
+      <p><b>Publicidad (art. 8 y 9):</b> prohibidas la publicidad, la promoción y el patrocinio, incluidos los bonos de bienvenida, el auspicio de equipos o deportistas y el uso de la marca en estadios o indumentaria. Quedan exceptuadas las salas de juego, las agencias y los lugares de venta de lotería, con la leyenda "El juego compulsivo es perjudicial para tu salud y la de tu familia".</p>
+      <p><b>Juego en la plataforma (art. 12 y 13):</b> cierre automático de sesiones, avisos de "Tiempo Invertido", y prohibidas las recompensas por tiempo de juego, por monto apostado o por depósitos consecutivos en poco tiempo. <b>Operadores (art. 15 y 18):</b> deben estar constituidos en el país y no pueden ser deudores del Estado.</p>
+      <p><b>Sitios no autorizados (art. 21 y 22):</b> un juez puede ordenar el bloqueo de los que no usen el dominio "bet.ar" o el que lo reemplace, y se encomienda al BCRA impedir que las billeteras se usen en ellos. <b>Penas (art. 43):</b> prisión de 3 a 8 años para quien explote apuestas sin autorización.</p>
+      </div>
+    </details>
+    <details class="deep">
+      <summary>Qué es cada cosa <span class="plus">+</span></summary>
+      <div class="deep-body">
+      <p><b>UVA</b>: Unidad de Valor Adquisitivo, que el BCRA actualiza por inflación; la multa se expresa en UVA para que no se licue. <b>ReNA</b>: Registro Nacional de Autoexclusión, la lista de personas que no pueden ingresar a plataformas de apuestas en línea. <b>Promulgada de hecho</b>: el Poder Ejecutivo no la vetó ni la promulgó con decreto dentro del plazo, y quedó vigente por el solo paso del tiempo (artículo 80 de la Constitución).</p>
+      </div>
+    </details>
+  </div>
+
+</article>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="src">
+      <h4>&#9651; Fuentes y transparencia</h4>
+      <ul>
+        <li>&#8250; Boletín Oficial — <a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/352069/20261221">Ley 27.834, Prevención de ludopatía y regulación de juegos de azar y apuestas en línea</a> (21/12/2026)</li>
+        <li>&#8250; BCRA — <a href="https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp">Principales variables: Unidad de Valor Adquisitivo (UVA)</a>; serie diaria en la <a href="https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/31?desde=2026-12-21&amp;hasta=2026-12-21">API de estadísticas</a></li>
+        <li>&#8250; Marval O'Farrell Mairal — <a href="https://www.marval.com/Publicacion/apuestas-online-nuevo-marco-regulatorio-nacional-17768">Apuestas online: nuevo marco regulatorio nacional</a> (14/12/2026)</li>
+        <li>&#8250; Estudio Vilaplana — <a href="https://estudiovilaplana.com.ar/2026/11/28/ley-ludopatia-argentina-apuestas-online/">Ley de ludopatía y apuestas online en Argentina</a> (28/11/2026)</li>
+        <li>&#8250; Con Interés — <b>cálculo propio</b>: multas en pesos con la UVA del 21/12/2026 y plazos de 120 días.</li>
+      </ul>
+    </div>
+    <div class="foot-brand"><span class="tri">%</span> Con Interés</div>
+    <div style="font-family:var(--mono);font-size:12px;margin-top:8px"><a href="../index.html" style="color:var(--teal-deep);text-decoration:none">Portada</a> &#183; <a href="../como-trabajamos.html" style="color:var(--teal-deep);text-decoration:none">Cómo trabajamos</a></div>
+    <p class="disc">Prototipo editorial. Los datos provienen de fuentes públicas citadas y fueron consolidados el 21/12/2026, con normas publicadas hasta el Boletín Oficial del 21/12/2026. Con Interés no recomienda comprar, vender ni invertir en ningún instrumento; informa y contextualiza. Cada afirmación, con su número y su fuente.</p>
+  </div>
+</footer>
+
+<!-- CI-WIDGETS --><script defer src="../assets/ticker.js?v=5"></script>
+<!-- CI-NOTA --><script defer src="../assets/nota.js?v=2"></script>
+<!-- CI-METRICS --><script defer src="../assets/metrics.js?v=1"></script>
+</body>
+</html>

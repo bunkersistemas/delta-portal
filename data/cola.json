@@ -1,5 +1,23 @@
 {
   "descripcion": "Cola de revisión: borradores generados por la redacción de agentes, pendientes de aprobación humana antes de publicarse.",
-  "actualizado": "2026-12-20T21:10",
-  "borradores": []
+  "actualizado": "2026-12-21T07:30",
+  "borradores": [
+    {
+      "id": "2026-12-21-apuestas-online-ley-sin-tarjeta-credito-ayuda-social",
+      "titulo": "La nueva ley prohíbe apostar online con tarjeta de crédito o con cuentas de ayuda social",
+      "bajada": "La ley no prohíbe apostar en línea: cambia con qué plata se puede hacer. La Ley 27.834 se publicó hoy y rige desde mañana, y para apostar solo valen la tarjeta de débito o la billetera con saldo, con un tope diario igual al del cajero. El BCRA tiene 120 días para hacerlo cumplir. La multa por infringirla va de $1,1 millones a $2.250 millones.",
+      "titulo_busqueda": "¿Se puede apostar online con tarjeta de crédito?",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de una medida",
+      "numero": "120 días",
+      "numero_label": "plazo que la Ley 27.834 le da al BCRA, desde la promulgación del 18/12/2026 (hasta el 17/04/2027), para hacer cumplir las reglas de pago de las apuestas en línea",
+      "fecha": "2026-12-21",
+      "hora": "07:30",
+      "archivo": "cola/2026-12-21-apuestas-online-ley-sin-tarjeta-credito-ayuda-social.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 5 min",
+      "numero_fuente": "Ley 27.834 (BO 21/12/2026, certificación de promulgación de hecho del 18/12/2026), art. 33: el BCRA debe adoptar las medidas dentro de 120 días a partir de la promulgación; 18/12/2026 + 120 días = 17/04/2027. Art. 53: reglamentación en 120 días desde la vigencia (art. 50: día siguiente a la publicación): 22/12/2026 + 120 = 21/04/2027. Multa art. 41: 500 a 1.000.000 UVA; UVA 21/12/2026 = $2.250,40 (BCRA API v4.0 variable 31): $1.125.200 a $2.250.400.000. Contraste: Marval O'Farrell Mairal (14/12/2026) y Estudio Vilaplana (28/11/2026) coinciden en tarjeta de crédito prohibida, débito y billetera con saldo, cuentas de ayuda social y vigencia al día siguiente de la publicación; ninguno publica la multa en UVA (solo el texto de la ley)."
+    }
+  ]
 }
