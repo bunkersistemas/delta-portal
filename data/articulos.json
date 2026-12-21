@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-20T17:28:29-03:00",
+    "actualizado": "2026-12-20T21:25:13-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-20-industria-un-ano-tantos-empleos-perdidos-como-dos-anteriores",
+      "titulo": "En un año la industria perdió tantos empleos como en los dos anteriores juntos",
+      "bajada": "La producción industrial de 2026 está casi tan abajo de la de 2023 como la de 2024, pero el empleo recién ahora empezó a acompañarla: entre septiembre de 2025 y septiembre de 2026 la industria perdió unos 53.300 asalariados registrados, contra unos 50.100 en los dos años anteriores.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "53.300",
+      "numero_label": "asalariados registrados menos en la industria entre septiembre de 2025 y septiembre de 2026",
+      "fecha": "2026-12-20",
+      "hora": "21:10",
+      "archivo": "articulos/2026-12-20-industria-un-ano-tantos-empleos-perdidos-como-dos-anteriores.html",
+      "verificacion": "verificada",
+      "fuentes": 7,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "SIPA (Secretaria de Trabajo) trabajoregistrado_2609_estadisticas.xlsx planilla A.2.1 industrias manufactureras, miles: sep-23 1194,167; sep-24 1165,006; sep-25 1144,091; sep-26 1090,779 (provisorio). Dif -29,161, -20,915, -53,312; dos primeros -50,076. Informe 2609 p.: 1144,1 -> 1090,8 (-4,7%). Contrastes: IPI INDEC ene-sep prom 131,36 (2023) vs 115,84 (2026) -11,8%; EPH microdatos 2T asal con desc. jubilatorio industria (CAES 10-33) 766.136 -> 665.455 (-100.681) vs SIPA prom abr-jun 1188,3 -> 1106,0 (-82,3). UIA ~90.000 desde ago-23 (iProfesional 02/09/2026), mismo SIPA, chequeo no contraste."
+    },
     {
       "id": "2026-12-20-asalariados-de-75-a-71-de-cada-100-ocupados",
       "titulo": "En tres años, los asalariados pasaron de 75 a 71 de cada 100 ocupados",

@@ -11827,6 +11827,23 @@
       "tema": "descartes de la corrida de redaccion del 20/12/2026 21:00 (SIN_TEMA). Portadas: infobae, ambito, La Nacion, Cronista, iProfesional (WebFetch). agenda.py: nada oficial hasta el EMAE del 21/12 16:00; HOY NO HAY NOTA DE EMPRESAS (CNV: recompras, dividendos, HR de Camuzzi/Pampa/Fiplasto ya descartados o sin cuenta propia).",
       "angulo": "PROBADAS Y FRENADAS: (1) Regimen Simplificado de Ganancias 530.000 adheridos: sin cifra de ARCA, ya frenada. (2) Canasta de servicios publicos +6,4%, plazo fijo vs inflacion, jubilaciones segun formulas Macri/Fernandez (movilidad ya cubierta), AUH/jubilacion enero: molde agotado o sin resolucion. (3) Cupo de autos sin arancel, Atucha III, ley textil, Ingresos Brutos PBA: falla filtro A o sin texto oficial leido. (4) Morosidad de familias, desocupacion, 2001, Masventas: ya publicados. (5) Riesgo pais, inflacion de diciembre, FMI, cepo 2027, proyecciones: sin documento primario propio. Retomar el lunes con EMAE octubre (21/12), balanza de pagos (22/12) y EPH ingresos (23/12).",
       "motivo_descarte": "SIN_TEMA: ninguna candidata nueva pasa el filtro 2b con cifra ancla verificable"
+    },
+    {
+      "fecha": "2026-12-20",
+      "estado": "en_cola",
+      "id": "2026-12-20-industria-un-ano-tantos-empleos-perdidos-como-dos-anteriores",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-20-industria-un-ano-tantos-empleos-perdidos-como-dos-anteriores.html",
+      "tema": "empleo asalariado registrado en la industria (SIPA A.2.1, sep-2026) contra la producción (IPI INDEC oct-2026): -53.300 en 12 meses vs -50.100 en los dos años anteriores (modo reserva, corrida 2 del 20/12/2026 21:01: dato oficial del mes que toca el trabajo del lector)",
+      "angulo": "Cruce propio que ningún informe hace: empleo industrial (SIPA) contra producción (IPI) promedio ene-sep contra 2023; el empleo, que aguantó en 2024 (-1,3% con producción -12,8%), recién en 2026 baja (-6,8% con producción -11,8%). Contraste: IPI INDEC, EPH microdatos 2T (asalariados con descuento jubilatorio en industria -100.700 vs SIPA -82.300). Distinto de las notas de IPI por rama (07/10, 09/11) y de la de construcción (15/12)."
+    },
+    {
+      "fecha": "2026-12-20",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redaccion del 20/12/2026 21:01 (MODO RESERVA, corrida 2 del turno; la de las 21:00 termino SIN_TEMA; paso la candidata de empleo industrial SIPA + IPI). Portadas no barridas.",
+      "angulo": "PROBADA Y ELEGIDA: empleo asalariado registrado de la industria (SIPA sep-26) contra IPI. NO ELEGIDAS: ocupados que buscan otro trabajo (EPH 3T): el contraste de IDECBA/CABA 3T-26 no esta publicado y el de 2T-26 solo esta en prensa (presion 14,8% de la PEA, sin documento primario leido); retomable cuando salga la ETOI 3T de CABA. ICA noviembre (superavit 27.876 M, terminos del intercambio +3.833 M, cantidades importadas -9,8%): comercio exterior ya cubierto el 03/11, 19/10 y 22/07, sin cuenta propia para el lector. Fletes de importacion (+31,8% por tonelada, China +90,9%): cubierto el 20/11. Retomar el lunes con EMAE octubre (21/12), balanza de pagos (22/12) y EPH ingresos (23/12).",
+      "motivo_descarte": "ver angulo"
     }
   ]
 }

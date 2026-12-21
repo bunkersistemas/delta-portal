@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 17:28:00 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:25:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>En un año la industria perdió tantos empleos como en los dos anteriores juntos</title>
+      <link>https://coninteres.com/articulos/2026-12-20-industria-un-ano-tantos-empleos-perdidos-como-dos-anteriores.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-20-industria-un-ano-tantos-empleos-perdidos-como-dos-anteriores.html</guid>
+      <pubDate>Sun, 20 Dec 2026 21:10:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>La producción industrial de 2026 está casi tan abajo de la de 2023 como la de 2024, pero el empleo recién ahora empezó a acompañarla: entre septiembre de 2025 y septiembre de 2026 la industria perdió unos 53.300 asalariados registrados, contra unos 50.100 en los dos años anteriores.</description>
+      <ci:numero>53.300</ci:numero>
+      <ci:numeroEtiqueta>asalariados registrados menos en la industria entre septiembre de 2025 y septiembre de 2026</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-20-industria-un-ano-tantos-empleos-perdidos-como-dos-anteriores.png" length="51729" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-20-industria-un-ano-tantos-empleos-perdidos-como-dos-anteriores.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>En tres años, los asalariados pasaron de 75 a 71 de cada 100 ocupados</title>
       <link>https://coninteres.com/articulos/2026-12-20-asalariados-de-75-a-71-de-cada-100-ocupados.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>Ganancias que deja de pagar por mes, por cada hijo, un empleado con la alícuota más alta, en diciembre de 2026</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-08-hijo-ganancias-sueldo-alto-mas-que-asignacion.png" length="61730" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-08-hijo-ganancias-sueldo-alto-mas-que-asignacion.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>Frente a cocinar en casa, comer afuera cuesta 13,5% más que hace tres años</title>
-      <link>https://coninteres.com/articulos/2026-12-08-comer-afuera-mas-caro-que-cocinar-en-casa.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-08-comer-afuera-mas-caro-que-cocinar-en-casa.html</guid>
-      <pubDate>Tue, 08 Dec 2026 13:40:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>En el Gran Buenos Aires, comer afuera quedó 13,5% más caro frente a cocinar en casa entre octubre de 2023 y octubre de 2026: los restaurantes y las comidas fuera del hogar subieron 459,1%, y los alimentos que se compran para comer en casa, 392,6%. En las seis regiones del país, la distancia va de 13,5% a 25,4%. Casi todo el salto fue en el año a octubre de 2025; en 2026 los dos precios subieron parejo.</description>
-      <ci:numero>13,5%</ci:numero>
-      <ci:numeroEtiqueta>cuánto se encareció comer afuera frente a cocinar en casa en el Gran Buenos Aires, de octubre de 2023 a octubre de 2026</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-08-comer-afuera-mas-caro-que-cocinar-en-casa.png" length="54489" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-08-comer-afuera-mas-caro-que-cocinar-en-casa.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>
