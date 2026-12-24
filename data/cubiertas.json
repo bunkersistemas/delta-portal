@@ -11861,12 +11861,13 @@
     },
     {
       "fecha": "2026-12-21",
-      "estado": "en_cola",
+      "estado": "descartada",
       "id": "2026-12-21-apuestas-online-ley-sin-tarjeta-credito-ayuda-social",
       "seccion": "ECONOMÍA",
       "archivo": "cola/2026-12-21-apuestas-online-ley-sin-tarjeta-credito-ayuda-social.html",
       "tema": "Ley 27.834 de prevención de la ludopatía y regulación de apuestas en línea (BO 21/12/2026, rige desde el 22/12): medios de pago (débito y billetera con saldo, sin tarjeta de crédito ni cuentas de ayuda social), plazos de 120 días del BCRA y del Ejecutivo y multa de 500 a 1.000.000 UVA (modo reserva, corrida 3 del 21/12/2026: norma publicada hoy que toca lo que paga el lector que apuesta)",
-      "angulo": "Cuenta propia que la cobertura de la ley no hace: lectura completa del texto oficial, solo la parte de bolsillo (arts. 29 a 33) en vez de la prohibición de publicidad, calendario de plazos con fechas calculadas (17/04/2027 y 21/04/2027), multa en pesos con la UVA del día ($1,1 M a $2.250 M) y lo que la ley no define (tope diario = el del cajero de cada banco, autoridad de aplicación sin nombrar). Sin nota previa sobre esta ley; la del 08/10 trató la recaudación de ARCA por apuestas."
+      "angulo": "Cuenta propia que la cobertura de la ley no hace: lectura completa del texto oficial, solo la parte de bolsillo (arts. 29 a 33) en vez de la prohibición de publicidad, calendario de plazos con fechas calculadas (17/04/2027 y 21/04/2027), multa en pesos con la UVA del día ($1,1 M a $2.250 M) y lo que la ley no define (tope diario = el del cajero de cada banco, autoridad de aplicación sin nombrar). Sin nota previa sobre esta ley; la del 08/10 trató la recaudación de ARCA por apuestas.",
+      "motivo_descarte": "Retirado de cola para restablecer la redaccion, recuperable del historial Git 9866dea5; no es rechazo de verificacion."
     }
   ]
 }
