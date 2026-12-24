@@ -11868,6 +11868,24 @@
       "tema": "Ley 27.834 de prevención de la ludopatía y regulación de apuestas en línea (BO 21/12/2026, rige desde el 22/12): medios de pago (débito y billetera con saldo, sin tarjeta de crédito ni cuentas de ayuda social), plazos de 120 días del BCRA y del Ejecutivo y multa de 500 a 1.000.000 UVA (modo reserva, corrida 3 del 21/12/2026: norma publicada hoy que toca lo que paga el lector que apuesta)",
       "angulo": "Cuenta propia que la cobertura de la ley no hace: lectura completa del texto oficial, solo la parte de bolsillo (arts. 29 a 33) en vez de la prohibición de publicidad, calendario de plazos con fechas calculadas (17/04/2027 y 21/04/2027), multa en pesos con la UVA del día ($1,1 M a $2.250 M) y lo que la ley no define (tope diario = el del cajero de cada banco, autoridad de aplicación sin nombrar). Sin nota previa sobre esta ley; la del 08/10 trató la recaudación de ARCA por apuestas.",
       "motivo_descarte": "Retirado de cola para restablecer la redaccion, recuperable del historial Git 9866dea5; no es rechazo de verificacion."
+    },
+    {
+      "fecha": "2026-12-24",
+      "estado": "descartada",
+      "articulo_id": null,
+      "seccion": "IA",
+      "tema": "Frenada en la corrida de La economía de la IA del 24/12/2026: Ministerio de Trabajo, Empleo y Seguridad Social (Breard, Castillo, Schleser) con la Secretaría de Asuntos Estratégicos y el Centro Interinstitucional en Ciencia de Datos (UBA-MINCyT), \"Impacto de la IA generativa en el empleo asalariado registrado del sector privado\" (informe elaborado el 1/12/2023, argentina.gob.ar).",
+      "angulo": "Leído en el original (20 páginas): 54% del empleo formal privado (3,01 M, SIPA 1T2023) en ocupaciones con 50% o más de tareas expuestas. FRENA: la exposición la puntuó el propio GPT-4 (la nota metodológica pide validarla con expertos), es un máximo que supone adopción total, el documento es de 2023 con datos del primer trimestre de 2023 y tiene cifras que no coinciden entre sí (54% y 53%; 3,01 y 3,1 millones). Es proyección de exposición, no hallazgo medido; ya hay cuatro notas de exposición y empleo en la sección.",
+      "motivo_descarte": "No llega a CONFIRMADO: proyección de exposición evaluada por GPT-4, de 2023, con cifras que no coinciden entre el resumen y la propuesta de política."
+    },
+    {
+      "fecha": "2026-12-24",
+      "estado": "en_cola",
+      "id": "2026-12-24-ia-pymes-adopcion-experimental-di-tella-fundar",
+      "seccion": "IA",
+      "archivo": "cola/2026-12-24-ia-pymes-adopcion-experimental-di-tella-fundar.html",
+      "tema": "¿cuántas pymes argentinas usan IA? / Avenburg, Santolaria, Vezzato e Ibarra, nadIA (CEPE Di Tella y Fundar), 'Encuesta nacional sobre adopción de IA en PyMEs de la Argentina', abril 2026 (Observatorio PyME, nov-dic 2025, 402 empresas de 10 a 249 ocupados, industria y software): 41,6% usa IA, 85,4% software y 16,3% minerales, 85,5% empezó en 2024-2025, 56% de las usuarias experimentales, 57,4% no mide impacto, 72,5% sin pautas, 91,2% no redujo personal; contraste ENDEI Servicios 2024 (casi la mitad usa IA) y Banco Mundial LAC Economic Update oct-2026 (usos avanzados 10% vs 24% en EE.UU.; toma el 41,6% de nadIA).",
+      "angulo": "Corrida de La economía de la IA del 24/12/2026, segunda candidata probada (la primera, el informe del Ministerio de Trabajo de 2023, frenó). Pasó las cinco condiciones de NEWSROOM 2 quinquies: atribuida; leída en el original (PDF de 44 páginas, con figura y página); método y límites (autodeclarado, solo industria y software, intervalos anchos por rama, 'desarrollo propio' ambiguo, resumen dice 4% de presupuesto y el cuerpo 7,5%: se usa el del cuerpo); otro estudio al lado: ENDEI Servicios 2024 leída en el original y Banco Mundial; dato argentino = el propio estudio más ENDEI. Rastreo: NBER, Fed, BIS, FMI, OCDE, Banco Mundial (LAC Update oct-2026), BID, CEPAL, UCEMA, CIPPEC-Accenture, nadIA (CEPE Di Tella y Fundar), Secretaría de Innovación (ENDEI), Ministerio de Trabajo. Ángulo nuevo: adopción y madurez en empresas argentinas; la nota del 15/12 usó la encuesta de individuos de nadIA, no la de pymes. Pendiente sin probar: Cafferata (UCEMA, abril de 2026, resiliencia laboral), CIPPEC-Accenture (proyecciones, no ancla), Anthropic Economic Index dic-2026 (empresa de IA sobre su propio producto, no entra)."
     }
   ]
 }

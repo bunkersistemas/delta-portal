@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-20T21:25:13-03:00",
+    "actualizado": "2026-12-24T13:34:26-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-24-ia-pymes-adopcion-experimental-di-tella-fundar",
+      "titulo": "El 41,6% de las pymes industriales y de software ya usa IA, pero 56% de las que la usan sigue en fase de prueba, según la Di Tella y Fundar",
+      "bajada": "La adopción es reciente y, en su mayoría, experimental: la mayoría empezó en 2024 o 2025, usa herramientas de texto en marketing y administración, y más de la mitad no mide qué le deja, según una encuesta a 402 empresas.",
+      "titulo_busqueda": "¿Cuántas pymes argentinas usan inteligencia artificial? Lo que encontró un estudio de la Di Tella y Fundar",
+      "seccion": "IA",
+      "formato": "Investigación",
+      "numero": "41,6%",
+      "numero_label": "de las pymes industriales y de software de 10 a 249 empleados usaba al menos una tecnología de IA a fines de 2025, según un estudio de la Di Tella y Fundar",
+      "fecha": "2026-12-24",
+      "hora": "13:30",
+      "archivo": "articulos/2026-12-24-ia-pymes-adopcion-experimental-di-tella-fundar.html",
+      "verificacion": "verificada",
+      "fuentes": 3,
+      "lectura": "30 seg → 9 min",
+      "numero_fuente": "nadIA (CEPE Di Tella y Fundar), Avenburg, Santolaria, Vezzato e Ibarra, 'Encuesta nacional sobre adopcion de IA en Pequenas y Medianas Empresas de la Argentina', abril 2026 (nadia.ar/extras/nadia_encuesta_pymesARG2026.pdf; relevamiento Observatorio PyME nov-dic 2025, 402 empresas de 10 a 249 ocupados, industria y software, muestra probabilistica ponderada): 41,6% usa IA (170 de 402; p.11 fig.4), 36,4% sin software, 85,4% software y 16,3% minerales (fig.6 p.14), 85,5% empezo en 2024-2025 (32,9+52,6; p.12), 56% de las adoptantes experimentales (p.4 y 31), 57,4% no mide impacto (fig.15 p.23), 72,5% sin pauta y 3,3% politica escrita (p.23), 7,5% presupuesto especifico (p.22), 91,2% no redujo personal (p.24). Contraste: ENDEI Servicios 2024 (Secretaria de Innovacion, Ciencia y Tecnologia; 327 empresas, universo 3.951; IA usada por casi la mitad, p.5 y 17) y Banco Mundial LAC Economic Update oct-2026 cap. 2 (fig 2.14 p.53; 10% vs 24% usos avanzados p.55; toma el 41,6% de nadIA, no independiente en ese dato)."
+    },
     {
       "id": "2026-12-20-industria-un-ano-tantos-empleos-perdidos-como-dos-anteriores",
       "titulo": "En un año la industria perdió tantos empleos como en los dos anteriores juntos",
