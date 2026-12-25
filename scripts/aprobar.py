@@ -90,6 +90,7 @@ def main(draft_id):
         entry["publicada_original"] = previa.get("publicada_original") or previa.get("fecha", "")
         entry["actualizaciones"] = previa.get("actualizaciones", 0) + 1
         entry["actualizada"] = entry["fecha"]
+        entry["hora_actualizada"] = entry["hora"]
         entry["fecha"] = previa.get("fecha", entry["fecha"])
         entry["hora"] = previa.get("hora", entry["hora"])
         pos = next(i for i, a in enumerate(art["articulos"]) if a["id"] == draft_id)

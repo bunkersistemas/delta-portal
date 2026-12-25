@@ -28,7 +28,7 @@ def jsonld_block(a, url, img):
         "headline": a.get("titulo", ""),
         "description": a.get("bajada", ""),
         "datePublished": fecha_iso(a),
-        "dateModified": fecha_iso(a),
+        "dateModified": fecha_iso({"fecha": a["actualizada"], "hora": a.get("hora_actualizada", "")}) if a.get("actualizada") else fecha_iso(a),
         "mainEntityOfPage": {"@type": "WebPage", "@id": url},
         "image": [img],
         "articleSection": a.get("seccion", ""),
