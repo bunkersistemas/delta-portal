@@ -11893,6 +11893,14 @@
       "id": "",
       "tema": "descartes de la corrida de redaccion del 25/12/2026 07:00 (Navidad, SIN_TEMA). Portadas con WebFetch: infobae, ambito, La Nacion (Clarin bloqueado). agenda.py: nada oficial hasta el 28/12; HOY NO HAY NOTA DE EMPRESAS (CNV: recompras, dividendos de Caja de Valores, HR de Mastellone, Arcor y GeoPark RIGI, cuyo texto no se pudo leer: la pagina publicview de la CNV solo devuelve la interfaz).",
       "angulo": "PROBADAS Y FRENADAS: (1) devolucion del 30% de percepciones del dolar tarjeta desde el 1/1/2027 (ambito 25/12): la nota no cita norma; la pagina de ARCA (RG 5617/2024) dice que solo la piden quienes no estan inscriptos en Ganancias/Bienes Personales y los empleados sin retencion de cuarta, mientras ambito dice que los inscriptos la computan como pago a cuenta; sin RG vigente para 2026 hallada y sin la alicuota en la pagina de ARCA, el requisito no cierra; y dolar tarjeta ya cubierto 10/11. Retomar si sale la RG o el texto en el BO. (2) Industria, solo una rama crecio en tres anos (ambito): IPI cubierto 09/11 y 20/12. (3) Plazo fijo vs dolar tercer ano (La Nacion): cubierto 08/11 y actualizado 07/12. (4) Depositos en dolares > US$45.000 M y reservas cerca de US$53.000 M: reservas 25/08 y corralito 28/11, sin cuenta nueva para el bolsillo. (5) Colectivos deben devolver $6.096 M: cinco notas de subsidios al transporte en octubre-noviembre; no le cambia nada al lector. (6) Aceiteros $2,9 M, turismo receptivo, canasta navidena, asueto bancario del 31/12: molde agotado o repiten el comunicado. EMPRESAS: no se descarto por falta de material sino porque los documentos de la CNV no se pudieron leer en esta corrida y las recompras ya estan cubiertas (22/11)."
+    },
+    {
+      "fecha": "2026-12-25",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redaccion del 25/12/2026 12:00 (Navidad, SIN_TEMA, segunda del dia). Portadas con WebFetch: infobae, ambito, La Nacion (Clarin bloqueado). agenda.py: nada oficial hasta el 28/12; HOY NO HAY NOTA DE EMPRESAS.",
+      "angulo": "Mismas portadas que la corrida de las 07:00 y mismo resultado: reservas maximas desde 2019 y depositos en dolares (cubiertos 25/08, 18/11 y 28/11; sin cuenta nueva para el bolsillo), asueto bancario del 31/12 (repite el comunicado), devolucion del 30% del dolar tarjeta (sin RG vigente que cierre el requisito; dolar tarjeta cubierto 10/11), tasas vs dolar (cubierto 08/11 y 07/12), colectivos $6.096 M (cinco notas de subsidios; no le cambia nada al lector), jubilaciones y poder de compra (movilidad ya cubierta), Bienes Personales (cubierto). EMPRESAS: HR de CNV (recompras, dividendos Caja de Valores, Mastellone, Arcor, GeoPark RIGI) sin texto legible ni cifra ancla nueva.",
+      "motivo_descarte": "ninguna pasa el filtro 2b: o ya esta cubierta sin angulo nuevo o repite el comunicado"
     }
   ]
 }
