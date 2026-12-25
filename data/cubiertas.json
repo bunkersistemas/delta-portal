@@ -11901,6 +11901,13 @@
       "tema": "descartes de la corrida de redaccion del 25/12/2026 12:00 (Navidad, SIN_TEMA, segunda del dia). Portadas con WebFetch: infobae, ambito, La Nacion (Clarin bloqueado). agenda.py: nada oficial hasta el 28/12; HOY NO HAY NOTA DE EMPRESAS.",
       "angulo": "Mismas portadas que la corrida de las 07:00 y mismo resultado: reservas maximas desde 2019 y depositos en dolares (cubiertos 25/08, 18/11 y 28/11; sin cuenta nueva para el bolsillo), asueto bancario del 31/12 (repite el comunicado), devolucion del 30% del dolar tarjeta (sin RG vigente que cierre el requisito; dolar tarjeta cubierto 10/11), tasas vs dolar (cubierto 08/11 y 07/12), colectivos $6.096 M (cinco notas de subsidios; no le cambia nada al lector), jubilaciones y poder de compra (movilidad ya cubierta), Bienes Personales (cubierto). EMPRESAS: HR de CNV (recompras, dividendos Caja de Valores, Mastellone, Arcor, GeoPark RIGI) sin texto legible ni cifra ancla nueva.",
       "motivo_descarte": "ninguna pasa el filtro 2b: o ya esta cubierta sin angulo nuevo o repite el comunicado"
+    },
+    {
+      "fecha": "2026-12-25",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redaccion del 25/12/2026 17:00 (Navidad, SIN_TEMA, tercera del dia). portadas: infobae, la nacion, ambito con webfetch (clarin bloqueado). agenda.py: nada oficial hasta el 28/12; HOY NO HAY NOTA DE EMPRESAS (solo recompras, dividendos de Caja de Valores y HR sin texto legible). candidatas: (1) devolucion del 30% de percepciones de dolar tarjeta desde el 01/01/2027: guia de tramite sin cuenta propia verificable, repite lo de ARCA y ya hay notas de dolar tarjeta; (2) colectivos devuelven subsidios por 6096 millones (la nacion): no se encontro resolucion ni documento primario; (3) ventas navidenas CAME 0,1%: dato de una camara, sin documento oficial ni cruce propio; (4) reservas brutas BCRA maximo desde 2019 y depositos en dolares 45.000 millones: ya cubiertos (depositos record 24/10) sin angulo nuevo, dato diario sin hallazgo; (5) empresas CNV: recompras (Macro, BYMA, IRSA) ya cubiertas el 22/11 y HR de GeoPark RIGI, Mastellone y Arcor sin texto legible.",
+      "motivo_descarte": "ninguna candidata pasa el filtro 2b con documento primario y aporte propio"
     }
   ]
 }
