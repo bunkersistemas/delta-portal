@@ -1,11 +1,443 @@
 {
-  "generado": "2026-12-21T07:04",
+  "generado": "2026-12-25T07:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3606323",
+      "fuente": "CNV",
+      "fecha": "2026-12-24T16:26",
+      "entidad": "A3 MERCADOS S.A",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - 24.12.2026 - INFORME DIARIO PROGRAMA RECOMPRA DE ACCIONES PROPIAS",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/9190E9CD-B772-4CDA-ADFD-EC643C17C032"
+    },
+    {
+      "id": "cnv-3606315",
+      "fuente": "CNV",
+      "fecha": "2026-12-24T15:33",
+      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS.",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/1F534964-DD7B-4CE7-95F4-C4AC26F0336F"
+    },
+    {
+      "id": "cnv-3606314",
+      "fuente": "CNV",
+      "fecha": "2026-12-24T15:28",
+      "entidad": "BANCO MACRO SA",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/A282E377-4EAD-4A98-8D18-B040877C8E9A"
+    },
+    {
+      "id": "cnv-3606301",
+      "fuente": "CNV",
+      "fecha": "2026-12-24T14:15",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV Y BYMA DIGITAL 8602 DICIEMBRE",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/1785F513-3F7E-4DBB-A324-2A00C5FCA32F"
+    },
+    {
+      "id": "cnv-3606233",
+      "fuente": "CNV",
+      "fecha": "2026-12-23T18:52",
+      "entidad": "BANCO MACRO SA",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/560E53D6-1F95-4713-B35B-8BF2653148F2"
+    },
+    {
+      "id": "cnv-3606227",
+      "fuente": "CNV",
+      "fecha": "2026-12-23T18:22",
+      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS.",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/562151A8-A711-46D6-85AB-F27EEA466578"
+    },
+    {
+      "id": "cnv-3606221",
+      "fuente": "CNV",
+      "fecha": "2026-12-23T18:08",
+      "entidad": "CENTRAL PUERTO",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE (23 12 26) CENTRAL PUERTO",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/F9C7CDCB-73A0-4F18-9796-4E46A935C139"
+    },
+    {
+      "id": "cnv-3606061",
+      "fuente": "CNV",
+      "fecha": "2026-12-23T15:50",
+      "entidad": "MASTELLONE HERMANOS S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - HECHO RELEVANTE DEL 23 DE DICIEMBRE DE 2026.-",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/D894977D-09D3-4370-8B45-CDB8A89D9DA5"
+    },
+    {
+      "id": "cnv-3605925",
+      "fuente": "CNV",
+      "fecha": "2026-12-23T12:57",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8705 DIC",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/CB795A26-93BB-4215-9059-68E2711BAE4F"
+    },
+    {
+      "id": "cnv-3605918",
+      "fuente": "CNV",
+      "fecha": "2026-12-23T12:57",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8657 DIC",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/CD611268-5CA3-4C53-AC70-CF304B3F0C4B"
+    },
+    {
+      "id": "cnv-3605894",
+      "fuente": "CNV",
+      "fecha": "2026-12-23T11:29",
+      "entidad": "BANCO MACRO SA",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HR - SUSPENSION OPERATORIA 24.12.26",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/76B0DB77-F554-4377-B2DA-51285B4D3C3D"
+    },
+    {
+      "id": "cnv-3605890",
+      "fuente": "CNV",
+      "fecha": "2026-12-23T11:27",
+      "entidad": "GEOPARK ARGENTINA SA",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - APROBACIÓN RIGI DEL PROYECTO DE DESARROLLO INTEGRADO LOMA JARILLOSA ESTE - PUESTO SILVA OESTE",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/4FBE80B9-E631-470E-838C-C7AB3E0FBC1A"
+    },
+    {
+      "id": "cnv-3605850",
+      "fuente": "CNV",
+      "fecha": "2026-12-23T10:28",
+      "entidad": "VMOS S. A",
+      "tipo": "financiamiento",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - PERFECCIONAMIENTO DE LA CESIÓN EN GARANTÍA DE LAS OBLIGACIONES NEGOCIABLES CLASE 1- ADICIONALES",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/EB99E07B-BF08-4AC0-AFCD-D07E5F05FDC4"
+    },
+    {
+      "id": "cnv-3605859",
+      "fuente": "CNV",
+      "fecha": "2026-12-23T10:25",
+      "entidad": "IRSA INVERSIONES Y REPRESENTACIONES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - IRSA HR RECOMPRA 22-12-26",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/5A75E66E-2DDD-4609-80E6-AF35C1862C49"
+    },
+    {
+      "id": "cnv-3605816",
+      "fuente": "CNV",
+      "fecha": "2026-12-22T19:17",
+      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - RECTIFICACION NOTA ID #3605813 - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/3DB24A76-99A8-4E75-9D27-CEB306E7A683"
+    },
+    {
+      "id": "cnv-3605813",
+      "fuente": "CNV",
+      "fecha": "2026-12-22T19:07",
+      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS.",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/C80D2889-B5B7-4E6F-A064-AC45433FC178"
+    },
+    {
+      "id": "cnv-3605808",
+      "fuente": "CNV",
+      "fecha": "2026-12-22T18:52",
+      "entidad": "BANCO MACRO SA",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/968AEE4D-586B-4761-AF16-4BA9199C46C0"
+    },
+    {
+      "id": "cnv-3605796",
+      "fuente": "CNV",
+      "fecha": "2026-12-22T18:08",
+      "entidad": "CRESUD SACIF Y A",
+      "tipo": "financiamiento",
+      "descripcion": "INFORMACIÓN FINANCIERA - HECHO RELEVANTE - RECOMPRA DE OBLIGACIONES NEGOCIABLES",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/221F2F09-83EF-489C-B31F-E0B7DFA108F6"
+    },
+    {
+      "id": "cnv-3605787",
+      "fuente": "CNV",
+      "fecha": "2026-12-22T17:45",
+      "entidad": "CONSULTATIO S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN FINANCIERA - CTIO - CNV - HECHO RELEVANTE ADQUISICIÓN DE ACCIONES PROPIAS",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/C066F145-7936-422A-924E-2F988F114350"
+    },
+    {
+      "id": "cnv-3605731",
+      "fuente": "CNV",
+      "fecha": "2026-12-22T16:58",
+      "entidad": "INDUSTRIAL AND COMMERCIAL BANK OF CHINA (ARGENTINA) S.A.U",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE SE INFORMAN DESIGNACIONES",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/64680A1A-0B9D-4F0E-9977-FF161EEDE840"
+    },
+    {
+      "id": "cnv-3605699",
+      "fuente": "CNV",
+      "fecha": "2026-12-22T16:57",
+      "entidad": "TRANSPORTADORA DE GAS DEL SUR S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN COMERCIAL - OPERACIONES CON PARTES RELACIONADAS ART. 72 LEY N° 26.831 - LA SOCIEDAD EN SU REUNIÓN DEL DÍA DE LA FECHA, APROBÓ LOS ACUERDOS A SER CELEBRADOS POR TGS CON PAMPA ENERGÍA S.A., EN EL MARCO DEL PROYECTO",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/662A7F26-6231-4265-BEE2-B894D11D05AB"
+    },
+    {
+      "id": "cnv-3605678",
+      "fuente": "CNV",
+      "fecha": "2026-12-22T16:56",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8770 RECTIFICATIVO",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/2E77739F-DE3B-4A89-8DE1-08760CEDC63F"
+    },
+    {
+      "id": "cnv-3605675",
+      "fuente": "CNV",
+      "fecha": "2026-12-22T16:56",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV Y BYMA DIGITAL 8602 DIC",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/A77F6746-BD08-463E-8A03-16AB72E89157"
+    },
+    {
+      "id": "cnv-3605674",
+      "fuente": "CNV",
+      "fecha": "2026-12-22T16:56",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV Y BYMA DIGITAL 8602 DIC 1",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/45A3CDE6-194A-4DA9-BAE3-A6B55CED3679"
+    },
+    {
+      "id": "cnv-3605624",
+      "fuente": "CNV",
+      "fecha": "2026-12-22T15:31",
+      "entidad": "BANCO DE SAN JUAN S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - APROBACIÓN DEL COMPROMISO PREVIO DE FUSIÓN A CELEBRARSE CON NUEVO BANCO DE SANTA FE S.A. (\"NBSF\"), NUEVO BANCO DE ENTRE RIOS S.A. (\"NBERSA\") Y HOLDING DEL LITORAL S.A. (\"HDL\").",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/72D2B16F-2831-479B-8C9E-4B81A198D293"
+    },
+    {
+      "id": "cnv-3605544",
+      "fuente": "CNV",
+      "fecha": "2026-12-22T12:49",
+      "entidad": "PUENTE HNOS. S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - PUENTE HNOS. S.A. – HECHO RELEVANTE – RECOMPRA DE ONS",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/4583B8BB-D5AA-40F8-AF14-697D3D9F7586"
+    },
+    {
+      "id": "cnv-3605442",
+      "fuente": "CNV",
+      "fecha": "2026-12-22T10:30",
+      "entidad": "IRSA INVERSIONES Y REPRESENTACIONES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - IRSA HR RECOMPRA 21-12-26",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/0F04BEA7-FD21-4F81-893E-0FA67540E424"
+    },
+    {
+      "id": "cnv-3605412",
+      "fuente": "CNV",
+      "fecha": "2026-12-22T09:40",
+      "entidad": "CENTRAL DOCK SUD SOCIEDAD ANONIMA",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - HECHO RELEVANTE - RENUNCIA DE DIRECTOR SUPLENTE",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/9B807F26-0B12-43C2-BA19-B88A91FC4967"
+    },
+    {
+      "id": "cnv-3605384",
+      "fuente": "CNV",
+      "fecha": "2026-12-21T19:04",
+      "entidad": "YPF ENERGÍA ELÉCTRICA S.A",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE PS EL QUEMADO Y PROYECTO BESS",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/F94A315A-3006-454C-83B3-987D12951CD2"
+    },
+    {
+      "id": "cnv-3605382",
+      "fuente": "CNV",
+      "fecha": "2026-12-21T18:56",
+      "entidad": "BANCO MACRO SA",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/B333FEC2-0A32-4175-A3C1-22AA7C8D63C8"
+    },
+    {
+      "id": "cnv-3605373",
+      "fuente": "CNV",
+      "fecha": "2026-12-21T18:31",
+      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS.",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/244F409B-B6D2-4942-B3EE-B88534C4A435"
+    },
+    {
+      "id": "cnv-3605361",
+      "fuente": "CNV",
+      "fecha": "2026-12-21T18:19",
+      "entidad": "MASTELLONE HERMANOS S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - HECHO RELEVANTE DEL 21 DE DICIEMBRE DE 2026.-",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/2AF0D0E1-9472-4561-B3F6-FB3575619D94"
+    },
+    {
+      "id": "cnv-3605195",
+      "fuente": "CNV",
+      "fecha": "2026-12-21T17:59",
+      "entidad": "MASTELLONE HERMANOS S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - HECHO RELEVANTE DEL 21 DE DICIEMBRE DE 2026.-",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/5F9A3F44-3A1E-4446-B8F1-20C17DDAB5BB"
+    },
+    {
+      "id": "cnv-3605317",
+      "fuente": "CNV",
+      "fecha": "2026-12-21T17:41",
+      "entidad": "ARCOR SAIC",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - HECHO RELEVANTE DEL 21 DE DICIEMBRE DEL 2026",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/1CA9443D-48A0-4D6F-8684-3059B3E1E41D"
+    },
+    {
+      "id": "cnv-3605295",
+      "fuente": "CNV",
+      "fecha": "2026-12-21T17:40",
+      "entidad": "ARCOR SAIC",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - HECHO RELEVANTE DEL 21 DE DICIEMBRE DEL 2026",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/8CCDEFB5-ADE0-4861-B6D5-F78571D2E2F4"
+    },
+    {
+      "id": "cnv-3605057",
+      "fuente": "CNV",
+      "fecha": "2026-12-21T12:47",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8553",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/98464ACE-C007-4A2F-BF8E-E0E527BB8992"
+    },
+    {
+      "id": "cnv-3605058",
+      "fuente": "CNV",
+      "fecha": "2026-12-21T12:46",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8550",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/18C7CC41-3B5C-4CAD-A995-5BFEB90EC211"
+    },
+    {
+      "id": "cnv-3605055",
+      "fuente": "CNV",
+      "fecha": "2026-12-21T12:43",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8767",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/42171524-5BF1-44FB-AF77-6CBB9FE08007"
+    },
+    {
+      "id": "cnv-3605053",
+      "fuente": "CNV",
+      "fecha": "2026-12-21T12:41",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8770",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/0E2CA0D0-C0AA-4A61-BE6F-2F802228B7E9"
+    },
+    {
+      "id": "cnv-3605052",
+      "fuente": "CNV",
+      "fecha": "2026-12-21T12:30",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8769",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/99263FDD-ABE0-4E7C-8206-10AC21ED14DF"
+    },
+    {
+      "id": "cnv-3605051",
+      "fuente": "CNV",
+      "fecha": "2026-12-21T12:29",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8726",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/89267ECC-D9ED-4415-9182-93382D56F85D"
+    },
+    {
+      "id": "cnv-3605049",
+      "fuente": "CNV",
+      "fecha": "2026-12-21T12:25",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8695",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/A459BAA1-4C36-4195-988D-02BDA58211DF"
+    },
+    {
+      "id": "cnv-3605047",
+      "fuente": "CNV",
+      "fecha": "2026-12-21T12:24",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8697",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/9637AE50-218B-4869-B887-06ABEEA17AF1"
+    },
+    {
+      "id": "cnv-3605046",
+      "fuente": "CNV",
+      "fecha": "2026-12-21T12:23",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8554",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/AD3B4A79-E124-48AE-A1E6-DBA363568366"
+    },
+    {
+      "id": "cnv-3605045",
+      "fuente": "CNV",
+      "fecha": "2026-12-21T12:22",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8725",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/CC9D70C9-829B-4A00-A758-4E1AB2938D10"
+    },
+    {
+      "id": "cnv-3605043",
+      "fuente": "CNV",
+      "fecha": "2026-12-21T12:21",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8575",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/BF446D22-4BC2-40BB-B4D6-1E83AFCA1F90"
+    },
+    {
+      "id": "cnv-3604961",
+      "fuente": "CNV",
+      "fecha": "2026-12-21T10:34",
+      "entidad": "IRSA INVERSIONES Y REPRESENTACIONES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - IRSA HR RECOMPRA 18-12-26",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/7339E7D8-9DFE-4EF3-B762-A18D13A05CAB"
+    },
+    {
+      "id": "cnv-3604925",
+      "fuente": "CNV",
+      "fecha": "2026-12-21T08:15",
+      "entidad": "LOMA NEGRA CIASA",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - HECHO RELEVANTE - RECOMPRA DE ACCIONES PROPIAS",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/92903DAF-FA7A-4196-B303-D1139B3D249E"
+    },
     {
       "id": "cnv-3604880",
       "fuente": "CNV",
@@ -1391,116 +1823,6 @@
       "tipo": "financiamiento",
       "descripcion": "INFORMACIÓN SOCIETARIA - EMISIÓN DE OBLIGACIONES NEGOCIABLES DE COLOCACIÓN PRIVADA",
       "url": "https://aif2.cnv.gov.ar/Presentations/publicview/F983034B-919B-4186-A95B-53105199B025"
-    },
-    {
-      "id": "cnv-3596022",
-      "fuente": "CNV",
-      "fecha": "2026-11-24T19:20",
-      "entidad": "EMPRESA DISTRIBUIDORA Y COMERCIALIZADORA NORTE SA",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE PAGO TOTAL OBLIGACIÓN NEGOCIABLE CLASE 3",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/FBE8786A-26BA-4442-93C1-F6AA86108C01"
-    },
-    {
-      "id": "cnv-3596017",
-      "fuente": "CNV",
-      "fecha": "2026-11-24T18:51",
-      "entidad": "BANCO MACRO SA",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/0CAA1801-F01C-433D-846E-199040AB7BDF"
-    },
-    {
-      "id": "cnv-3596012",
-      "fuente": "CNV",
-      "fecha": "2026-11-24T18:28",
-      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/32DDC04E-FE2B-4F86-BD06-CD956E61A490"
-    },
-    {
-      "id": "cnv-3595971",
-      "fuente": "CNV",
-      "fecha": "2026-11-24T17:24",
-      "entidad": "CIA. DE TRANSPORTE DE ENERGIA ELECTRICA",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE_ RECOMPRA DIARIA DE ACCIONES",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/803CA046-8F1F-445A-91E3-46DA64096E35"
-    },
-    {
-      "id": "cnv-3595932",
-      "fuente": "CNV",
-      "fecha": "2026-11-24T17:17",
-      "entidad": "PSA FINANCE ARGENTINA COMPAÑÍA FINANCIERA S.A",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN FINANCIERA - HECHO RELEVANTE AVALES - FIANZAS - GARANTÍAS",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/389D929D-9333-4303-B523-A8F55D318B75"
-    },
-    {
-      "id": "cnv-3595856",
-      "fuente": "CNV",
-      "fecha": "2026-11-24T16:03",
-      "entidad": "INDUSTRIAL AND COMMERCIAL BANK OF CHINA (ARGENTINA) S.A.U",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE RENUNCIA Y DESIGNACIÓN DIRECTOR TITULAR",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/4DF74F88-9634-4669-8E0C-0C425EF09C1C"
-    },
-    {
-      "id": "cnv-3595618",
-      "fuente": "CNV",
-      "fecha": "2026-11-24T10:23",
-      "entidad": "GRUPO FINANCIERO GALICIA S.A",
-      "tipo": "hecho",
-      "descripcion": "HECHO RELEVANTE",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/D0DF9AB6-AC47-4B9C-BE76-529DDCAD77EB"
-    },
-    {
-      "id": "cnv-3595582",
-      "fuente": "CNV",
-      "fecha": "2026-11-24T09:56",
-      "entidad": "SPECIAL GRAINS S A",
-      "tipo": "financiamiento",
-      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - INFORMA LA CO-EMISIÓN CON SPECIAL GRAINS S.A DE LAS OBLIGACIONES NEGOCIABLES CLASE IV",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/9F3DDE9B-AE14-4274-A03D-A534426986C4"
-    },
-    {
-      "id": "cnv-3595581",
-      "fuente": "CNV",
-      "fecha": "2026-11-24T09:50",
-      "entidad": "PETROAGRO S.A",
-      "tipo": "financiamiento",
-      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - INFORMA LA CO-EMISIÓN CON SPECIAL GRAINS DE LAS OBLIGACIONES NEGOCIABLES CLASE IV",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/8F806D29-39B5-466E-997F-D3B849F94769"
-    },
-    {
-      "id": "cnv-3595587",
-      "fuente": "CNV",
-      "fecha": "2026-11-24T09:40",
-      "entidad": "A3 MERCADOS S.A",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - 24.11.2026 - INFORME DIARIO PROGRAMA RECOMPRA DE ACCIONES PROPIAS",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/060532CE-9B01-462B-A0C5-588043F16155"
-    },
-    {
-      "id": "sec-0001292814-26-005394",
-      "fuente": "SEC",
-      "fecha": "2026-11-24",
-      "entidad": "BBVA Argentina",
-      "ticker": "BBAR",
-      "tipo": "balance",
-      "descripcion": "6-K Financial Statements as of September 30, 2026 – Sect. 63 BYMA listing rules and regulations – Translation of a submission from Banco BBVA Argentina S.A to the CNV dated on Novemb",
-      "url": "https://www.sec.gov/Archives/edgar/data/913059/000129281426005394/bbar20261124_6k.htm"
-    },
-    {
-      "id": "sec-0001292814-26-005393",
-      "fuente": "SEC",
-      "fecha": "2026-11-24",
-      "entidad": "BBVA Argentina",
-      "ticker": "BBAR",
-      "tipo": "balance",
-      "descripcion": "6-K Banco BBVA Argentina S.A. reports consolidated third quarter earnings for fiscal year 2026. 3Q26 Earnings Release BBVA Argentina November 24, 2026 Buenos Aires, Argentina 3Q26 Co",
-      "url": "https://www.sec.gov/Archives/edgar/data/913059/000129281426005393/bbarpr3q26_6k.htm"
     }
   ],
   "anuncios": [],
@@ -1508,6 +1830,7 @@
     "sec-0000931427-26-000017": "2026-12-04",
     "sec-0000931427-26-000018": "2026-12-09",
     "sec-0000931427-26-000019": "2026-12-09",
+    "sec-0000931427-26-000020": "2026-12-23",
     "sec-0000933267-26-000088": "2026-11-30",
     "sec-0000933267-26-000090": "2026-12-03",
     "sec-0000933267-26-000092": "2026-12-10",
@@ -1518,9 +1841,12 @@
     "sec-0000933267-26-000103": "2026-12-16",
     "sec-0000933267-26-000105": "2026-12-17",
     "sec-0000933267-26-000109": "2026-12-18",
+    "sec-0000933267-26-000111": "2026-12-21",
+    "sec-0000933267-26-000113": "2026-12-22",
+    "sec-0000933267-26-000115": "2026-12-23",
     "sec-0001034957-26-000090": "2026-12-14",
     "sec-0001034957-26-000093": "2026-12-18",
-    "sec-0001104659-26-131670": "2026-11-24",
+    "sec-0001034957-26-000095": "2026-12-22",
     "sec-0001104659-26-132135": "2026-11-25",
     "sec-0001104659-26-132171": "2026-11-25",
     "sec-0001104659-26-132187": "2026-11-27",
@@ -1545,10 +1871,13 @@
     "sec-0001104659-26-138524": "2026-12-17",
     "sec-0001104659-26-138605": "2026-12-18",
     "sec-0001104659-26-139184": "2026-12-18",
-    "sec-0001114700-26-000087": "2026-11-24",
+    "sec-0001104659-26-139277": "2026-12-21",
+    "sec-0001104659-26-139316": "2026-12-21",
+    "sec-0001104659-26-139664": "2026-12-21",
+    "sec-0001104659-26-140488": "2026-12-23",
+    "sec-0001104659-26-140639": "2026-12-23",
+    "sec-0001104659-26-140644": "2026-12-23",
     "sec-0001114700-26-000091": "2026-12-04",
-    "sec-0001193125-26-470918": "2026-11-23",
-    "sec-0001193125-26-473127": "2026-11-24",
     "sec-0001193125-26-476775": "2026-11-25",
     "sec-0001193125-26-478694": "2026-11-25",
     "sec-0001193125-26-480828": "2026-11-30",
@@ -1566,6 +1895,10 @@
     "sec-0001193125-26-498434": "2026-12-16",
     "sec-0001193125-26-500282": "2026-12-17",
     "sec-0001193125-26-502091": "2026-12-18",
+    "sec-0001193125-26-503913": "2026-12-21",
+    "sec-0001193125-26-506107": "2026-12-22",
+    "sec-0001193125-26-507362": "2026-12-23",
+    "sec-0001193125-26-508773": "2026-12-23",
     "sec-0001292814-26-005396": "2026-11-25",
     "sec-0001292814-26-005442": "2026-12-01",
     "sec-0001292814-26-005454": "2026-12-03",
@@ -1574,10 +1907,10 @@
     "sec-0001292814-26-005560": "2026-12-16",
     "sec-0001517399-26-000036": "2026-11-30",
     "sec-0001554855-26-002449": "2026-11-30",
-    "sec-0001711375-26-000066": "2026-11-23",
     "sec-0001711375-26-000069": "2026-11-30",
     "sec-0001711375-26-000071": "2026-12-07",
     "sec-0001711375-26-000073": "2026-12-09",
-    "sec-0001711375-26-000075": "2026-12-14"
+    "sec-0001711375-26-000075": "2026-12-14",
+    "sec-0001711375-26-000077": "2026-12-21"
   }
 }
