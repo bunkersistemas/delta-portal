@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-26T12:20:44-03:00",
+    "actualizado": "2026-12-26T17:25:48-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-26-antineoplasicos-importados-casi-1-de-cada-5-pesos-industria-farmaceutica",
+      "titulo": "Casi 1 de cada 5 pesos de la industria farmacéutica son antineoplásicos e inmunomoduladores importados",
+      "bajada": "Los antineoplásicos e inmunomoduladores importados que los laboratorios revenden en el país pesan cada vez más en la facturación de la industria farmacéutica: eran 12,0 de cada 100 pesos en 2017 y 18,4 en 2025. En el tercer trimestre de 2026, con cifra estimada por el INDEC, llegan a 19,4.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "18,4%",
+      "numero_label": "de la facturación de la industria farmacéutica en 2025 fue reventa de antineoplásicos e inmunomoduladores importados (12,0% en 2017)",
+      "fecha": "2026-12-26",
+      "hora": "17:30",
+      "archivo": "articulos/2026-12-26-antineoplasicos-importados-casi-1-de-cada-5-pesos-industria-farmaceutica.html",
+      "verificacion": "verificada",
+      "fuentes": 6,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "INDEC informe industria farmaceutica 3T-2026 (21/12/2026) + planilla sh_industria_farmaceutica_2026.xls cuadros 2 y 4: suma 4T 2025 reventa grupo L 2.000.370,7 / total 10.860.855,3 = 18,418%; 2017 11.694,6 / 97.730,8 = 11,97%; contraste aduana INDEC cap. 30 CIF 2025 US$3.042 M vs reventa total convertida US$2.967 M (-2,4%), posicion 3002 +23,8% 2025 y +47% 3T26"
+    },
     {
       "id": "2026-12-26-intereses-utilidades-exterior-dos-tercios-superavit-comercial",
       "titulo": "Los intereses y utilidades con el exterior equivalen a casi dos tercios del superávit comercial",

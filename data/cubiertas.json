@@ -11969,12 +11969,21 @@
       "motivo_descarte": "SIN_TEMA: ninguna candidata nueva pasa el filtro 2b con cifra ancla verificable"
     },
     {
-          "fecha": "2026-12-26",
-          "estado": "descartada",
-          "id": "",
-          "tema": "descartes de la corrida de redaccion del 26/12/2026 17:01 (MODO RESERVA, corrida 2; FRENAR por verificacion). Portadas no barridas. agenda.py: nada oficial hasta el 28/12; HOY NO HAY NOTA DE EMPRESAS (CNV: recompras, dividendos, HR ya descartados).",
-          "angulo": "PROBADA Y FRENADA: Industria farmaceutica 3T-2026 (INDEC, informe del 21/12, farm_12_26F160FE77E4.pdf + sh_industria_farmaceutica_2026.xls). Dato propio calculado y recalculado desde la planilla cruda (cuadros 2 y 4): antineoplasicos e inmunomoduladores (ATC L) = 878.404,8 M de $3.674.194,4 M facturados (23,9%; 16,6% en 1T-2017), y 712.028,1 M (81,1%) son reventa de importados; produccion nacional solo 17,5% del grupo, contra 93,5% en cardiovascular y 91,9% en sistema nervioso; el oncologico importado es 19,4% de todo lo facturado. FRENADA: no hay contraste independiente de magnitud para el grupo L (Comtrade/ICA no aislan oncologicos; Tiempo AR y Salud y Farmacos citan al INDEC; Mendoza solo confirma que compra oncologicos importados de India, sin participacion). Facturacion a precio de salida de fabrica y sin IVA, en pesos, sin unidades: no es precio al publico. Se puede retomar si aparece un contraste (aduana por posicion NCM 3004.xx antineoplasica o IQVIA). Otras: turismo (ETI nov) ya cubierto 4 veces; ICC/ISSP sin angulo de bolsillo.",
-          "motivo_descarte": "FRENAR: cifra ancla propia del INDEC recalculada pero sin contraste independiente (NEWSROOM seccion 3)"
+      "fecha": "2026-12-26",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redaccion del 26/12/2026 17:01 (MODO RESERVA, corrida 2; FRENAR por verificacion). Portadas no barridas. agenda.py: nada oficial hasta el 28/12; HOY NO HAY NOTA DE EMPRESAS (CNV: recompras, dividendos, HR ya descartados).",
+      "angulo": "PROBADA Y FRENADA: Industria farmaceutica 3T-2026 (INDEC, informe del 21/12, farm_12_26F160FE77E4.pdf + sh_industria_farmaceutica_2026.xls). Dato propio calculado y recalculado desde la planilla cruda (cuadros 2 y 4): antineoplasicos e inmunomoduladores (ATC L) = 878.404,8 M de $3.674.194,4 M facturados (23,9%; 16,6% en 1T-2017), y 712.028,1 M (81,1%) son reventa de importados; produccion nacional solo 17,5% del grupo, contra 93,5% en cardiovascular y 91,9% en sistema nervioso; el oncologico importado es 19,4% de todo lo facturado. FRENADA: no hay contraste independiente de magnitud para el grupo L (Comtrade/ICA no aislan oncologicos; Tiempo AR y Salud y Farmacos citan al INDEC; Mendoza solo confirma que compra oncologicos importados de India, sin participacion). Facturacion a precio de salida de fabrica y sin IVA, en pesos, sin unidades: no es precio al publico. Se puede retomar si aparece un contraste (aduana por posicion NCM 3004.xx antineoplasica o IQVIA). Otras: turismo (ETI nov) ya cubierto 4 veces; ICC/ISSP sin angulo de bolsillo.",
+      "motivo_descarte": "FRENAR: cifra ancla propia del INDEC recalculada pero sin contraste independiente (NEWSROOM seccion 3)"
+    },
+    {
+      "fecha": "2026-12-26",
+      "estado": "en_cola",
+      "id": "2026-12-26-antineoplasicos-importados-casi-1-de-cada-5-pesos-industria-farmaceutica",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-26-antineoplasicos-importados-casi-1-de-cada-5-pesos-industria-farmaceutica.html",
+      "tema": "industria farmaceutica 3T-2026 (INDEC 21/12/2026): reventa de importados del grupo ATC L (antineoplasicos e inmunomoduladores) como parte de la facturacion total: 2017 12,0%, 2025 18,4%, 3T26e 19,4% (712.028,1 de 3.674.194,4 M); 81,1% del grupo L es reventa de importados (cardiovascular 6,1%, nervioso 7,7%, digestivo 34,9%) (modo reserva, corrida 3 del 26/12/2026; retomada de la descartada del 26/12 17:01)",
+      "angulo": "Cuenta que el informe no hace (peso del grupo L importado en el total, serie anual 2017-2025 desde la planilla). Contraste que faltaba: importaciones de la aduana INDEC capitulo 30 (US$3.042 M CIF 2025) vs reventa total convertida a dolares con A3500 trimestral (US$2.967 M, -2,4%); posicion 3002 +23,8% en 2025 y +47% en 3T26; la aduana no aisla antineoplasicos, declarado en la nota. 3T26 es estimado por el INDEC. NO afirmado: precios al publico, cantidades, quien paga. Scripts _privado/farm_final.py, farm_2017.py, farm_anual.py, farm_build.py."
     }
   ]
 }

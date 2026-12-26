@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 12:20:00 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:25:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>Casi 1 de cada 5 pesos de la industria farmacéutica son antineoplásicos e inmunomoduladores importados</title>
+      <link>https://coninteres.com/articulos/2026-12-26-antineoplasicos-importados-casi-1-de-cada-5-pesos-industria-farmaceutica.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-26-antineoplasicos-importados-casi-1-de-cada-5-pesos-industria-farmaceutica.html</guid>
+      <pubDate>Sat, 26 Dec 2026 17:30:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>Los antineoplásicos e inmunomoduladores importados que los laboratorios revenden en el país pesan cada vez más en la facturación de la industria farmacéutica: eran 12,0 de cada 100 pesos en 2017 y 18,4 en 2025. En el tercer trimestre de 2026, con cifra estimada por el INDEC, llegan a 19,4.</description>
+      <ci:numero>18,4%</ci:numero>
+      <ci:numeroEtiqueta>de la facturación de la industria farmacéutica en 2025 fue reventa de antineoplásicos e inmunomoduladores importados (12,0% en 2017)</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-26-antineoplasicos-importados-casi-1-de-cada-5-pesos-industria-farmaceutica.png" length="62155" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-26-antineoplasicos-importados-casi-1-de-cada-5-pesos-industria-farmaceutica.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>Los intereses y utilidades con el exterior equivalen a casi dos tercios del superávit comercial</title>
       <link>https://coninteres.com/articulos/2026-12-26-intereses-utilidades-exterior-dos-tercios-superavit-comercial.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>variación interanual de las conexiones móviles a internet de los hogares en septiembre de 2026, la primera baja de la serie del INDEC</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-14-hogares-menos-conexiones-celular-primera-vez.png" length="58688" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-14-hogares-menos-conexiones-celular-primera-vez.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>Del escalón H al I del monotributo, el tope sube 12% y la cuota 84%</title>
-      <link>https://coninteres.com/articulos/2026-12-14-monotributo-h-a-i-tope-sube-12-cuota-84.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-14-monotributo-h-a-i-tope-sube-12-cuota-84.html</guid>
-      <pubDate>Mon, 14 Dec 2026 12:30:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>En la tabla vigente desde agosto, el paso de la categoría H a la I del monotributo de servicios sube la cuota 84,4% ($441.041 más por mes) y el tope de facturación, solo 11,9%. Es el escalón donde la cuota extra pesa más frente a lo que se habilita facturar (54%): quien factura apenas por encima del tope de la H queda, descontadas las cuotas, con menos que quien se quedó en el tope. Antes de la recategorización de febrero, esta es la cuenta.</description>
-      <ci:numero>$441.041</ci:numero>
-      <ci:numeroEtiqueta>pesos más por mes de cuota de servicios al pasar de la categoría H a la I del monotributo</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-14-monotributo-h-a-i-tope-sube-12-cuota-84.png" length="53523" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-14-monotributo-h-a-i-tope-sube-12-cuota-84.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>
