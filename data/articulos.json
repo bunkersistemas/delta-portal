@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-24T14:01:50-03:00",
+    "actualizado": "2026-12-25T21:04:56-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-25-diez-grupos-ingreso-perdieron-contra-inflacion",
+      "titulo": "Los diez grupos de ingreso perdieron contra la inflación en un año",
+      "bajada": "Los precios subieron 33,6% en un año y el ingreso medio por persona de los hogares de los 31 aglomerados urbanos solo 25,4%, de $634.451 a $795.463 por mes en el tercer trimestre. Descontada la inflación, los diez grupos de ingreso (deciles) quedaron con menos poder de compra: de −4,0% en el noveno a −9,0% en el quinto. Los salarios registrados (RIPTE) perdieron menos: −3,0%.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "−6,1%",
+      "numero_label": "cayó el poder de compra del ingreso medio por persona de los hogares de los 31 aglomerados urbanos entre el tercer trimestre de 2025 y el de 2026",
+      "fecha": "2026-12-25",
+      "hora": "21:10",
+      "archivo": "articulos/2026-12-25-diez-grupos-ingreso-perdieron-contra-inflacion.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "INDEC, EPH, Evolución de la distribución del ingreso, 3T-2026 (23/12/2026, provisorio), cuadro 1.1: ingreso medio per cápita $795.463 contra $634.451 en 3T-2025 (informe 3T-2025): +25,4% en pesos. IPC nacional nivel general (serie_ipc_divisiones.csv), promedio jul-sep 2026 12.289,10 sobre 9.200,43 de 2025: +33,57%. Real = 1,2538/1,3357 - 1 = -6,13% (sep/sep -6,0%, ago/ago -6,1%). Contraste independiente: RIPTE jul-sep (SSS) +29,6% en pesos, -3,0% real. Recalculo: los diez totales por decil suman 24.039.591 millones contra 24.039.590 del total. Sin intervalos de confianza por decil en el informe."
+    },
     {
       "id": "2026-12-24-ia-pymes-adopcion-experimental-di-tella-fundar",
       "titulo": "El 41,6% de las pymes industriales y de software ya usa IA, pero 56% de las que la usan sigue en fase de prueba, según la Di Tella y Fundar",

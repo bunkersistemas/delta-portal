@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 14:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:05:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>Los diez grupos de ingreso perdieron contra la inflación en un año</title>
+      <link>https://coninteres.com/articulos/2026-12-25-diez-grupos-ingreso-perdieron-contra-inflacion.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-25-diez-grupos-ingreso-perdieron-contra-inflacion.html</guid>
+      <pubDate>Fri, 25 Dec 2026 21:10:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>Los precios subieron 33,6% en un año y el ingreso medio por persona de los hogares de los 31 aglomerados urbanos solo 25,4%, de $634.451 a $795.463 por mes en el tercer trimestre. Descontada la inflación, los diez grupos de ingreso (deciles) quedaron con menos poder de compra: de −4,0% en el noveno a −9,0% en el quinto. Los salarios registrados (RIPTE) perdieron menos: −3,0%.</description>
+      <ci:numero>−6,1%</ci:numero>
+      <ci:numeroEtiqueta>cayó el poder de compra del ingreso medio por persona de los hogares de los 31 aglomerados urbanos entre el tercer trimestre de 2025 y el de 2026</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-25-diez-grupos-ingreso-perdieron-contra-inflacion.png" length="49474" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-25-diez-grupos-ingreso-perdieron-contra-inflacion.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>El 41,6% de las pymes industriales y de software ya usa IA, pero 56% de las que la usan sigue en fase de prueba, según la Di Tella y Fundar</title>
       <link>https://coninteres.com/articulos/2026-12-24-ia-pymes-adopcion-experimental-di-tella-fundar.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>lo que ARCA recibió en 2025 y no gastó: el 30,5% de sus ingresos</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-09-arca-sobran-tres-de-cada-diez-pesos-presupuesto-tope.png" length="58905" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-09-arca-sobran-tres-de-cada-diez-pesos-presupuesto-tope.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>Con US$30.000 millones no se recompran los bonos: valen más del doble</title>
-      <link>https://coninteres.com/articulos/2026-12-08-recompra-deuda-30000-millones-bonos-valen-68000.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-08-recompra-deuda-30000-millones-bonos-valen-68000.html</guid>
-      <pubDate>Tue, 08 Dec 2026 21:30:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>MERCADOS</category>
-      <description>El presidente Javier Milei dijo que con US$30.000 millones «se lleva toda la deuda». La cuenta da otra cosa. Al cierre del 7 de diciembre, los Bonares y Globales en dólares de la reestructuración de 2020 valían en la Bolsa US$67.903 millones: con US$30.000 millones se compra el 44%. Aun contando solo los que están en manos privadas, no alcanza.</description>
-      <ci:numero>US$67.903 M</ci:numero>
-      <ci:numeroEtiqueta>valor de mercado de los Bonares y Globales en dólares de 2020 al cierre del 7 de diciembre de 2026; se deben US$97.800 millones de capital</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-08-recompra-deuda-30000-millones-bonos-valen-68000.png" length="65784" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-08-recompra-deuda-30000-millones-bonos-valen-68000.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>
