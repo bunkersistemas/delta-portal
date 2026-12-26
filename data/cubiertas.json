@@ -11942,6 +11942,14 @@
       "archivo": "cola/2026-12-26-comercio-menos-que-un-ano-antes-8-de-10-meses.html",
       "tema": "EMAE octubre 2026 (INDEC 21/12): sector comercio (G), 8 de 10 meses de 2026 con caida interanual, octubre -5,6%, acumulado -1,3%, oct vs oct-2023 -5,5% (modo reserva, corrida 2 del 26/12/2026: dato oficial del mes que no habiamos contado). Nota previa del tema: 24/09 (EMAE julio).",
       "angulo": "Cuenta propia que el informe no hace: serie mensual del comercio 2026 (8 de 10 meses abajo), acumulado ene-oct y comparacion contra octubre de 2023 (tres octubres casi iguales, 159,8/159,7/159,9, y 150,9 en 2026). Contraste CAME declarado con su diferencia. NO afirmado: causas, empleo, ventas en pesos, rubros. Scripts _privado/gen_comercio.py y manifiestos_comercio.py."
+    },
+    {
+      "fecha": "2026-12-26",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redaccion del 26/12/2026 12:00 (SIN_TEMA). Portadas con WebFetch: infobae, ambito, La Nacion (Clarin bloqueado). agenda.py: nada oficial hasta el 28/12 (supermercados octubre); HOY NO HAY NOTA DE EMPRESAS (CNV: recompras, dividendos Caja de Valores, HR Mastellone, GeoPark RIGI, fusion Banco de San Juan, sin cifra ancla nueva para el lector).",
+      "angulo": "PROBADAS Y FRENADAS: (1) 82% movil jubilados enero 2027 (ambito): movilidad ya cubierta, molde agotado. (2) Productividad total de los factores, el indice preferido de Milei (infobae): sin documento primario leido ni cuenta para el bolsillo. (3) Nacion giro $19.500 M a cinco provincias por inundaciones: no le cambia nada al lector comun. (4) Proyecto Pichetto contra autos chinos: politica, sin norma vigente. (5) Mercados, reservas, depositos en dolares, tasas vs dolar, Bienes Personales, ventas navidenas CAME, dolar tarjeta, industria una sola rama, plazo fijo para ganar $100.000, colectivos y subsidios: cubiertos o saturados, sin cuenta propia nueva. (6) Pregunta del dia ya renovada hoy.",
+      "motivo_descarte": "SIN_TEMA: ninguna candidata nueva pasa el filtro 2b"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-25T21:00",
+  "generado": "2026-12-26T12:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
@@ -1769,60 +1769,6 @@
       "tipo": "hecho",
       "descripcion": "INFORMACIÓN FINANCIERA - APROBACIÓN DIVIDENDO EN EFECTIVO POR ASAMBLEA $ 252.000.000",
       "url": "https://aif2.cnv.gov.ar/Presentations/publicview/8B095790-2527-41D0-B92C-AC2B79D58909"
-    },
-    {
-      "id": "cnv-3596515",
-      "fuente": "CNV",
-      "fecha": "2026-11-25T19:14",
-      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS.",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/7A74BCD5-8F29-4380-B5D7-FFA39B5D8B5F"
-    },
-    {
-      "id": "cnv-3596496",
-      "fuente": "CNV",
-      "fecha": "2026-11-25T18:50",
-      "entidad": "BANCO DE SERVICIOS Y TRANSACCIONES S.A.U",
-      "tipo": "balance",
-      "descripcion": "INFORMACIÓN FINANCIERA - INFORMACIÓN DE RESULTADOS SEGÚN ESTADOS FINANCIEROS AL 30 DE SEPTIEMBRE 2026",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/9ADC31A7-4077-40C6-8775-E900597E427B"
-    },
-    {
-      "id": "cnv-3596489",
-      "fuente": "CNV",
-      "fecha": "2026-11-25T18:31",
-      "entidad": "BANCO MACRO SA",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/D44A9631-D983-406C-82CB-00D6A3CFF615"
-    },
-    {
-      "id": "cnv-3596472",
-      "fuente": "CNV",
-      "fecha": "2026-11-25T17:59",
-      "entidad": "CIA. DE TRANSPORTE DE ENERGIA ELECTRICA",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE_ RECOMPRA DIARIA DE ACCIONES",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/1AA89C69-8C86-44AD-87EC-F9264A7C252E"
-    },
-    {
-      "id": "cnv-3596438",
-      "fuente": "CNV",
-      "fecha": "2026-11-25T17:13",
-      "entidad": "BANCO HIPOTECARIO S.A",
-      "tipo": "balance",
-      "descripcion": "INFORMACIÓN FINANCIERA - RESEÑA INFORMATIVA: ANUNCIA RESULTADOS 3 TRIMESTRE 2026",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/B2B31668-36F4-4F2F-965E-349784C19D64"
-    },
-    {
-      "id": "cnv-3596053",
-      "fuente": "CNV",
-      "fecha": "2026-11-25T09:06",
-      "entidad": "REBA COMPAÑÍA FINANCIERA S.A",
-      "tipo": "financiamiento",
-      "descripcion": "INFORMACIÓN SOCIETARIA - EMISIÓN DE OBLIGACIONES NEGOCIABLES DE COLOCACIÓN PRIVADA",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/F983034B-919B-4186-A95B-53105199B025"
     }
   ],
   "anuncios": [],
@@ -1847,8 +1793,6 @@
     "sec-0001034957-26-000090": "2026-12-14",
     "sec-0001034957-26-000093": "2026-12-18",
     "sec-0001034957-26-000095": "2026-12-22",
-    "sec-0001104659-26-132135": "2026-11-25",
-    "sec-0001104659-26-132171": "2026-11-25",
     "sec-0001104659-26-132187": "2026-11-27",
     "sec-0001104659-26-132522": "2026-11-27",
     "sec-0001104659-26-132784": "2026-11-30",
@@ -1878,8 +1822,6 @@
     "sec-0001104659-26-140639": "2026-12-23",
     "sec-0001104659-26-140644": "2026-12-23",
     "sec-0001114700-26-000091": "2026-12-04",
-    "sec-0001193125-26-476775": "2026-11-25",
-    "sec-0001193125-26-478694": "2026-11-25",
     "sec-0001193125-26-480828": "2026-11-30",
     "sec-0001193125-26-482854": "2026-12-01",
     "sec-0001193125-26-484331": "2026-12-02",
@@ -1899,7 +1841,6 @@
     "sec-0001193125-26-506107": "2026-12-22",
     "sec-0001193125-26-507362": "2026-12-23",
     "sec-0001193125-26-508773": "2026-12-23",
-    "sec-0001292814-26-005396": "2026-11-25",
     "sec-0001292814-26-005442": "2026-12-01",
     "sec-0001292814-26-005454": "2026-12-03",
     "sec-0001292814-26-005482": "2026-12-10",
