@@ -11959,6 +11959,14 @@
       "archivo": "cola/2026-12-26-intereses-utilidades-exterior-dos-tercios-superavit-comercial.html",
       "tema": "balanza de pagos 3T-2026 (INDEC 22/12/2026): cuenta corriente de 12 meses (4T25-3T26) +2.532 M con superavit de bienes 30.412 M, servicios -11.132 M e ingreso primario -20.009 M = 65,8% del superavit de bienes (modo reserva, corrida 2 del 26/12/2026: dato oficial del mes que no habiamos contado). Notas previas del tema: 23/07 (cuenta corriente 1T) y 29/09 (dividendos 2T).",
       "angulo": "Suma de cuatro trimestres y proporcion que el informe no hace: ingreso primario / superavit de bienes = 65,8% (97,9% un ano antes), dos records de la serie 2006 (bienes y primario), inversion directa 12.367 vs 7.222 (+71%) explica 82% de la suba del primario. Contraste BCRA balance cambiario jul-sep (primario -5.145 vs -5.414). Declarado: utilidades devengadas incluyen reinversion; el 1T-26 fue revisado (cc -1.651 -> -2.411) sin explicacion. NO afirmado: causas del salto ni efecto sobre el dolar. Scripts _privado/bp_calc.py, bp_calc2.py, gen_bp.py y manif_bp.py."
+    },
+    {
+      "fecha": "2026-12-26",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redaccion del 26/12/2026 17:00 (SIN_TEMA, tercera del dia). Portadas con WebFetch: infobae, ambito, La Nacion (Clarin no barrido). agenda.py: nada oficial hasta el 28/12 (supermercados octubre); HOY NO HAY NOTA DE EMPRESAS (CNV: recompras, dividendos de Caja de Valores, HR Mastellone, GeoPark RIGI, fusion Banco de San Juan, sin cifra ancla nueva para el lector).",
+      "angulo": "PROBADAS Y FRENADAS: (1) EE.UU. desplaza a China como principal destino de exportaciones 2026 (infobae): destino/EEUU y China ya cubiertos varias veces, sin cuenta propia nueva. (2) Productor recibe menos que el promedio historico en la cadena agroalimentaria: indice privado (CAME IPOD), sin documento oficial. (3) Industrias que pasan de fabricar a importar: apertura comercial ya cubierta. (4) Ventas navidenas CAME 0,1%, plazo fijo para ganar $100.000, recompra de deuda, Bienes Personales, depositos en dolares, 82% movil jubilados, reservas: cubiertos o saturados. (5) Pista de Ezeiza USD 80 M, YPF-Disney, Carrefour Banco: anuncios sin documento primario ni cuenta para el bolsillo. Ya hubo 2 notas hoy (comercio EMAE, intereses y utilidades).",
+      "motivo_descarte": "SIN_TEMA: ninguna candidata nueva pasa el filtro 2b con cifra ancla verificable"
     }
   ]
 }
