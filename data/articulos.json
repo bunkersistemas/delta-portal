@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-26T07:06:42-03:00",
+    "actualizado": "2026-12-26T12:20:44-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-26-intereses-utilidades-exterior-dos-tercios-superavit-comercial",
+      "titulo": "Los intereses y utilidades con el exterior equivalen a casi dos tercios del superávit comercial",
+      "bajada": "El país tuvo un superávit de bienes de US$30.412 millones, el más alto de la serie del INDEC, y la cuenta corriente dejó solo US$2.532 millones. Entre octubre de 2025 y septiembre de 2026, el saldo de intereses y utilidades con el exterior fue de US$20.009 millones en contra: el 65,8% de ese superávit. El salto viene sobre todo de las utilidades de empresas con dueños extranjeros, que en parte se reinvierten en el país.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "65,8%",
+      "numero_label": "del superávit de bienes de octubre de 2025 a septiembre de 2026 equivale al saldo de intereses y utilidades con el exterior",
+      "fecha": "2026-12-26",
+      "hora": "12:40",
+      "archivo": "articulos/2026-12-26-intereses-utilidades-exterior-dos-tercios-superavit-comercial.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 7 min",
+      "numero_fuente": "INDEC balanza de pagos 3T-2026 (22/12/2026, provisorio), bal_12_2616B6832B36.pdf + cin_III_2026.xls cuadro 1: 4T25-3T26 bienes 6.283+6.339+9.334+8.455 = 30.412; ingreso primario -3.219-5.366-6.010-5.414 = -20.009; servicios -11.132; secundario +3.261; cuenta corriente +2.532 (suma de los cuatro saldos). 20.009/30.412 = 65,8%. Ventana anterior (4T24-3T25): bienes 13.995, primario -13.708 (97,9%), cc -8.005. Records serie 2006: bienes 12m 30.412 (anterior 26.305 a 2T26); primario 12m -20.009 (anterior -18.904 a 2T19). Contraste: BCRA balance cambiario jul-ago-sep 2026 (informes 2026-07/08/09): primario -2.772-1.651-722 = -5.145 (INDEC 3T -5.414, 5% de diferencia); bienes +4.077+3.176+3.317 = 10.570 (INDEC 8.455, diferencia declarada); U y D girados 451+469+200 = 1.120 vs 3.836 devengados INDEC. Coincide en signo y orden de magnitud."
+    },
     {
       "id": "2026-12-26-comercio-menos-que-un-ano-antes-8-de-10-meses",
       "titulo": "El comercio produjo menos que un año antes en 8 de los 10 meses de 2026",

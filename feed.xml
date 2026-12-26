@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 07:07:00 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:20:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>Los intereses y utilidades con el exterior equivalen a casi dos tercios del superávit comercial</title>
+      <link>https://coninteres.com/articulos/2026-12-26-intereses-utilidades-exterior-dos-tercios-superavit-comercial.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-26-intereses-utilidades-exterior-dos-tercios-superavit-comercial.html</guid>
+      <pubDate>Sat, 26 Dec 2026 12:40:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>El país tuvo un superávit de bienes de US$30.412 millones, el más alto de la serie del INDEC, y la cuenta corriente dejó solo US$2.532 millones. Entre octubre de 2025 y septiembre de 2026, el saldo de intereses y utilidades con el exterior fue de US$20.009 millones en contra: el 65,8% de ese superávit. El salto viene sobre todo de las utilidades de empresas con dueños extranjeros, que en parte se reinvierten en el país.</description>
+      <ci:numero>65,8%</ci:numero>
+      <ci:numeroEtiqueta>del superávit de bienes de octubre de 2025 a septiembre de 2026 equivale al saldo de intereses y utilidades con el exterior</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-26-intereses-utilidades-exterior-dos-tercios-superavit-comercial.png" length="61547" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-26-intereses-utilidades-exterior-dos-tercios-superavit-comercial.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>El comercio produjo menos que un año antes en 8 de los 10 meses de 2026</title>
       <link>https://coninteres.com/articulos/2026-12-26-comercio-menos-que-un-ano-antes-8-de-10-meses.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>pesos más por mes de cuota de servicios al pasar de la categoría H a la I del monotributo</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-14-monotributo-h-a-i-tope-sube-12-cuota-84.png" length="53523" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-14-monotributo-h-a-i-tope-sube-12-cuota-84.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>Las personas ya compraron en 2026 casi tantos dólares como en todo 2025, el año récord</title>
-      <link>https://coninteres.com/articulos/2026-12-14-personas-compraron-2026-casi-tantos-dolares-como-2025.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-14-personas-compraron-2026-casi-tantos-dolares-como-2025.html</guid>
-      <pubDate>Mon, 14 Dec 2026 10:30:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>Entre enero y octubre de 2026 las personas compraron US$22.563 millones en billetes, netos de lo que vendieron: el 99% de los US$22.717 millones de todo 2025, el mayor año desde 2007 (primer año con este dato en el anexo del BCRA). La igualdad engaña: 2025 tuvo solo nueve meses de compra libre y el ritmo mensual de 2026 es 11% menor. El BCRA estima que, de cada 100 dólares comprados en el último año, 36 quedaron en bancos locales y 33 se gastaron en turismo y tarjetas.</description>
-      <ci:numero>US$22.563 M</ci:numero>
-      <ci:numeroEtiqueta>dólares que las personas compraron en billetes, netos de ventas, de enero a octubre de 2026</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-14-personas-compraron-2026-casi-tantos-dolares-como-2025.png" length="61416" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-14-personas-compraron-2026-casi-tantos-dolares-como-2025.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>

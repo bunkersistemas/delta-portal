@@ -11950,6 +11950,15 @@
       "tema": "descartes de la corrida de redaccion del 26/12/2026 12:00 (SIN_TEMA). Portadas con WebFetch: infobae, ambito, La Nacion (Clarin bloqueado). agenda.py: nada oficial hasta el 28/12 (supermercados octubre); HOY NO HAY NOTA DE EMPRESAS (CNV: recompras, dividendos Caja de Valores, HR Mastellone, GeoPark RIGI, fusion Banco de San Juan, sin cifra ancla nueva para el lector).",
       "angulo": "PROBADAS Y FRENADAS: (1) 82% movil jubilados enero 2027 (ambito): movilidad ya cubierta, molde agotado. (2) Productividad total de los factores, el indice preferido de Milei (infobae): sin documento primario leido ni cuenta para el bolsillo. (3) Nacion giro $19.500 M a cinco provincias por inundaciones: no le cambia nada al lector comun. (4) Proyecto Pichetto contra autos chinos: politica, sin norma vigente. (5) Mercados, reservas, depositos en dolares, tasas vs dolar, Bienes Personales, ventas navidenas CAME, dolar tarjeta, industria una sola rama, plazo fijo para ganar $100.000, colectivos y subsidios: cubiertos o saturados, sin cuenta propia nueva. (6) Pregunta del dia ya renovada hoy.",
       "motivo_descarte": "SIN_TEMA: ninguna candidata nueva pasa el filtro 2b"
+    },
+    {
+      "fecha": "2026-12-26",
+      "estado": "en_cola",
+      "id": "2026-12-26-intereses-utilidades-exterior-dos-tercios-superavit-comercial",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-26-intereses-utilidades-exterior-dos-tercios-superavit-comercial.html",
+      "tema": "balanza de pagos 3T-2026 (INDEC 22/12/2026): cuenta corriente de 12 meses (4T25-3T26) +2.532 M con superavit de bienes 30.412 M, servicios -11.132 M e ingreso primario -20.009 M = 65,8% del superavit de bienes (modo reserva, corrida 2 del 26/12/2026: dato oficial del mes que no habiamos contado). Notas previas del tema: 23/07 (cuenta corriente 1T) y 29/09 (dividendos 2T).",
+      "angulo": "Suma de cuatro trimestres y proporcion que el informe no hace: ingreso primario / superavit de bienes = 65,8% (97,9% un ano antes), dos records de la serie 2006 (bienes y primario), inversion directa 12.367 vs 7.222 (+71%) explica 82% de la suba del primario. Contraste BCRA balance cambiario jul-sep (primario -5.145 vs -5.414). Declarado: utilidades devengadas incluyen reinversion; el 1T-26 fue revisado (cc -1.651 -> -2.411) sin explicacion. NO afirmado: causas del salto ni efecto sobre el dolar. Scripts _privado/bp_calc.py, bp_calc2.py, gen_bp.py y manif_bp.py."
     }
   ]
 }
