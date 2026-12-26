@@ -1,14 +1,14 @@
 {
   "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
-  "fecha": "2026-12-25",
-  "pregunta": "El INDEC informó que el ingreso medio por persona de los hogares urbanos subió 25,4% en pesos entre el tercer trimestre de 2025 y el de 2026, y los precios 33,6%. ¿Qué pasó con su poder de compra?",
+  "fecha": "2026-12-26",
+  "pregunta": "Según el EMAE del INDEC, ¿en cuántos de los 10 primeros meses de 2026 el comercio produjo menos que en el mismo mes de 2025?",
   "opciones": [
-    "Subió, porque el ingreso creció más de 25%.",
-    "Cayó 6,1%: ningún decil de ingreso le ganó a la inflación.",
-    "Quedó igual, porque la desigualdad casi no cambió."
+    "En 8 de los 10 meses; octubre fue el peor, con −5,6%.",
+    "En 2 de los 10 meses: solo marzo y junio bajaron.",
+    "En ninguno: el comercio creció todos los meses."
   ],
-  "correcta": 1,
-  "explicacion": "Con el ingreso medio por persona en $795.463 contra $634.451 un año antes (+25,4%) y el IPC promedio de julio a septiembre +33,6%, el poder de compra bajó 6,1%. Los diez deciles perdieron, de 4,0% el noveno a 9,0% el quinto. El Gini casi no se movió (0,435 contra 0,431): la desigualdad estable no implica que el ingreso alcance igual.",
-  "nota": "articulos/2026-12-25-diez-grupos-ingreso-perdieron-contra-inflacion.html",
+  "correcta": 0,
+  "explicacion": "El cuadro 4 del EMAE da, mes por mes, la variación del comercio mayorista, minorista y reparaciones: −1,2; −3,5; +4,5; −1,1; −2,1; +3,2; −3,7; −2,5; −0,9 y −5,6. Solo marzo y junio subieron. Es producción del sector a precios constantes, no ventas en pesos ni empleo, y el dato de octubre es provisorio.",
+  "nota": "articulos/2026-12-26-comercio-menos-que-un-ano-antes-8-de-10-meses.html",
   "leccion": ""
 }

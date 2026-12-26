@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 21:05:00 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:07:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>El comercio produjo menos que un año antes en 8 de los 10 meses de 2026</title>
+      <link>https://coninteres.com/articulos/2026-12-26-comercio-menos-que-un-ano-antes-8-de-10-meses.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-26-comercio-menos-que-un-ano-antes-8-de-10-meses.html</guid>
+      <pubDate>Sat, 26 Dec 2026 07:40:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>En octubre, el comercio mayorista, minorista y las reparaciones produjeron 5,6% menos que un año atrás, la caída más grande de 2026 según el EMAE del INDEC. En el acumulado de enero a octubre la baja es de 1,3%, y octubre quedó 5,5% abajo de octubre de 2023. Las ventas minoristas pyme de CAME cayeron 2% en el mismo período.</description>
+      <ci:numero>8 de 10</ci:numero>
+      <ci:numeroEtiqueta>meses de 2026 en que el comercio produjo menos que en el mismo mes de 2025 (EMAE, INDEC); octubre fue el peor, −5,6%</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-26-comercio-menos-que-un-ano-antes-8-de-10-meses.png" length="57194" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-26-comercio-menos-que-un-ano-antes-8-de-10-meses.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>Los diez grupos de ingreso perdieron contra la inflación en un año</title>
       <link>https://coninteres.com/articulos/2026-12-25-diez-grupos-ingreso-perdieron-contra-inflacion.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>dólares que las personas compraron en billetes, netos de ventas, de enero a octubre de 2026</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-14-personas-compraron-2026-casi-tantos-dolares-como-2025.png" length="61416" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-14-personas-compraron-2026-casi-tantos-dolares-como-2025.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>A ARCA le sobraron 3 de cada 10 pesos en 2025, y el Presupuesto le daría más</title>
-      <link>https://coninteres.com/articulos/2026-12-09-arca-sobran-tres-de-cada-diez-pesos-presupuesto-tope.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-09-arca-sobran-tres-de-cada-diez-pesos-presupuesto-tope.html</guid>
-      <pubDate>Wed, 09 Dec 2026 08:00:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>ARCA ya recibe más plata de la que gasta: en 2025 le entraron $3,41 billones, gastó $2,37 billones y no usó $1,04 billones, el 30,5%. Aun así, el Presupuesto 2027 que votó Diputados deja sin tope la parte de los impuestos que el organismo se queda para funcionar, que pasaría de 1,90% a 2,63% de lo recaudado.</description>
-      <ci:numero>$1,04 billones</ci:numero>
-      <ci:numeroEtiqueta>lo que ARCA recibió en 2025 y no gastó: el 30,5% de sus ingresos</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-09-arca-sobran-tres-de-cada-diez-pesos-presupuesto-tope.png" length="58905" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-09-arca-sobran-tres-de-cada-diez-pesos-presupuesto-tope.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>
