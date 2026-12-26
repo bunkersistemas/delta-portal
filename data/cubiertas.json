@@ -11967,6 +11967,14 @@
       "tema": "descartes de la corrida de redaccion del 26/12/2026 17:00 (SIN_TEMA, tercera del dia). Portadas con WebFetch: infobae, ambito, La Nacion (Clarin no barrido). agenda.py: nada oficial hasta el 28/12 (supermercados octubre); HOY NO HAY NOTA DE EMPRESAS (CNV: recompras, dividendos de Caja de Valores, HR Mastellone, GeoPark RIGI, fusion Banco de San Juan, sin cifra ancla nueva para el lector).",
       "angulo": "PROBADAS Y FRENADAS: (1) EE.UU. desplaza a China como principal destino de exportaciones 2026 (infobae): destino/EEUU y China ya cubiertos varias veces, sin cuenta propia nueva. (2) Productor recibe menos que el promedio historico en la cadena agroalimentaria: indice privado (CAME IPOD), sin documento oficial. (3) Industrias que pasan de fabricar a importar: apertura comercial ya cubierta. (4) Ventas navidenas CAME 0,1%, plazo fijo para ganar $100.000, recompra de deuda, Bienes Personales, depositos en dolares, 82% movil jubilados, reservas: cubiertos o saturados. (5) Pista de Ezeiza USD 80 M, YPF-Disney, Carrefour Banco: anuncios sin documento primario ni cuenta para el bolsillo. Ya hubo 2 notas hoy (comercio EMAE, intereses y utilidades).",
       "motivo_descarte": "SIN_TEMA: ninguna candidata nueva pasa el filtro 2b con cifra ancla verificable"
+    },
+    {
+          "fecha": "2026-12-26",
+          "estado": "descartada",
+          "id": "",
+          "tema": "descartes de la corrida de redaccion del 26/12/2026 17:01 (MODO RESERVA, corrida 2; FRENAR por verificacion). Portadas no barridas. agenda.py: nada oficial hasta el 28/12; HOY NO HAY NOTA DE EMPRESAS (CNV: recompras, dividendos, HR ya descartados).",
+          "angulo": "PROBADA Y FRENADA: Industria farmaceutica 3T-2026 (INDEC, informe del 21/12, farm_12_26F160FE77E4.pdf + sh_industria_farmaceutica_2026.xls). Dato propio calculado y recalculado desde la planilla cruda (cuadros 2 y 4): antineoplasicos e inmunomoduladores (ATC L) = 878.404,8 M de $3.674.194,4 M facturados (23,9%; 16,6% en 1T-2017), y 712.028,1 M (81,1%) son reventa de importados; produccion nacional solo 17,5% del grupo, contra 93,5% en cardiovascular y 91,9% en sistema nervioso; el oncologico importado es 19,4% de todo lo facturado. FRENADA: no hay contraste independiente de magnitud para el grupo L (Comtrade/ICA no aislan oncologicos; Tiempo AR y Salud y Farmacos citan al INDEC; Mendoza solo confirma que compra oncologicos importados de India, sin participacion). Facturacion a precio de salida de fabrica y sin IVA, en pesos, sin unidades: no es precio al publico. Se puede retomar si aparece un contraste (aduana por posicion NCM 3004.xx antineoplasica o IQVIA). Otras: turismo (ETI nov) ya cubierto 4 veces; ICC/ISSP sin angulo de bolsillo.",
+          "motivo_descarte": "FRENAR: cifra ancla propia del INDEC recalculada pero sin contraste independiente (NEWSROOM seccion 3)"
     }
   ]
 }
