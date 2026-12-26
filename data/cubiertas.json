@@ -11925,6 +11925,14 @@
       "archivo": "cola/2026-12-25-diez-grupos-ingreso-perdieron-contra-inflacion.html",
       "tema": "distribución del ingreso EPH 3T-2026 (INDEC 23/12/2026): poder de compra del ingreso medio por persona y por decil contra el IPC, 3T-2025 a 3T-2026 (modo reserva, corrida 2 del 25/12/2026 21:01: dato oficial del mes que toca el ingreso del lector, sin nota previa sobre el 3T)",
       "angulo": "Cuenta propia que el informe no hace: el INDEC publica ingresos en pesos corrientes; deflactados con el IPC, los diez deciles perdieron poder de compra (-4,0% el noveno a -9,0% el quinto; promedio -6,1%), con contraste RIPTE (-3,0%) y serie 2017-2026 de los deciles 1 y 10 a precios de 3T-2026. Distinto de la nota del 22/07 (1T-2026, Gini y participación) y de la del 05/12 (inflación por quintil)."
+    },
+    {
+      "fecha": "2026-12-26",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redaccion del 26/12/2026 07:00 (SIN_TEMA). Portadas: infobae, La Nacion, ambito (WebFetch; Clarin bloqueado). agenda.py: nada oficial sale hoy (proximo: autoservicios/supermercados INDEC el 28/12).",
+      "angulo": "PROBADAS Y FRENADAS: tasa turistica de Rio de Janeiro (Lei 9.817, sancionada 23/12): el texto oficial de la ley no se pudo bajar (Diario Oficial del Municipio no accesible) y la prensa se contradice en el monto para brasileños de otros estados, la edad de exencion y los descuentos; ademas rige desde marzo de 2027 y el costo maximo por estadia (R$128) es menor. NO pasan el filtro o ya cubiertas: tasas en pesos vs dolar 2026 (nota 08/11 actualizada 07/12), Bienes Personales al 31/12 (04/12), dolar tarjeta 30% (10/11), depositos en dolares (28/11), transferencia de usados RUNA (19/12), ventas de Navidad CAME (fuente privada, sin documento oficial), recompra de deuda (08/12), empresas del bloque CNV (solo recompras y dividendos de rutina, sin documento con hallazgo; Mastellone/GeoPark RIGI sin nota nueva probada).",
+      "motivo_descarte": "SIN_TEMA: ninguna candidata nueva pasa el filtro 2b con cifra ancla verificable en fuente primaria."
     }
   ]
 }
