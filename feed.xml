@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 12:07:00 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:19:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>Los dólares fuera de los bancos del país llegaron a US$262.645 millones, otro récord</title>
+      <link>https://coninteres.com/articulos/2026-12-27-dolares-fuera-de-los-bancos-record-262645-millones.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-27-dolares-fuera-de-los-bancos-record-262645-millones.html</guid>
+      <pubDate>Sun, 27 Dec 2026 17:30:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>MERCADOS</category>
+      <description>Es la cifra del INDEC al 30 de septiembre de 2026: la más alta de su serie y 5,7 veces las reservas del Banco Central. Pero crece a otro ritmo: en los primeros nueve meses de 2026 subió US$2.649 millones; en los mismos nueve meses de 2025, US$9.889 millones. Este año, la mayor parte del dólar nuevo fue a los bancos del país.</description>
+      <ci:numero>US$262.645 M</ci:numero>
+      <ci:numeroEtiqueta>billetes y depósitos en el exterior de hogares y empresas al 30/09/2026 (INDEC, provisorio), el nivel más alto de la serie</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-27-dolares-fuera-de-los-bancos-record-262645-millones.png" length="64583" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-27-dolares-fuera-de-los-bancos-record-262645-millones.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>Los impuestos nacionales pesan menos que en 2023; los aportes y contribuciones, más</title>
       <link>https://coninteres.com/articulos/2026-12-27-presion-tributaria-baja-pero-aportes-y-contribuciones-pesan-mas.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>variación de la canasta básica alimentaria (línea de indigencia) del INDEC en el Gran Buenos Aires, noviembre de 2026 contra octubre</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-15-canasta-indigencia-baja-papa.png" length="65978" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-15-canasta-indigencia-baja-papa.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>La construcción sigue 23% abajo de 2023, aun con el repunte de noviembre</title>
-      <link>https://coninteres.com/articulos/2026-12-15-construccion-23-por-ciento-abajo-de-2023.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-15-construccion-23-por-ciento-abajo-de-2023.html</guid>
-      <pubDate>Tue, 15 Dec 2026 12:50:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>Entre enero y octubre de 2026 la construcción produjo 23,2% menos que en el mismo período de 2023, según el índice oficial del INDEC (ISAC), y apenas 0,8% más que en 2025. Los despachos de cemento y las ventas de materiales de Construya dan el mismo orden: 24% menos. En noviembre las ventas de materiales saltaron 12,4% contra noviembre de 2025, pero siguen 20% abajo de las de noviembre de 2023.</description>
-      <ci:numero>23,2%</ci:numero>
-      <ci:numeroEtiqueta>menos produjo la construcción entre enero y octubre de 2026 que en el mismo período de 2023, según el ISAC del INDEC</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-15-construccion-23-por-ciento-abajo-de-2023.png" length="60724" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-15-construccion-23-por-ciento-abajo-de-2023.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>

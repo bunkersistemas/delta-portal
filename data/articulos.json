@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-27T12:07:32-03:00",
+    "actualizado": "2026-12-27T17:19:06-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-27-dolares-fuera-de-los-bancos-record-262645-millones",
+      "titulo": "Los dólares fuera de los bancos del país llegaron a US$262.645 millones, otro récord",
+      "bajada": "Es la cifra del INDEC al 30 de septiembre de 2026: la más alta de su serie y 5,7 veces las reservas del Banco Central. Pero crece a otro ritmo: en los primeros nueve meses de 2026 subió US$2.649 millones; en los mismos nueve meses de 2025, US$9.889 millones. Este año, la mayor parte del dólar nuevo fue a los bancos del país.",
+      "titulo_busqueda": "",
+      "seccion": "MERCADOS",
+      "formato": "Anatomía de un dato",
+      "numero": "US$262.645 M",
+      "numero_label": "billetes y depósitos en el exterior de hogares y empresas al 30/09/2026 (INDEC, provisorio), el nivel más alto de la serie",
+      "fecha": "2026-12-27",
+      "hora": "17:30",
+      "archivo": "articulos/2026-12-27-dolares-fuera-de-los-bancos-record-262645-millones.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "INDEC, cin_III_2026.xls (22/12/2026), cuadro 18, renglon 4.2 Moneda y depositos del activo (otros sectores): 262.645,1 M al 30/09/2026; 260.773,2 al 30/06/2026 (revisado, antes 260.402,0); 259.996,2 dic-2025; 246.442,7 dic-2024. Informe tecnico bal_12_26 cuadro II.4 pag 28: activos externos 520.945 M, moneda y depositos 271.656 M (todos los sectores). Recalculo: 262.645,1 + 2.709,0 = 265.354,1 (otra inversion S1Z); 262.645,1 + 8.910,9 (bancos) + 100,1 (gobierno) = 271.656,2; variacion 3T 1.871,9 = flujo cuadro 13; 1T -728,5 = flujo; 2T flujo 1.511,5 vs variacion 1.505,5. Nueve meses: 2026 +2.648,9 (259.996,2 -> 262.645,1); 2025 +9.889,1 (246.442,7 -> 256.331,8). Reservas 46.092 M al 30/09 = BCRA var 1. Contraste: BCRA informes mercado de cambios jul/ago/sep 2026: activos externos ~1.000/700/800 = 2.500 M vs INDEC 1.872 (misma direccion, no mismo numero: BCRA redondea a 100 M y mide personas humanas); depositados en bancos locales ~1.000/1.100/800 = 2.900 M vs BCRA var 108 depositos USD sector privado 39.335 (30/06) -> 41.964 (30/09) = +2.629. Depositos var 108: 31.444 (30/12/2024), 33.949 (30/09/2025), 36.986 (30/12/2025), 41.964 (30/09/2026): +2.505 en 9m 2025, +4.978 en 9m 2026; participacion en bancos locales 20,2% (2025) y 65,3% (2026) = calculo propio con perimetros distintos, declarado en la nota."
+    },
     {
       "id": "2026-12-27-presion-tributaria-baja-pero-aportes-y-contribuciones-pesan-mas",
       "titulo": "Los impuestos nacionales pesan menos que en 2023; los aportes y contribuciones, más",
