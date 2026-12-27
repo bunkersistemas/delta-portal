@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-26T21:00",
+  "generado": "2026-12-27T07:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
@@ -1688,87 +1688,6 @@
       "tipo": "financiamiento",
       "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE SOBRE LA APROBACIÓN DE LA APLICACIÓN DE LOS FONDOS CORRESPONDIENTES A LA EMISIÓN DE LAS OBLIGACIONES NEGOCIABLES CLASE 7 POR LA SUMA DE US$ 89.353.970",
       "url": "https://aif2.cnv.gov.ar/Presentations/publicview/8A30F00E-5CCA-4FA8-957B-C2381EB0B8DD"
-    },
-    {
-      "id": "cnv-3596848",
-      "fuente": "CNV",
-      "fecha": "2026-11-26T21:03",
-      "entidad": "BANCO DE SERVICIOS Y TRANSACCIONES S.A.U",
-      "tipo": "balance",
-      "descripcion": "INFORMACIÓN FINANCIERA - INFORMACIÓN DE RESULTADOS SEGÚN ESTADOS FINANCIEROS AL 30 DE SEPTIEMBRE 2026",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/2C5C4B50-408C-42CE-8DE4-FD9CFA597921"
-    },
-    {
-      "id": "cnv-3596834",
-      "fuente": "CNV",
-      "fecha": "2026-11-26T19:03",
-      "entidad": "BANCO MACRO SA",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICIÓN DE ACCIONES PROPIAS EN LOS TÉRMINOS DEL ARTÍCULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE LA CNV",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/3B526957-26F8-4A91-9ECA-C4F209272A2E"
-    },
-    {
-      "id": "cnv-3596815",
-      "fuente": "CNV",
-      "fecha": "2026-11-26T18:15",
-      "entidad": "BANCO PATAGONIA SA",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - HECHO RELEVANTE - OPERACIONES CON PARTES RELACIONADAS",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/F5E8F1E4-930D-4A3D-8DF8-66B82D1E7B6C"
-    },
-    {
-      "id": "cnv-3596813",
-      "fuente": "CNV",
-      "fecha": "2026-11-26T18:15",
-      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS.",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/852DFCE9-1848-4080-85B7-707F2294AAF9"
-    },
-    {
-      "id": "cnv-3596811",
-      "fuente": "CNV",
-      "fecha": "2026-11-26T18:13",
-      "entidad": "BANCO PATAGONIA SA",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - INFORMA HECHO RELEVANTE - ART. 8º, SECCIÓN II, CAP. III, TÍT II - NORMAS CNV",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/687F134F-ABD7-4683-A579-81827915F2D3"
-    },
-    {
-      "id": "cnv-3596805",
-      "fuente": "CNV",
-      "fecha": "2026-11-26T18:00",
-      "entidad": "CIA. DE TRANSPORTE DE ENERGIA ELECTRICA",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE_ RECOMPRA DIARIA DE ACCIONES",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/8BD7BEDC-C4D1-4C50-BC8F-91F03636970E"
-    },
-    {
-      "id": "cnv-3595309",
-      "fuente": "CNV",
-      "fecha": "2026-11-26T16:05",
-      "entidad": "INVAP S.A.U",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - HECHO RELEVANTE - INVAP SAU - REGISTRO ESCRITURAL",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/ADEE394B-2D07-4CA3-A61E-3509DB3601ED"
-    },
-    {
-      "id": "cnv-3596700",
-      "fuente": "CNV",
-      "fecha": "2026-11-26T14:50",
-      "entidad": "NUEVO CONTINENTE S.A",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN FINANCIERA - FECHA PUESTA A DISPOSICIÓN PAGO DIVIDENDOS",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/6B6CC654-9129-406A-9865-470C08EDF92F"
-    },
-    {
-      "id": "cnv-3596590",
-      "fuente": "CNV",
-      "fecha": "2026-11-26T11:58",
-      "entidad": "NUEVO CONTINENTE S.A",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN FINANCIERA - APROBACIÓN DIVIDENDO EN EFECTIVO POR ASAMBLEA $ 252.000.000",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/8B095790-2527-41D0-B92C-AC2B79D58909"
     }
   ],
   "anuncios": [],
