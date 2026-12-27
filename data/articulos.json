@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-27T07:10:05-03:00",
+    "actualizado": "2026-12-27T12:07:32-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-27-presion-tributaria-baja-pero-aportes-y-contribuciones-pesan-mas",
+      "titulo": "Los impuestos nacionales pesan menos que en 2023; los aportes y contribuciones, más",
+      "bajada": "Sin contar la seguridad social, lo que recaudó la ARCA bajó de 17,4% del PBI en 2023 a 16,2% en 2025. Los aportes y contribuciones fueron en sentido contrario: subieron de 4,8% a 5,4%. De cada 100 pesos recaudados, 25 son hoy aportes y contribuciones, contra 22 en 2023.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "5,4%",
+      "numero_label": "del PBI recaudaron en 2025 los aportes y contribuciones a la seguridad social; en 2023 fueron 4,8% (Ministerio de Economía e INDEC)",
+      "fecha": "2026-12-27",
+      "hora": "12:00",
+      "archivo": "articulos/2026-12-27-presion-tributaria-baja-pero-aportes-y-contribuciones-pesan-mas.html",
+      "verificacion": "verificada",
+      "fuentes": 6,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "Ministerio de Economia DNIAF, planillas de recaudacion tributaria dic-2023 (2023-diciembre.xlsx), dic-2024 (2024-diciembre.xlsx), dic-2025 (2025_diciembre.xlsx), columna Ene-Dic: Sistema Seguridad Social 9.286.489 / 28.610.953 / 45.633.686 M; Total recursos tributarios 42.981.822 / 131.357.699 / 183.109.217 M. PBI corriente INDEC sh_oferta_demanda_09_26.xls cuadro 8, columna Total: 193.946.179 / 584.377.011 / 850.239.798 M (2025 provisorio). Recalculo: SS 4,79 / 4,90 / 5,37% del PBI; total 22,16 / 22,48 / 21,54%; sin SS 17,37 / 17,58 / 16,17%; SS/total 21,6 / 21,8 / 24,9%. Contraste: IARAF via Chequeado 22,6% (2023) y 21,5% (2025): 2025 coincide, 2023 difiere (nuestro 22,16), declarado en la nota; IARAF via Somos Pymes: SS +13,8% real 2025."
+    },
     {
       "id": "2026-12-27-mano-de-obra-construccion-dolares-mas-cara-que-antes-de-2023",
       "titulo": "La mano de obra para construir cuesta hoy más en dólares que antes de la devaluación de 2023",

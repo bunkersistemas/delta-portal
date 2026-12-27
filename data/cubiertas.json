@@ -12023,6 +12023,15 @@
       "id": "",
       "tema": "descartes de la corrida de redaccion del 27/12/2026 07:02 (MODO RESERVA, corrida 2; la de las 07:00 termino SIN_TEMA). Portadas no barridas. agenda.py: nada oficial hasta el 28/12 16:00 (supermercados); HOY NO HAY NOTA DE EMPRESAS (CNV: recompras, dividendos, HR ya descartados).",
       "angulo": "PROBADA Y ELEGIDA: mano de obra de la construccion en dolares (retomada del 17/12). NO ELEGIDAS: Ley Impositiva bonaerense 2027 (normas.gba.gob.ar/ultimas-leyes al 27/12 solo llega a la ley 15738 del BO 30385, sin la impositiva: sigue sin texto publicado, retomable); aumentos de enero en colectivos/subte/peajes (solo prensa y estimaciones; audiencia publica de CABA el 29/12, sin resolucion; transporte cubierto 10 veces); resultado fiscal de noviembre (comunicado oficial no hallado, cifras solo de prensa; octubre cubierto el 16/11); Informe de Estabilidad Financiera BCRA de diciembre (no aparece publicado todavia, retomable); cuenta de generacion del ingreso 3T (INDEC la publica el 21/01/2027). Retomar el 28/12 con supermercados y autoservicios octubre y el 29/12 con EPI."
+    },
+    {
+      "fecha": "2026-12-27",
+      "estado": "en_cola",
+      "id": "2026-12-27-presion-tributaria-baja-pero-aportes-y-contribuciones-pesan-mas",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-27-presion-tributaria-baja-pero-aportes-y-contribuciones-pesan-mas.html",
+      "tema": "presion tributaria nacional 2023-2025 por rubro: aportes y contribuciones a la seguridad social pasaron de 4,8% a 5,4% del PBI mientras los impuestos sin SS bajaron de 17,4% a 16,2% (tema del dia en infobae: baja de 1,1 puntos)",
+      "angulo": "descomposicion propia por rubro desde planillas DNIAF y PBI INDEC; el total bajo 0,63 (IARAF dice 1,1); PAIS -0,78, IVA -0,42, BP -0,28, Ganancias -0,17, SS +0,58. Contraste IARAF declarado, diferencia en 2023 no reconstruida."
     }
   ]
 }
