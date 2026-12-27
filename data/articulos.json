@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-26T21:05:31-03:00",
+    "actualizado": "2026-12-27T07:10:05-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-27-mano-de-obra-construccion-dolares-mas-cara-que-antes-de-2023",
+      "titulo": "La mano de obra para construir cuesta hoy más en dólares que antes de la devaluación de 2023",
+      "bajada": "La mano de obra de una obra en el Gran Buenos Aires cuesta hoy 7,1% más en dólares oficiales que en noviembre de 2023, el último mes antes de la devaluación. En el último año subió 36,9% en pesos y 24,7% en dólares, porque el dólar oficial subió solo 9,8%. Los materiales, en cambio, siguen 27,4% más baratos en dólares que entonces.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "24,7%",
+      "numero_label": "subió en dólares el costo de la mano de obra de construir en el GBA entre noviembre de 2025 y noviembre de 2026 (INDEC y BCRA)",
+      "fecha": "2026-12-27",
+      "hora": "07:45",
+      "archivo": "articulos/2026-12-27-mano-de-obra-construccion-dolares-mas-cara-que-antes-de-2023.html",
+      "verificacion": "verificada",
+      "fuentes": 4,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "INDEC ICC noviembre 2026 (17/12/2026), icc_12_262DC0E6ECE2.pdf cuadro 1: mano de obra +1,8% mes, +36,9% interanual, +35,0% acumulado; materiales +2,2/23,1/21,2. Recalculo desde indice_icc_general_capitulos.csv (ene-2022=100): MO 1499,91 (nov-25) -> 2053,17 (nov-26) = +36,89%; materiales 1313,49 -> 1616,69 = +23,08%. BCRA Com. A 3500 (api v4.0 Monetarias/5) promedio de los dias publicados: nov-25 1427,62; nov-26 1566,91 (17 cotizaciones); +9,76%. MO en dolares 1,3689/1,0976 = +24,72%; materiales +12,14%. MO en dolares nov-26 vs nov-23 (A3500 353,84) +7,08%; vs dic-23 +74,35%; materiales vs nov-23 -27,45%; oct-26 = 101,33 (maximo de la serie desde nov-2015), nov-26 segundo. Contraste: Indicador CAMARCO nov-2026 (edificio tipo CABA, provisorio): acumulado 2026 total 29,2, materiales 23,6, MO 41,0; con dolar dic-25 1447,84 -> nov-26 (+8,22%): total +19,4, materiales +14,2, MO +30,3 vs INDEC +19,2, +12,0, +24,7. Diferencia de MO (CAMARCO mayor) declarada: universo y metodo distintos. Caveat cepo nov-2023 declarado."
+    },
     {
       "id": "2026-12-26-deficit-turistico-baja-29-argentinos-viajan-menos",
       "titulo": "El déficit turístico se achicó 29%, sobre todo porque los argentinos viajaron menos",

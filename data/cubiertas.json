@@ -12007,6 +12007,22 @@
       "id": "",
       "tema": "descartes de la corrida de redaccion del 27/12/2026 07:00 (SIN_TEMA, domingo). Portadas: infobae, ambito, La Nacion (WebFetch). agenda.py: nada oficial hasta el 28/12 16:00 (supermercados octubre); HOY NO HAY NOTA DE EMPRESAS (CNV: recompras, dividendos, HR ya descartados).",
       "angulo": "PROBADA Y FRENADA: presion tributaria nacional -1,1 pp del PBI desde Milei (IARAF via Infobae 27/12). La ancla depende del PBI de 12 meses a nov-2026, que INDEC no publica; el unico dato oficial por impuesto (DNIAF presion tributaria 2004-2025, clasificacion internacional, todos los niveles) llega a 2025: 22,6% (2023) a 21,9% (2025) nacional, sin 2026 oficial. Recaudacion nov-2026 (PDF DNIAF) +31,4% i.a. sin PBI oficial para el cociente. Descartadas por molde o repetidas: plazo fijo para ganar $100.000 (molde), pirotecnia +25% (sin fuente primaria), depositos en dolares record (ya cubierto con corralito 2001), EEUU supera a China como destino (nota 2026-10-05), Bienes Personales cierre 31/12 (nota 2026-12-04), RIGI 32 proyectos (sin angulo propio). Retomable: supermercados y autoservicios octubre (INDEC 28/12) y IPC de diciembre."
+    },
+    {
+      "fecha": "2026-12-27",
+      "estado": "en_cola",
+      "id": "2026-12-27-mano-de-obra-construccion-dolares-mas-cara-que-antes-de-2023",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-27-mano-de-obra-construccion-dolares-mas-cara-que-antes-de-2023.html",
+      "tema": "costo de la mano de obra de construir en el GBA en dolares, noviembre 2026 (INDEC ICC 17/12/2026 + BCRA A3500 + contraste CAMARCO): +24,7% interanual, +7,1% contra nov-2023 (modo reserva, corrida 2 del 27/12/2026: RETOMADA del descarte del 17/12 'ICC noviembre en dolares', que frenaba por falta de contraste independiente; ahora con el Indicador CAMARCO de noviembre publico). Nota nueva con id nuevo que enlaza a la del 18/10 (costo total en dolares a septiembre).",
+      "angulo": "Distinto de 2026-10-18 (costo total del ICC en dolares, 21,4% a septiembre) y de 2026-09-23 (ICC en pesos): aca la apertura por capitulos, con el hallazgo de que la mano de obra en dolares ya esta 7,1% arriba de nov-2023 (ultimo mes antes de la devaluacion; dolar oficial controlado, caveat declarado que juega en contra de la conclusion) y los materiales 27,4% abajo. En noviembre la MO bajo 1,3% en dolares contra octubre porque el dolar subio 3,2%. NO afirmado: sueldos de la construccion, conveniencia de construir, causas del dolar. Scripts _privado/icc_nov.py, gen_mo.py, mo_body.html y manifiestos_mo.py."
+    },
+    {
+      "fecha": "2026-12-27",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redaccion del 27/12/2026 07:02 (MODO RESERVA, corrida 2; la de las 07:00 termino SIN_TEMA). Portadas no barridas. agenda.py: nada oficial hasta el 28/12 16:00 (supermercados); HOY NO HAY NOTA DE EMPRESAS (CNV: recompras, dividendos, HR ya descartados).",
+      "angulo": "PROBADA Y ELEGIDA: mano de obra de la construccion en dolares (retomada del 17/12). NO ELEGIDAS: Ley Impositiva bonaerense 2027 (normas.gba.gob.ar/ultimas-leyes al 27/12 solo llega a la ley 15738 del BO 30385, sin la impositiva: sigue sin texto publicado, retomable); aumentos de enero en colectivos/subte/peajes (solo prensa y estimaciones; audiencia publica de CABA el 29/12, sin resolucion; transporte cubierto 10 veces); resultado fiscal de noviembre (comunicado oficial no hallado, cifras solo de prensa; octubre cubierto el 16/11); Informe de Estabilidad Financiera BCRA de diciembre (no aparece publicado todavia, retomable); cuenta de generacion del ingreso 3T (INDEC la publica el 21/01/2027). Retomar el 28/12 con supermercados y autoservicios octubre y el 29/12 con EPI."
     }
   ]
 }
