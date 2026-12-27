@@ -11984,6 +11984,22 @@
       "archivo": "cola/2026-12-26-antineoplasicos-importados-casi-1-de-cada-5-pesos-industria-farmaceutica.html",
       "tema": "industria farmaceutica 3T-2026 (INDEC 21/12/2026): reventa de importados del grupo ATC L (antineoplasicos e inmunomoduladores) como parte de la facturacion total: 2017 12,0%, 2025 18,4%, 3T26e 19,4% (712.028,1 de 3.674.194,4 M); 81,1% del grupo L es reventa de importados (cardiovascular 6,1%, nervioso 7,7%, digestivo 34,9%) (modo reserva, corrida 3 del 26/12/2026; retomada de la descartada del 26/12 17:01)",
       "angulo": "Cuenta que el informe no hace (peso del grupo L importado en el total, serie anual 2017-2025 desde la planilla). Contraste que faltaba: importaciones de la aduana INDEC capitulo 30 (US$3.042 M CIF 2025) vs reventa total convertida a dolares con A3500 trimestral (US$2.967 M, -2,4%); posicion 3002 +23,8% en 2025 y +47% en 3T26; la aduana no aisla antineoplasicos, declarado en la nota. 3T26 es estimado por el INDEC. NO afirmado: precios al publico, cantidades, quien paga. Scripts _privado/farm_final.py, farm_2017.py, farm_anual.py, farm_build.py."
+    },
+    {
+      "fecha": "2026-12-26",
+      "estado": "en_cola",
+      "id": "2026-12-26-deficit-turistico-baja-29-argentinos-viajan-menos",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-26-deficit-turistico-baja-29-argentinos-viajan-menos.html",
+      "tema": "turismo internacional ene-nov 2026 contra 2025 (INDEC ETI 23/12/2026, cuadro 4): saldo de turistas -6.411,1 -> -4.541,5 miles (-29,2%); 80,3% de la mejora es emisivo -13,4% y 19,7% receptivo +7,7%; contraste BCRA jul-oct (modo reserva, corrida 3 del 26/12/2026 21:01: dato oficial del mes sin nota previa de noviembre)",
+      "angulo": "Cuenta propia que el informe no hace: acumulado de 11 meses y reparto de la mejora del saldo entre argentinos que viajan menos y extranjeros que llegan mas; cruce con el saldo en dolares del BCRA (jul-oct: turistas -44,1% vs dolares netos -7,3%, egresos +6,5%). Notas previas: 25/09 (agosto) y 26/10 (gasto por viajero)."
+    },
+    {
+      "fecha": "2026-12-26",
+      "estado": "descartada",
+      "id": "",
+      "tema": "descartes de la corrida de redaccion del 26/12/2026 21:01 (MODO RESERVA, corrida 3; paso la candidata de turismo internacional INDEC + BCRA). Portadas no barridas. agenda.py: nada oficial hasta el 28/12; HOY NO HAY NOTA DE EMPRESAS (CNV: recompras, dividendos, HR ya descartados).",
+      "angulo": "PROBADA Y ELEGIDA: turismo ene-nov 2026 (saldo de turistas). Retomable el 28/12 con supermercados y autoservicios octubre (INDEC 16:00)."
     }
   ]
 }
