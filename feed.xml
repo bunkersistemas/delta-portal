@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 12:13:00 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 17:06:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>Las multas de ARCA cuestan 32,5% más desde el 1 de enero</title>
+      <link>https://coninteres.com/articulos/2026-12-28-multas-arca-suben-32-por-ciento-1-de-enero.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-28-multas-arca-suben-32-por-ciento-1-de-enero.html</guid>
+      <pubDate>Mon, 28 Dec 2026 17:00:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>Una multa de ARCA que se cancele desde el 1 de enero cuesta 32,53% más, porque la ley manda pagarla al monto vigente el día en que se cancela. La ARCA publicó hoy los montos de 2027: todas las multas formales y los pisos de los delitos tributarios suben 32,53%, el aumento de la UVA en 2026. La multa por no presentar una declaración jurada pasa de $165.000 a $218.682 para una persona y de $330.000 a $437.364 para una sociedad pyme.</description>
+      <ci:numero>+32,53%</ci:numero>
+      <ci:numeroEtiqueta>aumento desde el 1/1/2027 de las multas formales de ARCA y de los pisos de los delitos tributarios</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-28-multas-arca-suben-32-por-ciento-1-de-enero.png" length="52467" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-28-multas-arca-suben-32-por-ciento-1-de-enero.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>La mínima con bono le gana a la línea de pobreza por 13%; hace un año, por 19%</title>
       <link>https://coninteres.com/articulos/2026-12-28-jubilacion-minima-bono-congelado-margen-linea-pobreza.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>inversión del tercer trimestre de 2026 frente al cuarto de 2023, sin estacionalidad, mientras el PIB está 3,7% arriba</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-16-economia-mas-grande-inversion-menor.png" length="63833" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-16-economia-mas-grande-inversion-menor.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>Es ley: la pensión por discapacidad se cobra trabajando en blanco, hasta ganar $812.800</title>
-      <link>https://coninteres.com/articulos/2026-12-16-pension-discapacidad-trabajo-en-blanco-tope-812800.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-16-pension-discapacidad-trabajo-en-blanco-tope-812800.html</guid>
-      <pubDate>Wed, 16 Dec 2026 12:40:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>La Ley 27.829, publicada hoy, mantiene la compatibilidad entre la pensión y un empleo formal o el monotributo, pero con un corte seco en el tope: dos salarios mínimos, $812.800 en diciembre. Quien lo supera pierde la pensión de $317.658 por mes; para quedar igual que en el tope tendría que ganar 39% más.</description>
-      <ci:numero>$317.658</ci:numero>
-      <ci:numeroEtiqueta>pensión por discapacidad de diciembre de 2026 (70% de la mínima): lo que se pierde por mes si el ingreso pasa de dos salarios mínimos, $812.800</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-16-pension-discapacidad-trabajo-en-blanco-tope-812800.png" length="66226" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-16-pension-discapacidad-trabajo-en-blanco-tope-812800.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>

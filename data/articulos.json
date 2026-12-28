@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-28T12:13:11-03:00",
+    "actualizado": "2026-12-28T17:06:17-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-28-multas-arca-suben-32-por-ciento-1-de-enero",
+      "titulo": "Las multas de ARCA cuestan 32,5% más desde el 1 de enero",
+      "bajada": "Una multa de ARCA que se cancele desde el 1 de enero cuesta 32,53% más, porque la ley manda pagarla al monto vigente el día en que se cancela. La ARCA publicó hoy los montos de 2027: todas las multas formales y los pisos de los delitos tributarios suben 32,53%, el aumento de la UVA en 2026. La multa por no presentar una declaración jurada pasa de $165.000 a $218.682 para una persona y de $330.000 a $437.364 para una sociedad pyme.",
+      "titulo_busqueda": "¿Cuánto suben las multas de ARCA en 2027?",
+      "seccion": "ECONOMÍA",
+      "formato": "Antes/Después",
+      "numero": "+32,53%",
+      "numero_label": "aumento desde el 1/1/2027 de las multas formales de ARCA y de los pisos de los delitos tributarios",
+      "fecha": "2026-12-28",
+      "hora": "17:00",
+      "archivo": "articulos/2026-12-28-multas-arca-suben-32-por-ciento-1-de-enero.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 5 min",
+      "numero_fuente": "aumento desde el 1/1/2027 de las multas formales de ARCA y los pisos de los delitos tributarios: UVA 31/12/2026 ($2.263,41) sobre UVA 31/12/2025 ($1.707,79); Resolución General ARCA 5942/2026"
+    },
     {
       "id": "2026-12-28-jubilacion-minima-bono-congelado-margen-linea-pobreza",
       "titulo": "La mínima con bono le gana a la línea de pobreza por 13%; hace un año, por 19%",

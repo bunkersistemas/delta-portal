@@ -1,11 +1,20 @@
 {
-  "generado": "2026-12-28T12:05",
+  "generado": "2026-12-28T17:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3606357",
+      "fuente": "CNV",
+      "fecha": "2026-12-28T12:22",
+      "entidad": "ALUAR ALUMINIO ARGENTINO",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - COMUNICA PUESTA A DISPOSICION DE DIVIDENDO EN EFECTIVO POR EL EJERCICIO CERRADO AL 30/06/2026",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/0D7BF416-D4BD-475E-8802-F07E35856A77"
+    },
     {
       "id": "cnv-3606472",
       "fuente": "CNV",
