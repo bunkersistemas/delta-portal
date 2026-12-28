@@ -1,14 +1,14 @@
 {
-  "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
-  "fecha": "2026-12-27",
-  "pregunta": "Si el costo de la mano de obra de una obra subió 36,9% en pesos en un año y el dólar oficial subió 9,8%, ¿cuánto subió en dólares?",
-  "opciones": [
-    "27,1%, que es la resta entre las dos subas.",
-    "Alrededor de 24,7%, porque se divide 1,369 por 1,098.",
-    "46,7%, que es la suma de las dos subas."
-  ],
-  "correcta": 1,
-  "explicacion": "Cuando se pasa de pesos a dólares no se restan los porcentajes: se dividen los factores. Si algo cuesta 1,369 veces más en pesos y el dólar cuesta 1,098 veces más, en dólares cuesta 1,369 / 1,098 = 1,247 veces: 24,7% más. Restar da un número parecido pero incorrecto, y es un error común. Es la cuenta de la nota sobre la mano de obra de la construcción (INDEC y BCRA, noviembre de 2026).",
-  "nota": "articulos/2026-12-27-mano-de-obra-construccion-dolares-mas-cara-que-antes-de-2023.html",
-  "leccion": ""
+ "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
+ "fecha": "2026-12-28",
+ "pregunta": "Los dólares de hogares y empresas fuera de los bancos llegaron a un récord de US$262.645 millones, pero en 2026 subieron US$2.649 millones, contra US$9.889 millones en los mismos nueve meses de 2025. ¿Cómo puede ser récord si subieron menos?",
+ "opciones": [
+  "No puede ser: si la suba fue menor que la del año pasado, el nivel tiene que haber bajado.",
+  "Porque el récord mide el total acumulado y la suba mide cuánto se agregó en el año: el total puede seguir creciendo, aunque más despacio.",
+  "Porque el récord incluye también las reservas del Banco Central, que no entran en la suba del año."
+ ],
+ "correcta": 1,
+ "explicacion": "Hay que distinguir un stock de un flujo. El stock es lo que hay acumulado en una fecha: US$262.645 millones al 30 de septiembre de 2026. El flujo es lo que se agregó en un período: US$2.649 millones en los primeros nueve meses de 2026. Mientras el flujo sea positivo, el stock sube y marca un nuevo máximo, aunque la suba sea mucho menor que la del año anterior (US$9.889 millones). Es la cuenta de la nota sobre los dólares fuera de los bancos (INDEC, tercer trimestre de 2026).",
+ "nota": "articulos/2026-12-27-dolares-fuera-de-los-bancos-record-262645-millones.html",
+ "leccion": ""
 }

@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-27T21:00",
+  "generado": "2026-12-28T07:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
@@ -1607,87 +1607,6 @@
       "tipo": "hecho",
       "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - HECHO RELEVANTE - RECOMPRA DE ACCIONES PROPIAS",
       "url": "https://aif2.cnv.gov.ar/Presentations/publicview/B6F25D01-0B48-4C4C-9E9B-4F14D266F849"
-    },
-    {
-      "id": "cnv-3597256",
-      "fuente": "CNV",
-      "fecha": "2026-11-27T18:39",
-      "entidad": "BANCO MACRO SA",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/7C2EE71D-4089-410C-83E3-AAA567A6E8B9"
-    },
-    {
-      "id": "cnv-3597234",
-      "fuente": "CNV",
-      "fecha": "2026-11-27T17:56",
-      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS.",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/F8111CEE-3E48-4BE3-AB9F-C1275E3E947B"
-    },
-    {
-      "id": "cnv-3597193",
-      "fuente": "CNV",
-      "fecha": "2026-11-27T17:23",
-      "entidad": "B-GAMING SA",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - B-GAMING S..A - SE PUBLICA EL PRESENE HECHO RELEVANTE A LOS EFECTOS DE ACOMPAÑAR EL ANUNCIO DE OFERTA PÚBLICA DE ADQUISICIÓN OBLIGATORIA DE ACCIONES DE B-GAMING S.A. RECIBIDO DE LA SRTA. ROSANA BEATRI",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/FAD2FC04-1B25-4AED-8B26-DC077DF21F27"
-    },
-    {
-      "id": "cnv-3597172",
-      "fuente": "CNV",
-      "fecha": "2026-11-27T17:03",
-      "entidad": "PATRICIOS S.A.I.C",
-      "tipo": "hecho",
-      "descripcion": "HECHO RELEVANTE",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/4E9264E2-D379-4458-B85E-8FBFEBCDA902"
-    },
-    {
-      "id": "cnv-3597119",
-      "fuente": "CNV",
-      "fecha": "2026-11-27T16:22",
-      "entidad": "360 ENERGY SOLAR S.A",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - ACUERDO PRELIMINAR DE FUSIÓN POR ABSORCIÓN 360 ENERGY SOLAR S.A. (ABSORBENTE) Y 360 ENERGY CATAMARCA S.A. (ABSORBIDA)",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/E9710C07-0DE9-4CD8-8AB8-34F04A76C834"
-    },
-    {
-      "id": "cnv-3597126",
-      "fuente": "CNV",
-      "fecha": "2026-11-27T16:21",
-      "entidad": "PLUSPETROL SA",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - PLUSPETROL S.A. - APROBACIÓN DEL COMPROMISO PREVIO DE FUSIÓN POR ABSORCIÓN DE PNB Y PCN",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/DA080A91-0882-4971-BAA0-F193AD85DFCF"
-    },
-    {
-      "id": "cnv-3596603",
-      "fuente": "CNV",
-      "fecha": "2026-11-27T15:03",
-      "entidad": "BANCO PATAGONIA SA",
-      "tipo": "hecho",
-      "descripcion": "HECHO RELEVANTE",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/4B9EA8F6-73E4-49B3-9584-4EBA7C3AAE23"
-    },
-    {
-      "id": "cnv-3596914",
-      "fuente": "CNV",
-      "fecha": "2026-11-27T13:57",
-      "entidad": "IEB CONSTRUCCIONES S.A",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - HECHO RELEVANTE ACUERDO TRANSACCIONAL CGA",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/B197F1C5-D3AB-408B-8B1F-93FF30F52EBA"
-    },
-    {
-      "id": "cnv-3596881",
-      "fuente": "CNV",
-      "fecha": "2026-11-27T10:18",
-      "entidad": "OLEODUCTOS DEL VALLE SOCIEDAD ANONIMA",
-      "tipo": "financiamiento",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE SOBRE LA APROBACIÓN DE LA APLICACIÓN DE LOS FONDOS CORRESPONDIENTES A LA EMISIÓN DE LAS OBLIGACIONES NEGOCIABLES CLASE 7 POR LA SUMA DE US$ 89.353.970",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/8A30F00E-5CCA-4FA8-957B-C2381EB0B8DD"
     }
   ],
   "anuncios": [],
@@ -1712,8 +1631,6 @@
     "sec-0001034957-26-000090": "2026-12-14",
     "sec-0001034957-26-000093": "2026-12-18",
     "sec-0001034957-26-000095": "2026-12-22",
-    "sec-0001104659-26-132187": "2026-11-27",
-    "sec-0001104659-26-132522": "2026-11-27",
     "sec-0001104659-26-132784": "2026-11-30",
     "sec-0001104659-26-132861": "2026-11-30",
     "sec-0001104659-26-133118": "2026-12-01",

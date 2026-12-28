@@ -12063,6 +12063,16 @@
       "archivo": "cola/2026-12-27-monotributo-reintegro-debito-entre-1-y-7-por-ciento.html",
       "tema": "reintegro del monotributo por debito automatico (ARCA, marzo 2027): una cuota del impuesto integrado a quien pago 12/12 por debito; no hay trámite; 2026 ya cerrado. Pregunta de plata del dia (Ambito 27/12).",
       "angulo": "Cuenta propia: el reintegro como % de una cuota (11% en A, 85% en K) y de las 12 cuotas del año (0,94% a 7,06% servicios), tabla ARCA 1/08/2026; antecedente de atraso 2024 y excepcion 10 periodos solo 2024."
+    },
+    {
+      "fecha": "2026-12-28",
+      "estado": "publicada",
+      "id": "2026-11-13-rifl-reforma-laboral-empleo-privado-abril-agosto",
+      "articulo_id": "2026-11-13-rifl-reforma-laboral-empleo-privado-abril-agosto",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-11-13-rifl-reforma-laboral-empleo-privado-abril-agosto.html",
+      "tema": "ACTUALIZACION con el mismo id de la nota del 13/11/2026 (RIFL contra el SIPA): informe y boletin del RIFL mayo-septiembre (101.102 trabajadores, 30.954 empresas) y SIPA de septiembre (28/12, tema del dia: La Nacion 'mas de 100.000 puestos con la reforma laboral pero no compensaron la caida del empleo privado formal'). Abril-septiembre 2026: -62.532 asalariados privados registrados, la mayor baja de ese tramo desde 2019 (-84.604); desest. -49.979. Cinco ramas con 83.931 contratados RIFL perdieron 50.426 en el total.",
+      "angulo": "Retoma lo que la nota del 13/11 dejo anotado: mismo tramo abril-septiembre de cada anio desde 2009 y cruce por rama, con las cifras revisadas por el organismo (abril-agosto pasa de -56.990 a -61.053, declarado en Como lo sabemos). Camino: estadistica oficial recalculada + contraste EIL octubre (-1,0% i.a.). Sin efecto causal. Se evita usar los porcentajes por tamanio del texto del informe, que no coinciden con la tabla."
     }
   ]
 }
