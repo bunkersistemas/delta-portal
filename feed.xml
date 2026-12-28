@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 17:19:00 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:17:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>Quien paga el monotributo por débito recupera entre 1% y 7% de lo que paga en el año</title>
+      <link>https://coninteres.com/articulos/2026-12-27-monotributo-reintegro-debito-entre-1-y-7-por-ciento.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-27-monotributo-reintegro-debito-entre-1-y-7-por-ciento.html</guid>
+      <pubDate>Sun, 27 Dec 2026 21:00:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>ECONOMÍA</category>
+      <description>ARCA devuelve en marzo una cuota del impuesto integrado a quien pagó las 12 de 2026 por débito automático. Como la cuota también lleva jubilación y obra social, lo que vuelve pesa 0,94% de lo pagado en el año en la categoría A y 7,06% en la K de servicios. Con VEP o transferencia, no hay reintegro.</description>
+      <ci:numero>1% a 7%</ci:numero>
+      <ci:numeroEtiqueta>del año que devuelve el reintegro del monotributo de servicios, según la categoría (tabla de ARCA desde el 1/08/2026)</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-27-monotributo-reintegro-debito-entre-1-y-7-por-ciento.png" length="60859" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-27-monotributo-reintegro-debito-entre-1-y-7-por-ciento.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>Los dólares fuera de los bancos del país llegaron a US$262.645 millones, otro récord</title>
       <link>https://coninteres.com/articulos/2026-12-27-dolares-fuera-de-los-bancos-record-262645-millones.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>inflación de noviembre de 2026 sin alimentos, estimada con los índices del INDEC (con alimentos: 1,5%)</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-15-inflacion-noviembre-sin-comida.png" length="56152" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-15-inflacion-noviembre-sin-comida.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>La canasta de la indigencia bajó 0,5% en noviembre; sin la papa, habría subido 0,7%</title>
-      <link>https://coninteres.com/articulos/2026-12-15-canasta-indigencia-baja-papa.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-15-canasta-indigencia-baja-papa.html</guid>
-      <pubDate>Tue, 15 Dec 2026 17:20:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>La canasta básica alimentaria del INDEC, la que fija la línea de indigencia, costó $245.193 por adulto en noviembre: 0,5% menos que en octubre, la mayor baja mensual desde que empieza la serie, en 2016. La papa, que pesa 6,5 kilos en esa canasta, bajó 16,7% en el Gran Buenos Aires y por sí sola explica más que toda la baja: sin ella, la canasta habría subido 0,7% (estimado).</description>
-      <ci:numero>-0,5%</ci:numero>
-      <ci:numeroEtiqueta>variación de la canasta básica alimentaria (línea de indigencia) del INDEC en el Gran Buenos Aires, noviembre de 2026 contra octubre</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-15-canasta-indigencia-baja-papa.png" length="65978" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-15-canasta-indigencia-baja-papa.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>
