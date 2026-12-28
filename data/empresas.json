@@ -1,11 +1,38 @@
 {
-  "generado": "2026-12-28T07:07",
+  "generado": "2026-12-28T12:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3606472",
+      "fuente": "CNV",
+      "fecha": "2026-12-28T11:56",
+      "entidad": "GRUPO ST S.A",
+      "tipo": "hecho",
+      "descripcion": "HECHO RELEVANTE",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/271D2985-BE5F-44BD-8BB9-734EF4F1B547"
+    },
+    {
+      "id": "cnv-3606431",
+      "fuente": "CNV",
+      "fecha": "2026-12-28T10:52",
+      "entidad": "IRSA INVERSIONES Y REPRESENTACIONES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - IRSA HR RECOMPRA 24-12-26",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/6778CEFA-525D-40C9-AA12-EF08664C5AD0"
+    },
+    {
+      "id": "cnv-3606413",
+      "fuente": "CNV",
+      "fecha": "2026-12-28T10:34",
+      "entidad": "IRSA INVERSIONES Y REPRESENTACIONES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - IRSA HR RECOMPRA 23-12-26",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/0811608B-5EAE-4ED7-96FD-4401D3537D1C"
+    },
     {
       "id": "cnv-3606323",
       "fuente": "CNV",
@@ -1628,6 +1655,8 @@
     "sec-0000933267-26-000111": "2026-12-21",
     "sec-0000933267-26-000113": "2026-12-22",
     "sec-0000933267-26-000115": "2026-12-23",
+    "sec-0000933267-26-000117": "2026-12-28",
+    "sec-0000933267-26-000119": "2026-12-28",
     "sec-0001034957-26-000090": "2026-12-14",
     "sec-0001034957-26-000093": "2026-12-18",
     "sec-0001034957-26-000095": "2026-12-22",
@@ -1657,6 +1686,7 @@
     "sec-0001104659-26-140488": "2026-12-23",
     "sec-0001104659-26-140639": "2026-12-23",
     "sec-0001104659-26-140644": "2026-12-23",
+    "sec-0001104659-26-140781": "2026-12-28",
     "sec-0001114700-26-000091": "2026-12-04",
     "sec-0001193125-26-480828": "2026-11-30",
     "sec-0001193125-26-482854": "2026-12-01",
@@ -1677,11 +1707,13 @@
     "sec-0001193125-26-506107": "2026-12-22",
     "sec-0001193125-26-507362": "2026-12-23",
     "sec-0001193125-26-508773": "2026-12-23",
+    "sec-0001193125-26-509181": "2026-12-28",
     "sec-0001292814-26-005442": "2026-12-01",
     "sec-0001292814-26-005454": "2026-12-03",
     "sec-0001292814-26-005482": "2026-12-10",
     "sec-0001292814-26-005556": "2026-12-15",
     "sec-0001292814-26-005560": "2026-12-16",
+    "sec-0001292814-26-005634": "2026-12-28",
     "sec-0001517399-26-000036": "2026-11-30",
     "sec-0001554855-26-002449": "2026-11-30",
     "sec-0001711375-26-000069": "2026-11-30",
