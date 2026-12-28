@@ -12082,6 +12082,15 @@
       "archivo": "cola/2026-12-28-iva-recaudo-menos-que-un-ano-antes-11-de-11-meses.html",
       "tema": "recaudacion de IVA ene-nov 2026 en terminos reales (DNIAF/ARCA 1/12/2026 + IPC INDEC): 11 de 11 meses por debajo de 2025, acumulado -7,0% real, -$5,7 billones, 93% de la caida real del total (modo reserva, corrida 2 del 28/12/2026: dato oficial del mes que no habiamos contado por impuesto). Notas previas: 05/09 (agosto, tres deflactores) y 10/11 (proyeccion vs meta).",
       "angulo": "Cuenta propia que el informe no hace: deflactacion mes a mes del IVA (11 de 11 negativos), acumulado real y faltante en pesos constantes, comparacion con los demas impuestos (Ganancias +7,7%, combustibles +17,6%) y participacion del IVA en la caida del total (93%). Contraste IARAF con sus diferencias declaradas. NO afirmado: causas, consumo, evasion. Scripts _privado/recnov/real.py, gen_iva.py y manifiestos_iva.py."
+    },
+    {
+      "fecha": "2026-12-28",
+      "estado": "en_cola",
+      "id": "2026-12-28-jubilacion-minima-bono-congelado-margen-linea-pobreza",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-28-jubilacion-minima-bono-congelado-margen-linea-pobreza.html",
+      "tema": "jubilacion minima de enero 2027 ($460.694,41, +1,52%, bono hasta $70.000 Dec. 1524/2026) y margen de la minima con bono sobre la linea de pobreza de un jubilado solo (CBT x 0,83): 19,4% nov-25 -> 12,8% nov-26, bono congelado desde mar-2024 (modo reserva, corrida 2 del 28/12/2026: dato oficial de dic que toca el bolsillo del jubilado). Nota previa: 13/10/2026 (mensual de noviembre, regla de redondeo).",
+      "angulo": "Angulo nuevo sobre la nota mensual: no el monto sino el efecto del bono congelado, medido contra la linea de pobreza de INDEC (CBT x 0,83) nov con nov; regla de movilidad validada en 29 meses; sobrante en pesos corrientes cae de 65.356 a 58.295 con precios +31,9%. NO afirmado: causas, politica, monto de la resolucion de enero (no publicada). Script _privado/armar_jub_ene.py."
     }
   ]
 }
