@@ -1,14 +1,14 @@
 {
  "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
- "fecha": "2026-12-28",
- "pregunta": "Los dólares de hogares y empresas fuera de los bancos llegaron a un récord de US$262.645 millones, pero en 2026 subieron US$2.649 millones, contra US$9.889 millones en los mismos nueve meses de 2025. ¿Cómo puede ser récord si subieron menos?",
+ "fecha": "2026-12-29",
+ "pregunta": "ARCA subió 32,53% los montos de las multas formales desde el 1 de enero de 2027: la multa por no presentar a tiempo la declaración jurada de una persona, con rebaja, pasa de $165.000 a $218.681,83. Si la debés de 2026 y la cancelás el 4 de enero, ¿cuánto corresponde pagar?",
  "opciones": [
-  "No puede ser: si la suba fue menor que la del año pasado, el nivel tiene que haber bajado.",
-  "Porque el récord mide el total acumulado y la suba mide cuánto se agregó en el año: el total puede seguir creciendo, aunque más despacio.",
-  "Porque el récord incluye también las reservas del Banco Central, que no entran en la suba del año."
+  "$165.000, porque la infracción ocurrió en 2026 y se aplica el monto de ese año.",
+  "$218.681,83, porque el monto de la sanción es el que está vigente el día en que se cancela.",
+  "Un promedio de los dos montos, según los días de cada año."
  ],
  "correcta": 1,
- "explicacion": "Hay que distinguir un stock de un flujo. El stock es lo que hay acumulado en una fecha: US$262.645 millones al 30 de septiembre de 2026. El flujo es lo que se agregó en un período: US$2.649 millones en los primeros nueve meses de 2026. Mientras el flujo sea positivo, el stock sube y marca un nuevo máximo, aunque la suba sea mucho menor que la del año anterior (US$9.889 millones). Es la cuenta de la nota sobre los dólares fuera de los bancos (INDEC, tercer trimestre de 2026).",
- "nota": "articulos/2026-12-27-dolares-fuera-de-los-bancos-record-262645-millones.html",
+ "explicacion": "Según la nota, la ley manda pagar la multa al monto vigente el día en que se cancela. Por eso la misma multa cuesta $165.000 si se cancela hasta el 31 de diciembre de 2026 y $218.681,83 si se cancela desde el 1 de enero de 2027. No importa cuándo ocurrió la infracción: importa cuándo se cancela. Es la cuenta de la nota sobre las multas de ARCA (Resolución General 5942/2026).",
+ "nota": "articulos/2026-12-28-multas-arca-suben-32-por-ciento-1-de-enero.html",
  "leccion": ""
 }
