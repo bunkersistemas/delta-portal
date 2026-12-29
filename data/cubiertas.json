@@ -12100,6 +12100,15 @@
       "archivo": "cola/2026-12-28-multas-arca-suben-32-por-ciento-1-de-enero.html",
       "tema": "RG ARCA 5942/2026 (BO 28/12/2026): montos 2027 de multas formales (Ley 11.683) y pisos del Régimen Penal Tributario, +32,53% por UVA; multa DDJJ persona con rebaja $165.000 -> $218.681,83; sociedad pyme $330.000 -> $437.363,67; el monto de la sancion es el vigente al cancelarla (Ley 27.799 art. 43). Corrida 3 del 28/12/2026.",
       "angulo": "Seguimiento de la nota del 09/10/2026 (rebaja 25%): recalculo del cociente UVA desde la serie BCRA, contraste con montos base de la Ley 27.799 al centavo, diferencia de pagar antes o despues del 1/1 y pisos penales. NO afirmado: como cuenta ARCA el dia de pago, combinacion con reduccion a la mitad, regimen especial Ley 27.826."
+    },
+    {
+      "fecha": "2026-12-28",
+      "estado": "en_cola",
+      "id": "2026-11-23-supermercados-billeteras-qr-16-por-ciento-credito-pico",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-11-23-supermercados-billeteras-qr-16-por-ciento-credito-pico.html",
+      "tema": "ACTUALIZACIÓN de la nota del 23/11/2026 (medios de pago en el súper): INDEC Encuesta de supermercados septiembre (25/11) y octubre (28/12/2026): otros medios (billeteras, QR, vales) 18,0% vs efectivo 16,6% en octubre; unicos 2 meses de 118 con otros > efectivo. Corrida del 28/12/2026 21:00.",
+      "angulo": "Mismo id, actualiza: true. Cifras y grafico a octubre, tabla ene-oct, real descontada la inflacion de octubre, contraste BCRA ene-sep. NO afirmado: que las billeteras solas superen al efectivo (la categoria incluye vales, gift cards y ticket canasta); septiembre es una diferencia de 0,07 puntos."
     }
   ]
 }

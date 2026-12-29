@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-28T17:06:17-03:00",
+    "actualizado": "2026-12-28T21:13:20-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -1840,20 +1840,24 @@
     },
     {
       "id": "2026-11-23-supermercados-billeteras-qr-16-por-ciento-credito-pico",
-      "titulo": "Las billeteras, el QR y los vales ya cobran 16 de cada 100 pesos del súper, cuatro veces más que en 2022, y la tarjeta de crédito bajó de su pico",
-      "bajada": "La tarjeta de crédito sigue siendo el medio con que más se paga en el súper, pero el que más crece es otro. En agosto, los supermercados cobraron $422.551 millones con billeteras virtuales, códigos QR, vales y otros medios que no son efectivo ni tarjeta: el 16,1% de lo que vendieron, la proporción más alta desde que el INDEC empezó a medirla, en 2017. La crédito, con 43,0%, estaba en 47,6% en noviembre de 2024. Los datos del Banco Central para todos los comercios muestran el mismo corrimiento.",
+      "titulo": "En el súper, billeteras, QR y vales ya superan al efectivo",
+      "bajada": "En octubre, los supermercados cobraron $494.010 millones con billeteras virtuales, códigos QR, vales y otros medios que no son efectivo ni tarjeta: el 18,0% de lo que vendieron, contra 16,6% en efectivo. En los 118 meses que mide el INDEC, desde enero de 2017, \"otros\" solo superó al efectivo en septiembre y octubre de 2026. La tarjeta de crédito sigue primera, con 41,5%, pero estaba en 47,6% en noviembre de 2024.",
       "titulo_busqueda": "",
       "seccion": "ECONOMÍA",
       "formato": "Anatomía de un dato",
-      "numero": "16,1%",
-      "numero_label": "parte de las ventas de los supermercados cobrada con billeteras virtuales, QR, vales y otros medios, agosto de 2026",
+      "numero": "18,0%",
+      "numero_label": "parte de las ventas de los supermercados cobrada con billeteras virtuales, QR, vales y otros medios, octubre de 2026 (efectivo: 16,6%)",
       "fecha": "2026-11-23",
       "hora": "14:30",
       "archivo": "articulos/2026-11-23-supermercados-billeteras-qr-16-por-ciento-credito-pico.html",
       "verificacion": "verificada",
       "fuentes": 4,
       "lectura": "30 seg → 6 min",
-      "numero_fuente": "INDEC Encuesta de supermercados agosto 2026 (informe super_10_26, 22/10/2026, cuadro 4 p.7): otros medios 422.551.054 miles = 16,1% (+50,2% i.a.), credito 43,0%, debito 23,9%, efectivo 17,0%, total 2.616.930.121 miles. Recalculo serie_supermercados.xlsx cuadro 4: 16,147%; maximo de la serie ene-2017/ago-2026 (previo 15,59 jul-2026; antes de 2026 13,99 dic-2025); ago-2022 4,00%. Credito pico 47,56 nov-2024. Efectivo ago-2017 35,44, min 15,34 abr-2025. Debito pico 34,31 dic-2023. Ene-ago: credito 43,1/45,1/43,3 (2024-26), otros 8,4/11,8/15,0. Real ago i.a. con precios implicitos cuadro 2 (+29,03%): otros +16,4, efectivo +4,8, credito -8,1, debito -11,7, total -3,7. Salto de otros sep-oct 2017 6,71 -> 3,34 sin explicacion. Contraste BCRA series pagos minoristas 2026-09 (Tarjetas y Transferencias, PCT): ene-ago credito 60,5 -> 56,5, debito 31,4 -> 29,7, PCT 8,1 -> 13,8 (2025 -> 2026)."
+      "numero_fuente": "INDEC Encuesta de supermercados octubre 2026 (informe super_12_26, 28/12/2026, cuadro 4 p.7): otros medios 494.009.965 miles = 18,0% (+73,3% i.a.), efectivo 454.033.022 = 16,6% (+29,3%), credito 41,5%, debito 23,9%, total 2.739.943.271 miles. Septiembre (informe super_11_26, 25/11): otros 432.251.482 vs efectivo 430.720.083 miles (17,6% ambos redondeados). Recalculo serie_supermercados.xlsx cuadro 4 (118 meses ene-2017/oct-2026): otros 18,03 vs efectivo 16,57 en oct; 17,62 vs 17,55 en sep; unicos meses con otros > efectivo. Real oct i.a. con precios implicitos cuadro 2 (+28,99%): otros +34,4, efectivo +0,2, credito -9,5, debito -9,4, total -2,2 (igual al informe). Contraste BCRA series pagos minoristas 2026-10 (ene-sep): PCT 8,2 -> 14,1, credito 60,5 -> 55,6, debito 31,2 -> 30,3 (2025 -> 2026).",
+      "publicada_original": "2026-11-23",
+      "actualizaciones": 1,
+      "actualizada": "2026-12-28",
+      "hora_actualizada": "21:00"
     },
     {
       "id": "2026-11-23-bolas-molinos-mineria-china-via-chile",

@@ -1,11 +1,47 @@
 {
-  "generado": "2026-12-28T17:00",
+  "generado": "2026-12-28T21:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3606759",
+      "fuente": "CNV",
+      "fecha": "2026-12-28T18:59",
+      "entidad": "BANCO MACRO SA",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/9EE2CC5A-897A-44E4-B52A-8AAF7A303725"
+    },
+    {
+      "id": "cnv-3606758",
+      "fuente": "CNV",
+      "fecha": "2026-12-28T18:54",
+      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS.",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/6C0D5864-E814-4CD8-A38A-B14D7907E927"
+    },
+    {
+      "id": "cnv-3606648",
+      "fuente": "CNV",
+      "fecha": "2026-12-28T17:15",
+      "entidad": "BANCO MACRO SA",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HR - SUSPENSION OPERATORIA 31.12.26",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/4F70AB2F-4A37-4C1B-B893-8FF5117D99FA"
+    },
+    {
+      "id": "cnv-3606699",
+      "fuente": "CNV",
+      "fecha": "2026-12-28T17:01",
+      "entidad": "VALENTIN BIANCHI S A C I F",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN COMERCIAL - HECHO RELEVANTE - REESTRUCTURACIÓN DE DEUDA BANCARIA",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/C19C6670-2E80-48DF-9FB4-95630B5B7EAC"
+    },
     {
       "id": "cnv-3606357",
       "fuente": "CNV",
@@ -1696,6 +1732,7 @@
     "sec-0001104659-26-140639": "2026-12-23",
     "sec-0001104659-26-140644": "2026-12-23",
     "sec-0001104659-26-140781": "2026-12-28",
+    "sec-0001104659-26-141026": "2026-12-28",
     "sec-0001114700-26-000091": "2026-12-04",
     "sec-0001193125-26-480828": "2026-11-30",
     "sec-0001193125-26-482854": "2026-12-01",
