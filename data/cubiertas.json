@@ -12154,6 +12154,14 @@
       "archivo": "cola/2026-12-29-soja-retenciones-estado-cobraria-38-por-ciento-menos-2028.html",
       "tema": "cronograma de baja de retenciones del Decreto 423/2026 que empieza el 1/1/2027 (tema del dia: Ambito y La Nacion 29/12): poroto de soja 24% -> 21% (dic-2027) -> 15% (desde 1/12/2028), harina y aceite 22,5% -> 14%; el Estado cobraria 37,8% menos por el complejo soja (-$2,36 billones sobre ene-nov 2026, estimado).",
       "angulo": "Cuenta propia que el decreto no hace: exportaciones INDEC ene-nov 2026 por posicion x alicuota de cada mes x A3500 mensual, tres juegos de tasas, retencion por tonelada de poroto (US$104 -> US$65). Contraste DNIAF (73% de los derechos de exportacion ene-nov). Distinto de 2026-09-30 (cuanto recaudan hoy las retenciones). NO afirmado: perdida real del Estado, efecto en el precio al productor, maiz/trigo/girasol, si el Presupuesto 2027 lo incorpora. Scripts _privado/ret27_*.py, gen_ret27.py y manif_ret27.py."
+    },
+    {
+      "fecha": "2026-12-29",
+      "estado": "en_cola",
+      "id": "2026-12-02-enero-decreto-gas-sin-descuento-hogares-subsidio",
+      "seccion": "ECONOMÍA",
+      "tema": "ACTUALIZACIÓN con el mismo id de la nota del 02/12/2026 sobre el descuento de gas y luz de los hogares con subsidio en enero (tema del día: Decreto 1541/2026, BO 29/12/2026; La Nación 29/12 'Se habilitó un descuento de hasta 25% en luz y gas para 2027') / el extra de hasta 25% queda habilitado todo 2027 pero lo aplica la Secretaría de Energía; resolución de enero sin publicar; gas Metrogas CABA m3 $336,21 / $283,51 / $178,12 según el caso; luz Edenor 300 kWh $35.344,92 sin extra o $25.558,82 con extra.",
+      "angulo": "La nota decía que el decreto de subsidios limitaba el extra a 2026 y dejaba el gas sin descuento en enero: el dato cambió. Aporte propio: el decreto leído entero (habilita, no aplica), los tres casos del gas con la cuenta en pesos y la aclaración de que el 75% necesita dos decisiones (extra y general de 50%). NO afirmado: qué resolverá la Secretaría ni el monto de enero. Pasa el filtro 2b: lo que paga el lector en su factura y el tema del día."
     }
   ]
 }

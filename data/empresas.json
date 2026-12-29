@@ -1,11 +1,29 @@
 {
-  "generado": "2026-12-29T12:00",
+  "generado": "2026-12-29T17:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3606888",
+      "fuente": "CNV",
+      "fecha": "2026-12-29T13:57",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8696 DICIEMBRE 2026",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/428AE8D5-BD86-42DD-8752-CF2E78A5921A"
+    },
+    {
+      "id": "cnv-3606887",
+      "fuente": "CNV",
+      "fecha": "2026-12-29T13:56",
+      "entidad": "CAJA DE VALORES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - ANUNCIO DE DIVIDENDO PARA PUBLICAR EN CNV 8695 DICIEMBRE 2026",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/15C07192-43CF-4A5A-87B2-14FB55E049BC"
+    },
     {
       "id": "cnv-3606860",
       "fuente": "CNV",
