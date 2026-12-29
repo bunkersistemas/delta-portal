@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 21:32:00 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:26:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>Adoptar IA subió 4% la productividad de las empresas europeas, pero no se detecta en las de menos de 50 empleados</title>
+      <link>https://coninteres.com/articulos/2026-12-29-ia-productividad-empresas-tamano-bis-bei.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-29-ia-productividad-empresas-tamano-bis-bei.html</guid>
+      <pubDate>Tue, 29 Dec 2026 07:00:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>IA</category>
+      <description>Las empresas europeas que usan IA producen 4% más por empleado y no tienen menos personal, pero la ganancia está en las medianas y grandes. Es lo que comparó un documento de trabajo del Banco de Pagos Internacionales y del Banco Europeo de Inversiones con más de 12.000 empresas de 2019 a 2024. En la Argentina, 6 de cada 10 puestos de trabajo registrados del sector privado están en empresas de 50 o más empleados; contando también el empleo sin registrar, 8 de cada 10 ocupados del sector privado trabajan en lugares de hasta 40 personas.</description>
+      <ci:numero>4%</ci:numero>
+      <ci:numeroEtiqueta>más de productividad por empleado en las empresas europeas que adoptan IA, según un estudio del BIS y el BEI (más de 12.000 empresas, 2019-2024)</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-29-ia-productividad-empresas-tamano-bis-bei.png" length="60657" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-29-ia-productividad-empresas-tamano-bis-bei.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>El súper vendió menos que un año antes en los 10 meses de 2026; el shopping, en 5</title>
       <link>https://coninteres.com/articulos/2026-12-28-super-vendio-menos-10-meses-2026-shopping-5.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>menos por hora cobran, en promedio, los ocupados que trabajan más de 45 horas semanales que los de 35 a 45 (31 aglomerados, 2T 2026)</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-17-mas-de-45-horas-por-semana-cobran-menos-por-mes.png" length="60957" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-17-mas-de-45-horas-por-semana-cobran-menos-por-mes.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>Los salarios empataron con la inflación, pero el sueldo privado en blanco perdió 1,5%</title>
-      <link>https://coninteres.com/articulos/2026-12-16-salarios-empatan-inflacion-sueldo-blanco-pierde.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-16-salarios-empatan-inflacion-sueldo-blanco-pierde.html</guid>
-      <pubDate>Wed, 16 Dec 2026 21:00:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>El índice de salarios del INDEC empató con los precios entre octubre de 2025 y octubre de 2026: ambos subieron 33,1%. Pero el empate lo sostiene el sueldo en negro (+39,6%, medido con cinco meses de rezago). El sueldo privado registrado subió 31,2% y compra 1,5% menos que hace un año, menos de la mitad de la pérdida que tenía en julio (3,1%).</description>
-      <ci:numero>−1,5%</ci:numero>
-      <ci:numeroEtiqueta>poder de compra del sueldo privado registrado en un año, de octubre de 2025 a octubre de 2026, mientras el índice total empata con la inflación</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-16-salarios-empatan-inflacion-sueldo-blanco-pierde.png" length="60552" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-16-salarios-empatan-inflacion-sueldo-blanco-pierde.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>

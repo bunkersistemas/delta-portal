@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-28T21:32:23-03:00",
+    "actualizado": "2026-12-29T07:26:50-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-29-ia-productividad-empresas-tamano-bis-bei",
+      "titulo": "Adoptar IA subió 4% la productividad de las empresas europeas, pero no se detecta en las de menos de 50 empleados",
+      "bajada": "Las empresas europeas que usan IA producen 4% más por empleado y no tienen menos personal, pero la ganancia está en las medianas y grandes. Es lo que comparó un documento de trabajo del Banco de Pagos Internacionales y del Banco Europeo de Inversiones con más de 12.000 empresas de 2019 a 2024. En la Argentina, 6 de cada 10 puestos de trabajo registrados del sector privado están en empresas de 50 o más empleados; contando también el empleo sin registrar, 8 de cada 10 ocupados del sector privado trabajan en lugares de hasta 40 personas.",
+      "titulo_busqueda": "¿La inteligencia artificial hace más productivas a las empresas? Lo que encontró un estudio europeo y lo que muestra la Argentina",
+      "seccion": "IA",
+      "formato": "Investigación",
+      "numero": "4%",
+      "numero_label": "más de productividad por empleado en las empresas europeas que adoptan IA, según un estudio del BIS y el BEI (más de 12.000 empresas, 2019-2024)",
+      "fecha": "2026-12-29",
+      "hora": "07:00",
+      "archivo": "articulos/2026-12-29-ia-productividad-empresas-tamano-bis-bei.html",
+      "verificacion": "verificada",
+      "fuentes": 6,
+      "lectura": "30 seg → 10 min",
+      "numero_fuente": "Aldasoro, Gambacorta, Pal, Revoltella, Weiss y Wolski, EIB WP 2026/02 = BIS WP 1325 (ene-2026), PDF del BEI leído: cuadro 2 p.16 (IV con vecinas de EE.UU. 0,041, EE 0,019; actual 0,162 sin controles y 0,028 con controles); cuadro 3 p.17 empleo -0,012 (EE 0,010) n.s.; cuadro 4 p.19 salario por empleado 0,033***; cuadro 5 p.21: micro -0,059 n.s., pequeñas -0,041 n.s., medianas 0,040* (10%), grandes 0,079***; cuadro 6 p.22 capacitación 0,059** y software 0,024**; B.3 p.31 valor agregado 0,034*; p.2 adopción 45% grandes vs 24% pequeñas. Contraste: Yotzov y otros, Fed Atlanta WP 2026-3 / NBER w34836 (mar-2026) p.3 y 15-16: 89% sin efecto en productividad, +0,29% percibido en 3 años; OIT Research Brief abr-2026 p.1 (cita al BEI, no independiente). Argentina: OEDE nacional_serie_empleo_anual_2.xlsx cuadro 6 'Tramos de empleo' 2025: hasta 9 1.234.918; 10-49 1.447.108; 50-200 1.502.896; >200 2.475.425; total 6.660.346; 50 o más 59,7%, menos de 50 40,3% (2018 58,0%, 2023 59,9%); 'Tamaño' grandes 52,1% es otra clasificación. EPH 2T26 microdatos (PP04C/PP04C99, PONDERA, IC90 por conglomerado de hogar x1,15): hasta 40 personas ocupados privados 79,9% (+-1,2), asal. registrados 50,3% (+-2,4), no registrados 88,6% (+-1,7); sin dato 14,6/14,8/30,5%; contraste registrados >40 49,7% vs OEDE >=50 59,7%, diferencia explicada por local vs firma (nota [4] OEDE) y corte 40/50. Scripts _privado/ia1229/c6b.py y eph_tam4.py."
+    },
     {
       "id": "2026-12-28-super-vendio-menos-10-meses-2026-shopping-5",
       "titulo": "El súper vendió menos que un año antes en los 10 meses de 2026; el shopping, en 5",

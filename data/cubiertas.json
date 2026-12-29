@@ -12118,6 +12118,33 @@
       "archivo": "cola/2026-12-28-super-vendio-menos-10-meses-2026-shopping-5.html",
       "tema": "supermercados y centros de compras octubre 2026 (INDEC 28/12/2026): super a precios constantes -2,2% (10 de 10 meses de 2026 con baja), shoppings +8,2% (5 de 10 con baja); ventas corrientes +26,2% / +27,7%, precios implicitos +29,0% / +18,0% (modo reserva, corrida 2 del 28/12/2026 21:13). Nota previa del tema: 24/07 (consumo-shoppings-vs-supermercados).",
       "angulo": "Cuenta propia: conteo mensual de bajas 2026, descomposicion de la brecha en pesos vs precios implicitos, $10.000 de oct-25 a oct-26, contraste IPC y Scentia. NO afirmado: causas, que sea consumo de los hogares, que los precios implicitos sean un IPC."
+    },
+    {
+      "fecha": "2026-12-29",
+      "estado": "descartada",
+      "articulo_id": null,
+      "seccion": "IA",
+      "tema": "Frenada en la corrida de La economía de la IA del 29/12/2026: Cafferata (UCEMA), \"Estructura productiva, exposición a la IA y resiliencia relativa del mercado laboral argentino\", Documento de Trabajo UCEMA, 23/04/2026 (leído en el original, 20 páginas): regresión descriptiva de 18 economías (servicios en el PIB vs exposición a IA, R2 0,70, cuadro 1 p.7) y modelo de escenarios de 248.000 / 357.000 / 518.000 empleos incrementales por RIGI, litio, cobre y Vaca Muerta.",
+      "angulo": "FRENA: la cifra que sostendría la nota son escenarios contables del propio autor (multiplicadores 2,9 / 3,4 / 4,3 y captura local de 35%, 45% y 55% supuestos, 'no observados') y no un hallazgo medido; la regresión de 18 países es descriptiva y 'no causal' según el autor, con 'la figura de dispersión a incorporar en futuras versiones'; no hay un estudio independiente con la misma conclusión y la exposición ya está cubierta en cuatro notas de la sección. Retomable solo la parte provincial (SIPA/OEDE por hitos RIGI) si el autor publica la validación.",
+      "motivo_descarte": "proyección de escenarios propios, sin medición ni contraste independiente; no llega a CONFIRMADO"
+    },
+    {
+      "fecha": "2026-12-29",
+      "estado": "en_cola",
+      "id": "2026-12-29-ia-productividad-empresas-tamano-bis-bei",
+      "seccion": "IA",
+      "tema": "¿la IA hace más productivas a las empresas, y a cuáles? / Aldasoro, Gambacorta, Pal, Revoltella, Weiss y Wolski, \"AI adoption, productivity and employment: Evidence from European firms\", EIB WP 2026/02 = BIS WP 1325 (ene-2026; EIBIS-ORBIS, más de 12.000 empresas de la UE y 800 de EE.UU., 2019-2024): productividad laboral +4,1% (cuadro 2), empleo -1,2% n.s. (cuadro 3), salario por empleado +3,3% (cuadro 4); por tamaño micro -5,9% n.s., pequeñas -4,1% n.s., medianas +4,0% (10%), grandes +7,9% (cuadro 5); contraste Yotzov y otros (Fed de Atlanta WP 2026-3 / NBER w34836, mar-2026: 89% de gerentes sin efecto en productividad, +0,29% percibido en 3 años) y OIT (Research Brief abr-2026, cita al BEI). Argentina: OEDE cuadro 6 'Tramos de empleo' 2025 (50 o más empleados 59,7% de 6.660.346 puestos registrados; hasta 9 18,5%, 10-49 21,7%); EPH 2T26 lugar de trabajo de hasta 40 personas: ocupados privados 79,9%, asalariados registrados 50,3%, no registrados 88,6%.",
+      "angulo": "Corrida de La economía de la IA del 29/12/2026 07:00, segunda candidata probada (la primera, Cafferata UCEMA, frenó). Pasó las cinco condiciones de NEWSROOM 2 quinquies: atribuida; leída en el original (PDF del BEI, 40 páginas; cuadros 1-6 y B.3; el PDF del BIS está bloqueado, se cotejó su ficha); método y límites (documento de trabajo sin referato visible, 'IA' = análisis de datos e IA según gerentes, 2019-2024 incluye años previos a la IA generativa, supuesto de independencia condicional, efecto de nivel de corto plazo, 4,1% baja a 3,4% con valor agregado, chicas imprecisas); otro estudio al lado leído en el original (Yotzov y otros, percepciones; matiza) y OIT como contexto no independiente; dato argentino como estadística oficial recalculada (OEDE, tramos de empleo, suma exacta al total) con contraste EPH explicado (local vs firma, corte 40/50, 15-30% sin dato). Ángulo nuevo: en la nota del 03/11/2026 el BIS WP 1325 apareció solo como contraste de adopción y empleo; acá es el ancla, con el corte por tamaño y la estructura de tamaños del empleo argentino. Distinto de 12/24 (adopción en pymes, nadIA). Retomable: versión revisada o publicada en revista del estudio; OEDE semestral por tamaño; EPH 3T26.",
+      "archivo": "cola/2026-12-29-ia-productividad-empresas-tamano-bis-bei.html"
+    },
+    {
+      "fecha": "2026-12-29",
+      "estado": "descartada",
+      "articulo_id": null,
+      "seccion": "IA",
+      "tema": "candidatas de la corrida de La economía de la IA del 29/12/2026 07:00, no probadas porque pasó la segunda (BIS y BEI, productividad por tamaño): OIT, \"The Aggregation Paradox of AI\" (Research Brief, abr-2026; leído, es una revisión de literatura que cita a la candidata elegida: se usó como contexto); Gambacorta, Kharroubi, Mehrotra y Pancotto, BIS Bulletin 121, \"Economic impact of AI in emerging market economies\" (17/02/2026; solo la ficha, el PDF no cargó; sin cifra argentina); FMI WP 26/204, Eklou, patentes de IA y productividad agregada (sep-2026; 38 países de la OCDE, sin Argentina; ya listado el 08/12); BIS Bulletin 130 (28/07/2026, auge de inversión en IA financiado con deuda; sin leer, puente argentino no identificado); UNU-MERIT, premio salarial de habilidades de IA en avisos del Reino Unido (2026, ~9%; sin leer el original); Banco Mundial PRWP 11313, premio de habilidades digitales (feb-2026, 29 países; sin leer); Fed de Cleveland WP 26-24, Rinz (sep-2026, ocupaciones expuestas; sin leer).",
+      "angulo": "Registro de candidatas de la corrida (rastreo: NBER, FMI, BIS, OCDE, OIT, Fed (Atlanta, Cleveland), Banco Mundial, UCEMA, CIPPEC, Fundar, CEPE-Di Tella, Cancillería, Secretaría de Trabajo (OEDE), INDEC).",
+      "motivo_descarte": "no probadas: pasó la segunda candidata"
     }
   ]
 }
