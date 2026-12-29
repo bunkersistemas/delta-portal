@@ -12109,6 +12109,15 @@
       "archivo": "cola/2026-11-23-supermercados-billeteras-qr-16-por-ciento-credito-pico.html",
       "tema": "ACTUALIZACIÓN de la nota del 23/11/2026 (medios de pago en el súper): INDEC Encuesta de supermercados septiembre (25/11) y octubre (28/12/2026): otros medios (billeteras, QR, vales) 18,0% vs efectivo 16,6% en octubre; unicos 2 meses de 118 con otros > efectivo. Corrida del 28/12/2026 21:00.",
       "angulo": "Mismo id, actualiza: true. Cifras y grafico a octubre, tabla ene-oct, real descontada la inflacion de octubre, contraste BCRA ene-sep. NO afirmado: que las billeteras solas superen al efectivo (la categoria incluye vales, gift cards y ticket canasta); septiembre es una diferencia de 0,07 puntos."
+    },
+    {
+      "fecha": "2026-12-28",
+      "estado": "en_cola",
+      "id": "2026-12-28-super-vendio-menos-10-meses-2026-shopping-5",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-28-super-vendio-menos-10-meses-2026-shopping-5.html",
+      "tema": "supermercados y centros de compras octubre 2026 (INDEC 28/12/2026): super a precios constantes -2,2% (10 de 10 meses de 2026 con baja), shoppings +8,2% (5 de 10 con baja); ventas corrientes +26,2% / +27,7%, precios implicitos +29,0% / +18,0% (modo reserva, corrida 2 del 28/12/2026 21:13). Nota previa del tema: 24/07 (consumo-shoppings-vs-supermercados).",
+      "angulo": "Cuenta propia: conteo mensual de bajas 2026, descomposicion de la brecha en pesos vs precios implicitos, $10.000 de oct-25 a oct-26, contraste IPC y Scentia. NO afirmado: causas, que sea consumo de los hogares, que los precios implicitos sean un IPC."
     }
   ]
 }
