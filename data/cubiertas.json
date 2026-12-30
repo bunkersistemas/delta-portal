@@ -12188,6 +12188,15 @@
       "seccion": "ECONOMÍA",
       "tema": "ACTUALIZACIÓN de la nota del 03/10/2026 (20% retenido de la AUH): Resolución ANSES 348/2026 (BO 30/12/2026) prorroga hasta el 31/03/2027 la presentación de la Libreta 2026 para cobrar el 20% retenido en 2025 ($262.263,60 por hijo, valor general); vencía el 30/12/2026. Tema del día en infobae 30/12.",
       "angulo": "Plazo que vencía hoy y obliga a decidir al lector; texto leído en el Boletín Oficial (aviso 352501). Pasa el filtro 2b: le cambia algo concreto a quien cobra la AUH y el aporte propio es la cuenta de 2025 por hijo ya verificada. Corrida del 30/12/2026 07:00. Descartadas sin probar: RG ARCA 5944/2026 (abroga CRS/FATCA 5938: sin efecto para el lector común), decreto 1533/2026 colegios privados (el decreto no trae alícuotas ni costo oficial; sin cifra no hay cuenta), multas ARCA y umbral de evasión (ya cubiertas 28/12 y 30/09), aumentos de enero (todos los medios, sin documento propio), RIGI oleoducto Vaca Muerta (sin efecto en el bolsillo), empresas CNV de los últimos 4 días (recompras y dividendos de rutina, sin texto legible)."
+    },
+    {
+      "fecha": "2026-12-30",
+      "estado": "en_cola",
+      "id": "2026-12-30-gas-con-subsidio-75-por-ciento-enero-luz-73",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-30-gas-con-subsidio-75-por-ciento-enero-luz-73.html",
+      "tema": "Resolucion 367/2026 de la Secretaria de Energia (BO 30/12/2026): descuentos de enero 2027 de hogares con subsidio, gas 50% general + 25% extra = 75%, luz 50% + 23% = 73%; general de 50% del gas fijado para ene-mar y oct-dic de cada anio; Res 366/2026 sube 1,78% el mayorista residencial de enero (modo reserva, corrida 2 del 30/12/2026: retoma la nota del 02/12 como nota NUEVA con id nuevo)",
+      "angulo": "Cierra la incognita que dejaba la nota del 02/12 (0%, 25% o 75% en el gas): factura de luz Edenor 300 kWh a precios de diciembre +782,89 (3,1%) contra +9.786,10 sin resolucion; corrige la premisa de que el mayorista estaba fijado al 31/01. NO afirmado: factura de enero (faltan cuadros ENREGE), febrero."
     }
   ]
 }

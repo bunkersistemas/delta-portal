@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-30T07:03:58-03:00",
+    "actualizado": "2026-12-30T07:09:48-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-30-gas-con-subsidio-75-por-ciento-enero-luz-73",
+      "titulo": "En enero el gas con subsidio mantiene 75% de descuento y la luz baja a 73%",
+      "bajada": "En enero el gas con subsidio conserva su descuento de 75% y la luz lo reduce a 73%, dos puntos menos que en diciembre. Lo fija la Resolución 367/2026 de la Secretaría de Energía, publicada el 30 de diciembre: un extra de 25% en el gas y de 23% en la luz que se suma al descuento general de 50%. Con los precios de diciembre, la factura de luz de Edenor con 300 kWh sube $782,89 (3,1%), y no los $9.786,10 que habría subido sin resolución.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "75%",
+      "numero_label": "descuento del gas con subsidio en enero de 2027, igual que en diciembre; en la luz baja de 75% a 73% (Resolución 367/2026)",
+      "fecha": "2026-12-30",
+      "hora": "07:50",
+      "archivo": "articulos/2026-12-30-gas-con-subsidio-75-por-ciento-enero-luz-73.html",
+      "verificacion": "verificada",
+      "fuentes": 8,
+      "lectura": "30 seg → 5 min",
+      "numero_fuente": "Secretaria de Energia, Resolucion 367/2026 (BO 30/12/2026, aviso 352514) art. 1 (general 50% gas ene-mar y oct-dic de cada anio desde 1/1/2027) y art. 2 (enero 2027: extra 25% gas, 23% luz sobre consumo base). Segundos documentos: Decreto 1541/2026 (tope 25%), Res 327/2026 (dic: 50%+25% gas, 25% luz), Decreto 943/2025 anexo II (gas 0% ene-mar, luz 50%). Recalculo: Metrogas CABA 336,21 - 0,75*210,79 = 178,12; Edenor 300 kWh 4077,62 + 300*(169,465-97,861*73/75) = 26341,71 vs 25558,82 (dic) vs 35344,92 (sin resolucion); Edesur 25918,29 vs 25136,91. Res 366/2026 anexo vs Res 328 anexo I: energia residencial +1,78%, potencia y PES +1,06%. Sin cobertura de prensa al cierre. Scripts _privado/calculo_enero.py, nota_enero.py."
+    },
     {
       "id": "2026-12-29-heladeras-importadas-bajan-18-fabricadas-bajan-44",
       "titulo": "La importación de heladeras bajó 18% en 2026; la fabricación, 44%",
