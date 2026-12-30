@@ -1,14 +1,14 @@
 {
  "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
- "fecha": "2026-12-29",
- "pregunta": "ARCA subió 32,53% los montos de las multas formales desde el 1 de enero de 2027: la multa por no presentar a tiempo la declaración jurada de una persona, con rebaja, pasa de $165.000 a $218.681,83. Si la debés de 2026 y la cancelás el 4 de enero, ¿cuánto corresponde pagar?",
+ "fecha": "2026-12-30",
+ "pregunta": "ANSES retiene cada mes el 20% de la AUH hasta que se acreditan los controles de salud y la escuela. La Resolución 348/2026 prorrogó el plazo para presentar la Libreta y cobrar el 20% retenido durante 2025. ¿Hasta cuándo se puede presentar?",
  "opciones": [
-  "$165.000, porque la infracción ocurrió en 2026 y se aplica el monto de ese año.",
-  "$218.681,83, porque el monto de la sanción es el que está vigente el día en que se cancela.",
-  "Un promedio de los dos montos, según los días de cada año."
+  "Hasta el 30 de diciembre de 2026, el último día hábil del año.",
+  "Hasta el 31 de marzo de 2027, inclusive.",
+  "Sin plazo: el 20% retenido se puede reclamar cuando se quiera."
  ],
  "correcta": 1,
- "explicacion": "Según la nota, la ley manda pagar la multa al monto vigente el día en que se cancela. Por eso la misma multa cuesta $165.000 si se cancela hasta el 31 de diciembre de 2026 y $218.681,83 si se cancela desde el 1 de enero de 2027. No importa cuándo ocurrió la infracción: importa cuándo se cancela. Es la cuenta de la nota sobre las multas de ARCA (Resolución General 5942/2026).",
- "nota": "articulos/2026-12-28-multas-arca-suben-32-por-ciento-1-de-enero.html",
+ "explicacion": "Según la Resolución 348/2026 de ANSES (Boletín Oficial del 30 de diciembre de 2026), la Libreta del ciclo lectivo 2026 se puede presentar hasta el 31 de marzo de 2027, inclusive, para cobrar el 20% retenido en 2025. El plazo anterior vencía el 30 de diciembre. La Ley 24.714 prevé que la falta de acreditación hace perder ese 20%, que en 2025 sumó $262.263,60 por hijo en el valor general.",
+ "nota": "articulos/2026-10-03-auh-20-retenido-libreta-automatica.html",
  "leccion": ""
 }

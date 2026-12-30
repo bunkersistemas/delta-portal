@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-29T21:14:38-03:00",
+    "actualizado": "2026-12-30T07:03:58-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -10477,7 +10477,7 @@
     {
       "id": "2026-10-03-auh-20-retenido-libreta-automatica",
       "titulo": "ANSES ya retuvo $283.966 por cada chico en edad escolar con AUH en 2026, más que en todo 2025: desde noviembre la escuela lo informa sola",
-      "bajada": "Cada mes ANSES deposita el 80% de la AUH y guarda el 20% hasta que se acreditan los controles de salud y la escuela. Con los montos oficiales, entre enero y octubre de 2026 esa reserva suma $283.965,60 por hijo en edad escolar, más que los $262.263,60 de todo 2025. Desde noviembre, por las resoluciones 508 y 290 de 2026, la escolaridad la informa la Secretaría de Educación y la Libreta queda como plan B.",
+      "bajada": "Entre enero y octubre de 2026, la reserva del 20% de la Asignación Universal por Hijo llega a $283.965,60 por hijo en edad escolar, más que los $262.263,60 de todo 2025. Es la parte que ANSES guarda cada mes, mientras deposita el 80%, hasta que la familia demuestra que el chico tiene los controles de salud al día y fue a la escuela. Dos resoluciones de septiembre cambian cómo se cobra: la escolaridad la va a informar la Secretaría de Educación y la Libreta en papel queda como plan B.",
       "titulo_busqueda": "¿Cuánto es el 20% retenido de la AUH? $283.966 por hijo en lo que va de 2026",
       "seccion": "ECONOMÍA",
       "formato": "Anatomía de un dato",
@@ -10487,9 +10487,13 @@
       "hora": "22:30",
       "archivo": "articulos/2026-10-03-auh-20-retenido-libreta-automatica.html",
       "verificacion": "verificada",
-      "fuentes": 7,
+      "fuentes": 8,
       "lectura": "30 seg → 6 min",
-      "numero_fuente": "20% reservado de la AUH por hijo (valor general) acumulado de enero a octubre de 2026: $283.965,60, suma de los montos mensuales oficiales (SPE-ANSES; octubre $156.588, Res. ANSES 283/2026, anexo V), recalculados con el IPC del INDEC; todo 2025: $262.263,60"
+      "numero_fuente": "20% reservado de la AUH por hijo (valor general) acumulado de enero a octubre de 2026: $283.965,60, suma de los montos mensuales oficiales (SPE-ANSES; octubre $156.588, Res. ANSES 283/2026, anexo V), recalculados con el IPC del INDEC; todo 2025: $262.263,60. ACTUALIZACIÓN 30/12/2026: Res. ANSES 348/2026 (BO 30/12/2026, aviso 352501, e. N° 98286/26, firmada 29/12): art. 1 prorroga hasta el 31/03/2027 inclusive la presentación de la Libreta del ciclo lectivo 2026 'para el pago del 20% retenido durante el año 2025', vencimiento anterior 30/12/2026; considerando: art. 18 inc. k Ley 24.714, la falta de acreditación produce la pérdida del derecho al 20%; art. 3 rige desde la publicación. Contraste: Infobae 30/12/2026 reproduce plazo y resolución. Monto de 2025 ya verificado en la nota original.",
+      "publicada_original": "2026-10-03",
+      "actualizaciones": 1,
+      "actualizada": "2026-12-30",
+      "hora_actualizada": "07:40"
     },
     {
       "id": "2026-10-03-neuquen-exportaciones-buenos-aires-semestre",
