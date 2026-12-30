@@ -12162,6 +12162,24 @@
       "seccion": "ECONOMÍA",
       "tema": "ACTUALIZACIÓN con el mismo id de la nota del 02/12/2026 sobre el descuento de gas y luz de los hogares con subsidio en enero (tema del día: Decreto 1541/2026, BO 29/12/2026; La Nación 29/12 'Se habilitó un descuento de hasta 25% en luz y gas para 2027') / el extra de hasta 25% queda habilitado todo 2027 pero lo aplica la Secretaría de Energía; resolución de enero sin publicar; gas Metrogas CABA m3 $336,21 / $283,51 / $178,12 según el caso; luz Edenor 300 kWh $35.344,92 sin extra o $25.558,82 con extra.",
       "angulo": "La nota decía que el decreto de subsidios limitaba el extra a 2026 y dejaba el gas sin descuento en enero: el dato cambió. Aporte propio: el decreto leído entero (habilita, no aplica), los tres casos del gas con la cuenta en pesos y la aclaración de que el 75% necesita dos decisiones (extra y general de 50%). NO afirmado: qué resolverá la Secretaría ni el monto de enero. Pasa el filtro 2b: lo que paga el lector en su factura y el tema del día."
+    },
+    {
+      "fecha": "2026-12-29",
+      "estado": "en_cola",
+      "id": "2026-12-29-heladeras-importadas-bajan-18-fabricadas-bajan-44",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2026-12-29-heladeras-importadas-bajan-18-fabricadas-bajan-44.html",
+      "tema": "fabricacion contra importacion de heladeras y lavarropas, ene-oct 2026 (INDEC EPI 29/12/2026 + bases de importaciones INDEC; modo reserva, dato oficial del mes que toca el bolsillo): heladeras fabricadas -44,3% (291.301 vs 523.001), kilos importados -17,7% (NCM 8418.10; x6,2 en 2025 vs 2024); lavarropas -41,0% y -28,4% (x13,5 en 2025); aire (TdF) -30,0% y -22,9%",
+      "angulo": "Angulo propio: la explicacion corriente es la avalancha de importaciones; el salto fue en 2025 y en 2026 la importacion bajo, y la fabricacion cayo mas. Distinta de la nota del 26/09 (IPI rama 29300 y Electrolux), de la del 30/11 (precio de heladeras en sueldos y ventas) y de las de celulares (06/10, 09/10). Verificacion: estadistica oficial recalculada (EPI p.73/75) + contraste independiente (IPI subclase 29300 -26,6%; espejo Brasil ComexStat; Comtrade China 2025; iProfesional/Electrolux). No se afirma causalidad ni participacion de lo importado en las ventas (la aduana no publica unidades)."
+    },
+    {
+      "fecha": "2026-12-29",
+      "estado": "descartada",
+      "articulo_id": null,
+      "seccion": "ECONOMÍA",
+      "tema": "descartes de la corrida de redaccion del 29/12/2026 21:00 (MODO RESERVA, corrida 2 del turno; paso la candidata de heladeras y lavarropas con la EPI del 29/12). Portadas no barridas.",
+      "angulo": "PROBADAS Y FRENADAS: (1) cierre de bancos el 31/12 (asueto BCRA): lo cubren todos los medios, sin cuenta propia ni documento leido. (2) Pinturas, consumo aparente +9,1% ene-oct (EPI p.57) mientras la produccion sube 0,4% y la importacion de pinturas (NCM 3208-3210) queda plana: el consumo aparente del INDEC no cierra con produccion mas importacion; frenada por inconsistencia, retomable si el INDEC la explica. (3) Nafta premium: la produccion sube 16,6% (EPI p.33) pero la venta al publico solo pasa de 25,8% a 26,5% de las naftas (SE, ene-oct): no hay hallazgo; la tabla de ventas por empresa informante da cifras parciales. (4) Contribucion municipal del 10% en el gas de Cordoba desde 2027: solo prensa, sin ordenanza leida, local. (5) Postergacion de impuestos a los combustibles al 1/02/2027 (Decreto 1525/2026, BO 23/12): solo cambia fechas, mismo motivo que los descartes del 25/09, 01/10 y 30/11. (6) Faena vacuna -10,2% (EPI): ya contada el 29/10 y el 21/11; cerdo en la del 23/07. (7) EMPRESAS: recompras de Macro, BYMA, Consultatio, IRSA, dividendos de Caja de Valores y Aluar, Comafi, Valentin Bianchi (reestructuracion de deuda bancaria, HR 28/12): paginas AIF sin texto legible; sin documento leido no hay nota.",
+      "motivo_descarte": "no probadas o frenadas: pasó la candidata de heladeras y lavarropas"
     }
   ]
 }

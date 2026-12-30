@@ -1,11 +1,47 @@
 {
-  "generado": "2026-12-29T17:00",
+  "generado": "2026-12-29T21:01",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3607136",
+      "fuente": "CNV",
+      "fecha": "2026-12-29T18:35",
+      "entidad": "BANCO MACRO SA",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/B47FF624-F617-408A-B700-0920E8C60AD3"
+    },
+    {
+      "id": "cnv-3607130",
+      "fuente": "CNV",
+      "fecha": "2026-12-29T18:32",
+      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - BYMA INFORMA LA ADQUISICION DE ACCIONES PROPIAS",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/B9F69CD3-8BD5-446E-8C93-C525601693BF"
+    },
+    {
+      "id": "cnv-3607128",
+      "fuente": "CNV",
+      "fecha": "2026-12-29T18:28",
+      "entidad": "PAMPA ENERGÍA S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN COMERCIAL - ADQUISICIÓN PARTICIPACIONES CTGB, TSM, TMB - CIERRE DE TRANSACCIONES",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/3244FB8E-897E-4CB7-AFD4-403FD9EE6C47"
+    },
+    {
+      "id": "cnv-3607061",
+      "fuente": "CNV",
+      "fecha": "2026-12-29T16:59",
+      "entidad": "CONSULTATIO S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN FINANCIERA - CTIO - HECHO RELEVANTE ADQUISICIÓN DE ACCIONES PROPIAS",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/A947685B-D276-4A10-9CF6-F11A6C98AD8E"
+    },
     {
       "id": "cnv-3606888",
       "fuente": "CNV",
@@ -1788,6 +1824,7 @@
     "sec-0001104659-26-140644": "2026-12-23",
     "sec-0001104659-26-140781": "2026-12-28",
     "sec-0001104659-26-141026": "2026-12-28",
+    "sec-0001104659-26-141393": "2026-12-29",
     "sec-0001114700-26-000091": "2026-12-04",
     "sec-0001193125-26-480828": "2026-11-30",
     "sec-0001193125-26-482854": "2026-12-01",
@@ -1816,6 +1853,7 @@
     "sec-0001292814-26-005556": "2026-12-15",
     "sec-0001292814-26-005560": "2026-12-16",
     "sec-0001292814-26-005634": "2026-12-28",
+    "sec-0001292814-26-005662": "2026-12-29",
     "sec-0001517399-26-000036": "2026-11-30",
     "sec-0001554855-26-002449": "2026-11-30",
     "sec-0001711375-26-000069": "2026-11-30",

@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-29T21:00:10-03:00",
+    "actualizado": "2026-12-29T21:14:38-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-29-heladeras-importadas-bajan-18-fabricadas-bajan-44",
+      "titulo": "La importación de heladeras bajó 18% en 2026; la fabricación, 44%",
+      "bajada": "En 2026 la importación de línea blanca bajó, pero la fábrica nacional bajó más. De enero a octubre de 2026 se fabricaron 291.301 heladeras, 44,3% menos que en 2025, y entraron 17,7% menos kilos de heladeras importadas. En lavarropas, la fabricación cayó 41,0% y la importación, 28,4%. En 2025, en kilos, la importación se había multiplicado por 6 y por 13.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "−44,3%",
+      "numero_label": "heladeras fabricadas en el país de enero a octubre de 2026 contra el mismo período de 2025 (291.301 contra 523.001, INDEC); la importación en kilos bajó 17,7%",
+      "fecha": "2026-12-29",
+      "hora": "21:20",
+      "archivo": "articulos/2026-12-29-heladeras-importadas-bajan-18-fabricadas-bajan-44.html",
+      "verificacion": "verificada",
+      "fuentes": 8,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "INDEC EPI diciembre 2026 (epi_12_26.pdf, datos al 30/11/2026) p.73: heladeras ene-oct 2025 523.001 -> 2026 291.301 (-44,30% recalculado; INDEC -44,3); lavarropas 814.539 -> 480.528 (-41,01%); p.75 aire acondicionado (Tierra del Fuego) 1.194.337 -> 835.472 (-30,05%). Importaciones INDEC (impom24/25/26, ene-oct, todos los origenes): NCM 841810 kg 5,893 / 36,469 / 30,031 M (x6,19; -17,65%), FOB 31,4 / 153,6 / 107,1 M (-30,25%); 845011 kg 2,811 / 37,815 / 27,081 M (x13,45; -28,39%), FOB 10,1 / 110,0 / 67,1 M (-39,02%); 841510 kg 1,942 / 5,318 / 4,102 M (-22,86%), FOB -16,27%. Contrastes: IPI manufacturero INDEC subclase 29300 (cuadro 2, suma ene-oct 1.815,68 -> 1.332,91, -26,59%); Brasil ComexStat 841810 a Argentina ene-oct 2,81 / 11,09 / 6,18 M kg; UN Comtrade China 845011 a Argentina 2025 45,97 M kg US$113,0 M vs INDEC origen China 41,35 M kg US$115,9 M; iProfesional 16/09/2026 (lavarropas automaticos importados ~90.000 en 2024, 916.000 en diez meses de 2025; Electrolux cerro heladeras en Rosario abr-may 2026). Scripts _privado/electro_cifras.py, impo_serie2.py, electro_br.py, ipi_29300.py, electro_anual.py."
+    },
     {
       "id": "2026-12-29-soja-retenciones-estado-cobraria-38-por-ciento-menos-2028",
       "titulo": "El Estado cobraría 38% menos por la soja cuando termine la baja de retenciones en 2028",
