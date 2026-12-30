@@ -1,11 +1,29 @@
 {
-  "generado": "2026-12-30T07:04",
+  "generado": "2026-12-30T12:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3607251",
+      "fuente": "CNV",
+      "fecha": "2026-12-30T10:48",
+      "entidad": "360 ENERGY SOLAR S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - COMPROMISO PREVIO DE FUSIÓN POR ABSORCIÓN - 360 ENERGY SOLAR S.A. (ABSORBENTE) / 360 ENERGY CATAMARCA S.A. (ABSORBIDA)",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/93CAFFD2-58E4-4164-BAEB-95835B9FBE97"
+    },
+    {
+      "id": "cnv-3607223",
+      "fuente": "CNV",
+      "fecha": "2026-12-30T10:22",
+      "entidad": "IRSA INVERSIONES Y REPRESENTACIONES S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - IRSA HR RECOMPRA 29-12-26",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/4439B541-937F-46DA-9044-7D565DD3098C"
+    },
     {
       "id": "cnv-3607136",
       "fuente": "CNV",
@@ -1793,6 +1811,7 @@
     "sec-0000933267-26-000117": "2026-12-28",
     "sec-0000933267-26-000119": "2026-12-28",
     "sec-0000933267-26-000121": "2026-12-29",
+    "sec-0000933267-26-000123": "2026-12-30",
     "sec-0001034957-26-000090": "2026-12-14",
     "sec-0001034957-26-000093": "2026-12-18",
     "sec-0001034957-26-000095": "2026-12-22",
@@ -1847,6 +1866,7 @@
     "sec-0001193125-26-508773": "2026-12-23",
     "sec-0001193125-26-509181": "2026-12-28",
     "sec-0001193125-26-511260": "2026-12-29",
+    "sec-0001193125-26-513948": "2026-12-30",
     "sec-0001292814-26-005442": "2026-12-01",
     "sec-0001292814-26-005454": "2026-12-03",
     "sec-0001292814-26-005482": "2026-12-10",
