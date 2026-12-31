@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-30T07:09:48-03:00",
+    "actualizado": "2026-12-31T14:43:20-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-30-arca-billeteras-control-sigue-50-millones",
+      "titulo": "ARCA dejó sin efecto el reporte con el exterior; el control a las billeteras sigue, desde $50 millones al mes",
+      "bajada": "ARCA abrogó el 30 de diciembre la Resolución General 5938, que ampliaba el intercambio de información de cuentas financieras con otros países desde 2027. El régimen que obliga a billeteras virtuales y proveedores de pago a informarle los movimientos de sus usuarios no estaba en esa norma y sigue vigente. Solo alcanza a quien mueve $50 millones por mes (personas humanas), contra $600.000 hasta mayo de 2025.",
+      "titulo_busqueda": "¿ARCA controla mi billetera virtual? A partir de qué monto informan",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "$50 M",
+      "numero_label": "Movimiento mensual desde el cual una billetera virtual informa a ARCA los datos de una persona humana",
+      "fecha": "2026-12-31",
+      "hora": "14:43",
+      "archivo": "articulos/2026-12-30-arca-billeteras-control-sigue-50-millones.html",
+      "verificacion": "verificada",
+      "fuentes": 7,
+      "lectura": "30 seg → 5 min",
+      "numero_fuente": "BO RG ARCA 5699/2025 (23/05/2025) art. 3 y RG 5804/2025 (24/12/2025) art. 1: $50.000.000 personas humanas y $30.000.000 jurídicas; tabla ARCA evolucion-umbrales (desde abril 2026 $50 M; ene-may 2025 $600.000; jun-dic 2024 $400.000). RG 5944/2026 (BO 30/12/2026, aviso 352530) abroga RG 5938 (aviso 352284); texto de 5938 sin las palabras billetera ni 4.614. Calculo propio: 50M/600k = 83,3; 5% = 2,5 M; 50M/453.796,70 = 110,2."
+    },
     {
       "id": "2026-12-30-gas-con-subsidio-75-por-ciento-enero-luz-73",
       "titulo": "En enero el gas con subsidio mantiene 75% de descuento y la luz baja a 73%",
