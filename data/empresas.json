@@ -1,11 +1,65 @@
 {
-  "generado": "2026-12-30T12:00",
+  "generado": "2026-12-31T17:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
   ],
   "incompleto": [],
   "hechos": [
+    {
+      "id": "cnv-3607587",
+      "fuente": "CNV",
+      "fecha": "2026-12-30T18:22",
+      "entidad": "BANCO MACRO SA",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/C492B66B-43DA-4C28-8174-AF29C52DAE22"
+    },
+    {
+      "id": "cnv-3607544",
+      "fuente": "CNV",
+      "fecha": "2026-12-30T17:26",
+      "entidad": "CONSULTATIO S.A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN FINANCIERA - CTIO - HECHO RELEVANTE ADQUISICIÓN DE ACCIONES PROPIAS (30-12-2026) 1",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/4E1FB7CB-67B8-4322-B656-A4F3C7D4FA63"
+    },
+    {
+      "id": "cnv-3607524",
+      "fuente": "CNV",
+      "fecha": "2026-12-30T16:54",
+      "entidad": "CELULOSA ARGENTINA",
+      "tipo": "judicial",
+      "descripcion": "INFORMACIÓN JUDICIAL - NOS DIRIGIMOS A USTEDES CON RELACIÓN AL CONCURSO PREVENTIVO DE LA SOCIEDAD CONTROLADA FORESTADORA TAPEBICUÁ S.A.U. (“FORESTADORA”), QUE TRAMITA ANTE EL JUZGADO NACIONAL DE PRIMERA INSTANCIA EN LO COME",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/D9333153-F440-4915-B9F3-CDCEC97E6BC3"
+    },
+    {
+      "id": "cnv-3607202",
+      "fuente": "CNV",
+      "fecha": "2026-12-30T16:19",
+      "entidad": "CIA. GENERAL DE COMBUSTIBLES S.A",
+      "tipo": "financiamiento",
+      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - CANCELACIÓN PARCIAL OBLIGACIONES NEGOCIABLES CLASE 39",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/028AB1BD-CE57-4A0A-93D1-31AB9161EC25"
+    },
+    {
+      "id": "cnv-3607458",
+      "fuente": "CNV",
+      "fecha": "2026-12-30T15:34",
+      "entidad": "MOLINOS RÍO DE LA PLATA S.A",
+      "tipo": "hecho",
+      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - CIERRE ADQUISICIÓN DE LA MARCA “TÍA MARUCA” Y DERECHOS DE PROPIEDAD INTELECTUAL ASOCIADOS",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/A9D5AF4D-C9D3-4A27-9BDE-F0ED9C0D882C"
+    },
+    {
+      "id": "cnv-3607368",
+      "fuente": "CNV",
+      "fecha": "2026-12-30T15:30",
+      "entidad": "MINAS ARGENTINAS S. A",
+      "tipo": "hecho",
+      "descripcion": "INFORMACIÓN SOCIETARIA - INSCRIPCIÓN FUSIÓN POR ABSORCIÓN INVER SA , AUMENTO CAPITAL Y MODIF. OBJETO SOCIAL",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/D4F06756-2006-4E41-A862-33E5A7A1A07C"
+    },
     {
       "id": "cnv-3607251",
       "fuente": "CNV",
@@ -1697,96 +1751,6 @@
       "tipo": "hecho",
       "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - 01.12.2026 - INFORME DIARIO PROGRAMA RECOMPRA DE ACCIONES PROPIAS",
       "url": "https://aif2.cnv.gov.ar/Presentations/publicview/F88B6011-0344-429E-8811-BB21C3AFDE37"
-    },
-    {
-      "id": "cnv-3597857",
-      "fuente": "CNV",
-      "fecha": "2026-11-30T18:35",
-      "entidad": "BANCO MACRO SA",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/3367A915-511C-45F6-8E07-A1C605978B19"
-    },
-    {
-      "id": "cnv-3597831",
-      "fuente": "CNV",
-      "fecha": "2026-11-30T17:55",
-      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS.",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/55255AC3-ED3E-4A0E-859F-AC79A7997811"
-    },
-    {
-      "id": "cnv-3597787",
-      "fuente": "CNV",
-      "fecha": "2026-11-30T17:18",
-      "entidad": "BANCO DE VALORES S.A",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - VENTA DE LA PARTICIPACIÓN EN VALORES ADMINISTRADORA DE FONDOS DE INVERSIÓN Y FIDEICOMISOS S.A.",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/8C9F1CFC-D60F-455F-AC97-5DDD7786552D"
-    },
-    {
-      "id": "cnv-3597736",
-      "fuente": "CNV",
-      "fecha": "2026-11-30T16:32",
-      "entidad": "TANGO ENERGY ARGENTINA S.A",
-      "tipo": "financiamiento",
-      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - SE INFORMA AL PÚBLICO INVERSOR COMO HECHO RELEVANTE QUE LA COMPAÑÍA NO EFECTUARÁ EL PAGO DE (I) EL SERVICIO DE RENTA N° 11 DE LAS OBLIGACIONES NEGOCIABLES CLASE VIII (LAS “OBLIGACIONES NEGOCIABLES”),",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/7DD88F49-CAB3-4598-8C73-6616409F08F7"
-    },
-    {
-      "id": "cnv-3597538",
-      "fuente": "CNV",
-      "fecha": "2026-11-30T14:03",
-      "entidad": "FIPLASTO S.A",
-      "tipo": "financiamiento",
-      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - HECHO RELEVANTE INFORMANDO CIERRE DE PERÍODO DE CONVERSION - OBLIGACIONES NEGOCIABLES CONVERTIBLES CLASE I",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/2FCC1464-5D04-4C75-B40B-E4024C56B6F4"
-    },
-    {
-      "id": "cnv-3597530",
-      "fuente": "CNV",
-      "fecha": "2026-11-30T13:28",
-      "entidad": "ROMBO COMPAÑÍA FINANCIERA S.A",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - AUTORIZACIÓN DEL BCRA A DISTRIBUIR DIVIDENDOS",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/8EBBB150-849B-49C8-A377-8F9295FA27A7"
-    },
-    {
-      "id": "cnv-3597363",
-      "fuente": "CNV",
-      "fecha": "2026-11-30T10:30",
-      "entidad": "BANCO MACRO SA",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/E7E52284-5C92-4041-A5A3-CB35318215D4"
-    },
-    {
-      "id": "cnv-3597331",
-      "fuente": "CNV",
-      "fecha": "2026-11-30T09:54",
-      "entidad": "ECOGAS INVERSIONES S.A",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - ECOGAS INVERSIONES S.A._HECHO RELEVANTE. RENUNCIA DIRECTOR TITULAR",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/4FF9E8C3-E052-4093-B27D-CBF612301D7B"
-    },
-    {
-      "id": "cnv-3597327",
-      "fuente": "CNV",
-      "fecha": "2026-11-30T09:52",
-      "entidad": "YPF S.A",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - YPF - HECHO RELEVANTE - ARGENTINA LNG FID - 20261130",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/AB50AC0B-D61F-4536-9EAE-7195F8FF44BB"
-    },
-    {
-      "id": "cnv-3597311",
-      "fuente": "CNV",
-      "fecha": "2026-11-30T09:24",
-      "entidad": "LOMA NEGRA CIASA",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - HECHO RELEVANTE - RECOMPRA DE ACCIONES PROPIAS",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/B6F25D01-0B48-4C4C-9E9B-4F14D266F849"
     }
   ],
   "anuncios": [],
@@ -1795,7 +1759,7 @@
     "sec-0000931427-26-000018": "2026-12-09",
     "sec-0000931427-26-000019": "2026-12-09",
     "sec-0000931427-26-000020": "2026-12-23",
-    "sec-0000933267-26-000088": "2026-11-30",
+    "sec-0000931427-26-000021": "2026-12-30",
     "sec-0000933267-26-000090": "2026-12-03",
     "sec-0000933267-26-000092": "2026-12-10",
     "sec-0000933267-26-000094": "2026-12-11",
@@ -1815,8 +1779,6 @@
     "sec-0001034957-26-000090": "2026-12-14",
     "sec-0001034957-26-000093": "2026-12-18",
     "sec-0001034957-26-000095": "2026-12-22",
-    "sec-0001104659-26-132784": "2026-11-30",
-    "sec-0001104659-26-132861": "2026-11-30",
     "sec-0001104659-26-133118": "2026-12-01",
     "sec-0001104659-26-133407": "2026-12-01",
     "sec-0001104659-26-133856": "2026-12-02",
@@ -1844,8 +1806,8 @@
     "sec-0001104659-26-140781": "2026-12-28",
     "sec-0001104659-26-141026": "2026-12-28",
     "sec-0001104659-26-141393": "2026-12-29",
+    "sec-0001104659-26-141745": "2026-12-31",
     "sec-0001114700-26-000091": "2026-12-04",
-    "sec-0001193125-26-480828": "2026-11-30",
     "sec-0001193125-26-482854": "2026-12-01",
     "sec-0001193125-26-484331": "2026-12-02",
     "sec-0001193125-26-485907": "2026-12-03",
@@ -1867,6 +1829,7 @@
     "sec-0001193125-26-509181": "2026-12-28",
     "sec-0001193125-26-511260": "2026-12-29",
     "sec-0001193125-26-513948": "2026-12-30",
+    "sec-0001193125-26-515802": "2026-12-31",
     "sec-0001292814-26-005442": "2026-12-01",
     "sec-0001292814-26-005454": "2026-12-03",
     "sec-0001292814-26-005482": "2026-12-10",
@@ -1874,9 +1837,7 @@
     "sec-0001292814-26-005560": "2026-12-16",
     "sec-0001292814-26-005634": "2026-12-28",
     "sec-0001292814-26-005662": "2026-12-29",
-    "sec-0001517399-26-000036": "2026-11-30",
-    "sec-0001554855-26-002449": "2026-11-30",
-    "sec-0001711375-26-000069": "2026-11-30",
+    "sec-0001292814-26-005684": "2026-12-31",
     "sec-0001711375-26-000071": "2026-12-07",
     "sec-0001711375-26-000073": "2026-12-09",
     "sec-0001711375-26-000075": "2026-12-14",

@@ -12206,6 +12206,17 @@
       "archivo": "articulos/2026-12-30-arca-billeteras-control-sigue-50-millones.html",
       "tema": "ARCA RG 5944/2026 (BO 30/12/2026) abroga la RG 5938 (CRS/FATCA, intercambio con el exterior); el regimen de billeteras (RG 4614 con RG 5699 y 5804) sigue, piso $50 M/mes personas humanas y $30 M juridicas, contra $600.000 hasta mayo 2025",
       "angulo": "Tema del dia en infobae y ambito (titulado como freno a controles de billeteras). Aporte propio: texto de 5944, 5938, 5804 y 5699 leido en el BO; la 5938 no menciona billeteras ni la 4614; el control de billeteras no se toca y su piso subio 83 veces en 2025. Corrida 2 del 30/12/2026 (la de las 07:00 la habia descartado sin leer 5804/5699; aqui el angulo es el regimen que sigue vigente). NO afirmado: quien iba a quedar reportado con la 5938 (anexos no analizados), ni si hubo otra norma de 2026 sobre los pisos."
+    },
+    {
+      "fecha": "2026-12-31",
+      "estado": "descartada",
+      "id": "",
+      "seccion": "ECONOMÍA",
+      "archivo": "",
+      "tema": "corrida programada 31/12/2026 17:00: candidatas probadas y frenadas",
+      "angulo": "Sin nota: (1) Edenor compra 70% de Metrogas a YPF por US$780 M (infobae, La Nacion): no se hallo en el BO del 31/12 la resolucion que autoriza la venta (ENREGE 1147 es tarifa de transporte de Enel Generacion Chile; 1149 son cuadros tarifarios de Metrogas ya cubiertos el 30/12); operacion societaria que no cambia la factura del lector: no pasa filtro A. (2) Que inversion rindio mejor en 2026 (infobae): es la actualizacion de cierre de ano de nuestra nota plazo-fijo-vs-dolar (+10,8% en dolares al 30/12, -1,5% desde el 31/03; inflacion solo hasta noviembre): la cuenta esta hecha en _privado/carry/e*.json pero la actualizacion exige rehacer graficos y tablas y el IPC de diciembre sale el 14/01; queda para esa fecha. (3) Multas ARCA, tarifas de enero, jubilacion minima, AUH, retenciones, heladeras: ya publicadas o en cola. (4) Empresas: recompras Macro/BYMA/Consultatio/IRSA cubiertas el 22/11, Molinos-Tia Maruca y Pampa sin documento leido; sin documento no hay nota. (5) Dolares del campo, hackeo a la procesadora de tarjetas, morosidad: sin documento primario propio hoy. BCRA mercado de cambios sale hoy y no estaba publicado.",
+      "articulo_id": "",
+      "motivo_descarte": "ninguna paso el filtro 2b con documento primario leido"
     }
   ]
 }
