@@ -1,14 +1,14 @@
 {
- "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
- "fecha": "2026-12-30",
- "pregunta": "ANSES retiene cada mes el 20% de la AUH hasta que se acreditan los controles de salud y la escuela. La Resolución 348/2026 prorrogó el plazo para presentar la Libreta y cobrar el 20% retenido durante 2025. ¿Hasta cuándo se puede presentar?",
- "opciones": [
-  "Hasta el 30 de diciembre de 2026, el último día hábil del año.",
-  "Hasta el 31 de marzo de 2027, inclusive.",
-  "Sin plazo: el 20% retenido se puede reclamar cuando se quiera."
- ],
- "correcta": 1,
- "explicacion": "Según la Resolución 348/2026 de ANSES (Boletín Oficial del 30 de diciembre de 2026), la Libreta del ciclo lectivo 2026 se puede presentar hasta el 31 de marzo de 2027, inclusive, para cobrar el 20% retenido en 2025. El plazo anterior vencía el 30 de diciembre. La Ley 24.714 prevé que la falta de acreditación hace perder ese 20%, que en 2025 sumó $262.263,60 por hijo en el valor general.",
- "nota": "articulos/2026-10-03-auh-20-retenido-libreta-automatica.html",
- "leccion": ""
+  "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
+  "fecha": "2026-12-31",
+  "pregunta": "Un plazo fijo en pesos renovado cada 30 días rindió 21,7% entre el 30 de diciembre de 2025 y el 30 de noviembre de 2026, y el dólar mayorista subió 10,2%. Según el INDEC, ¿cuánto subieron los precios en esos once meses?",
+  "opciones": [
+    "21,7%, lo mismo que el plazo fijo.",
+    "28,3%, más que el plazo fijo y que el dólar.",
+    "10,2%, lo mismo que el dólar."
+  ],
+  "correcta": 1,
+  "explicacion": "Según el informe de prensa del IPC de noviembre de 2026 del INDEC, la inflación acumulada entre diciembre de 2025 y noviembre fue 28,3%. Con esa cifra, un millón de pesos puesto en un plazo fijo el 30 de diciembre valía en noviembre $948.823 de diciembre, y en dólares, $859.206: ninguna opción conservó su poder de compra. Es cálculo propio de Con Interés con series del BCRA.",
+  "nota": "articulos/2026-12-31-plazo-fijo-dolar-inflacion-2026-ninguno-le-gano.html",
+  "leccion": ""
 }

@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-31T14:43:20-03:00",
+    "actualizado": "2026-12-31T17:10:43-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-31-plazo-fijo-dolar-inflacion-2026-ninguno-le-gano",
+      "titulo": "En 2026, ni el plazo fijo ni el dólar le ganaron a la inflación",
+      "bajada": "Ni el plazo fijo ni el dólar alcanzaron a los precios en 2026. Entre el 30 de diciembre de 2025 y el 30 de noviembre de 2026, el último mes con inflación publicada, los precios subieron 28,3%; un plazo fijo en pesos renovado cada 30 días rindió 21,7% y el dólar mayorista subió 10,2%. Un millón de pesos de diciembre valía $948.823 en plazo fijo y $859.206 en dólares.",
+      "titulo_busqueda": "¿Le ganó el plazo fijo a la inflación en 2026?",
+      "seccion": "MERCADOS",
+      "formato": "Anatomía de un dato",
+      "numero": "−5,1%",
+      "numero_label": "poder de compra que perdió un plazo fijo en pesos en 2026, frente a una inflación de 28,3%",
+      "fecha": "2026-12-31",
+      "hora": "17:40",
+      "archivo": "articulos/2026-12-31-plazo-fijo-dolar-inflacion-2026-ninguno-le-gano.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 5 min",
+      "numero_fuente": "BCRA API v4.0 var 1190 (TNA plazo fijo personas, diaria; 30/12/2025 24,53; 25/11/2026 19,82) + var 5 (A3500 = com3500.xls: 30/12/2025 1.459,4167; 30/11/2026 1.608,4695; 30/12/2026 1.628,805). Renovacion cada 30 dias con la tasa del dia: 30/12/2025 -> 30/11/2026 factor 1,217086 (+21,71%); dolar +10,21%; IPC INDEC ene-nov encadenado de var 27 (2,9;2,9;3,4;2,6;2,1;1,9;2,1;1,7;1,9;2,2;1,5) = +28,27% = 28,3% del informe de prensa INDEC IPC nov-26 (total nacional, acumulado vs dic-25). Real: pf 1,217086/1,282733-1 = -5,12%; dolar -14,08%; efectivo -22,04%. $1 M -> pf $1.217.086 (necesita $1.282.733: faltan $65.647); dolar vale $1.102.132 (faltan $180.602). Al 30/12: pf +23,71%, dolar +11,61%; para igualar el IPC ene-nov diciembre tendria que dar -3,6% (pf) / -13,0% (dolar); en 2026 ningun mes de IPC fue negativo (minimo nov 1,5). Fin de cada mes: pf real negativo los 11 meses (de -0,78 ene a -5,28 oct, -5,12 nov); solo nov mejora (pf 1,68% vs IPC 1,5%); dolar real minimo oct -16,65. IMM nov-26: A3500 fin de mes 1.608,5 (+4,6%); tasa personas 'alrededor del 20%'; cuadro tasas pasivas personas hasta $1 M TNA 19,6 nov-26 / 24,5 dic-25. Contraste: MEP ArgentinaDatos venta 1.501,5 -> 1.668,4 (+11,1%; real -13,4%; pf en dolares MEP +9,5%). Tasa -0,7 pt: pf +20,94% / real -5,7%. Scripts _privado/carry/fin*.py, gen_fin.py."
+    },
     {
       "id": "2026-12-30-arca-billeteras-control-sigue-50-millones",
       "titulo": "ARCA dejó sin efecto el reporte con el exterior; el control a las billeteras sigue, desde $50 millones al mes",

@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 14:45:00 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:11:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>En 2026, ni el plazo fijo ni el dólar le ganaron a la inflación</title>
+      <link>https://coninteres.com/articulos/2026-12-31-plazo-fijo-dolar-inflacion-2026-ninguno-le-gano.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-31-plazo-fijo-dolar-inflacion-2026-ninguno-le-gano.html</guid>
+      <pubDate>Thu, 31 Dec 2026 17:40:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>MERCADOS</category>
+      <description>Ni el plazo fijo ni el dólar alcanzaron a los precios en 2026. Entre el 30 de diciembre de 2025 y el 30 de noviembre de 2026, el último mes con inflación publicada, los precios subieron 28,3%; un plazo fijo en pesos renovado cada 30 días rindió 21,7% y el dólar mayorista subió 10,2%. Un millón de pesos de diciembre valía $948.823 en plazo fijo y $859.206 en dólares.</description>
+      <ci:numero>−5,1%</ci:numero>
+      <ci:numeroEtiqueta>poder de compra que perdió un plazo fijo en pesos en 2026, frente a una inflación de 28,3%</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-31-plazo-fijo-dolar-inflacion-2026-ninguno-le-gano.png" length="50019" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-31-plazo-fijo-dolar-inflacion-2026-ninguno-le-gano.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>ARCA dejó sin efecto el reporte con el exterior; el control a las billeteras sigue, desde $50 millones al mes</title>
       <link>https://coninteres.com/articulos/2026-12-30-arca-billeteras-control-sigue-50-millones.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>alícuota máxima de la patente porteña en 2027, por ley (8% en 2026)</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-18-patente-caba-2027-no-sube-rebaja-solo-personas.png" length="52053" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-18-patente-caba-2027-no-sube-rebaja-solo-personas.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>El 2027 tiene 12 feriados entre semana, tres menos que 2026, y los puentes siguen sin fijar</title>
-      <link>https://coninteres.com/articulos/2026-12-18-feriados-2027-doce-entre-semana-puentes-sin-fijar.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-18-feriados-2027-doce-entre-semana-puentes-sin-fijar.html</guid>
-      <pubDate>Fri, 18 Dec 2026 07:30:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>Por ley, 12 de los 16 feriados nacionales de 2027 caen de lunes a viernes; en 2026 fueron 15. Cuatro caen en fin de semana (1 de mayo, 20 de junio, 20 de noviembre y 25 de diciembre). Quedan 249 días de lunes a viernes sin feriado, tres más que en 2026, y el Gobierno todavía no fijó los tres días puente que la ley le permite: el plazo venció hace 37 días.</description>
-      <ci:numero>12</ci:numero>
-      <ci:numeroEtiqueta>feriados nacionales caen de lunes a viernes en 2027, por ley (15 en 2026)</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-18-feriados-2027-doce-entre-semana-puentes-sin-fijar.png" length="53964" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-18-feriados-2027-doce-entre-semana-puentes-sin-fijar.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>

@@ -12217,6 +12217,15 @@
       "angulo": "Sin nota: (1) Edenor compra 70% de Metrogas a YPF por US$780 M (infobae, La Nacion): no se hallo en el BO del 31/12 la resolucion que autoriza la venta (ENREGE 1147 es tarifa de transporte de Enel Generacion Chile; 1149 son cuadros tarifarios de Metrogas ya cubiertos el 30/12); operacion societaria que no cambia la factura del lector: no pasa filtro A. (2) Que inversion rindio mejor en 2026 (infobae): es la actualizacion de cierre de ano de nuestra nota plazo-fijo-vs-dolar (+10,8% en dolares al 30/12, -1,5% desde el 31/03; inflacion solo hasta noviembre): la cuenta esta hecha en _privado/carry/e*.json pero la actualizacion exige rehacer graficos y tablas y el IPC de diciembre sale el 14/01; queda para esa fecha. (3) Multas ARCA, tarifas de enero, jubilacion minima, AUH, retenciones, heladeras: ya publicadas o en cola. (4) Empresas: recompras Macro/BYMA/Consultatio/IRSA cubiertas el 22/11, Molinos-Tia Maruca y Pampa sin documento leido; sin documento no hay nota. (5) Dolares del campo, hackeo a la procesadora de tarjetas, morosidad: sin documento primario propio hoy. BCRA mercado de cambios sale hoy y no estaba publicado.",
       "articulo_id": "",
       "motivo_descarte": "ninguna paso el filtro 2b con documento primario leido"
+    },
+    {
+      "fecha": "2026-12-31",
+      "estado": "en_cola",
+      "id": "2026-12-31-plazo-fijo-dolar-inflacion-2026-ninguno-le-gano",
+      "seccion": "MERCADOS",
+      "archivo": "cola/2026-12-31-plazo-fijo-dolar-inflacion-2026-ninguno-le-gano.html",
+      "tema": "cierre de 2026 del plazo fijo y el dolar contra la inflacion (BCRA vars 1190/5/27 + INDEC IPC nov-26 + IMM nov-26, contraste MEP): al 30/11 pf +21,7%, dolar +10,2%, IPC +28,3%; pf -5,1% real, dolar -14,1%; aun con diciembre sin inflacion ninguno alcanza; noviembre unico mes en que el pf le gano al IPC (modo reserva, corrida 2 del 31/12).",
+      "angulo": "NOTA NUEVA que enlaza a 2026-11-08-plazo-fijo-gano-dolar (pf vs dolar) y 2026-09-24-plazo-fijo-pierde-inflacion: aqui los tres juntos, con el millon de diciembre en poder de compra y el chequeo de que diciembre no puede revertirlo. Retomada del descarte de la corrida de las 17:00 del 31/12 ('que inversion rindio mejor en 2026')."
     }
   ]
 }
