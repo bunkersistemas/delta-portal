@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-31T17:10:43-03:00",
+    "actualizado": "2026-12-31T21:16:00-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2026-12-31-subte-sin-sube-registrada-propuesta-59-por-ciento-mas",
+      "titulo": "La Ciudad propone que el subte sin SUBE registrada cueste 59% más que con ella",
+      "bajada": "La Ciudad propone para febrero de 2027 que el viaje sin SUBE registrada cueste 59% más que con ella: $3.345,36 contra $2.104, según el anexo del Decreto 390/2026. Hoy la diferencia es de 24,9%, $2.541,10 contra $2.034. Enero ya tiene cuadro: $2.034, 61,4% más que en enero de 2026, con una inflación de 31,9% en ese período.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA PROVINCIAL",
+      "formato": "Anatomía de un dato",
+      "numero": "59%",
+      "numero_label": "mas caro el viaje de subte sin SUBE registrada que con ella, en la propuesta de tarifas para febrero 2027",
+      "fecha": "2026-12-31",
+      "hora": "21:40",
+      "archivo": "articulos/2026-12-31-subte-sin-sube-registrada-propuesta-59-por-ciento-mas.html",
+      "verificacion": "verificada",
+      "fuentes": 7,
+      "lectura": "30 seg → 5 min",
+      "numero_fuente": "mas caro el viaje de subte sin SUBE registrada que con ella en la propuesta de febrero 2027: 3.345,36 / 2.104 = 1,5900 (Anexo II del Decreto 390/2026, BO CABA 06/11/2026, audiencia publica 22/12/2026; propuesta, no aprobada al 31/12). Los otros tramos dan la misma razon (1,59) y el Premetro tambien (1.170,88/736,40). Contraste: BAE Negocios 06/11/2026 reproduce 2.104 / 3.345,36 / 2.007,22 / 736,40 / 1.170,88. Enero 2027: Res. 276/SBASE/26 (BO CABA 21/12/2026), Anexo II: 2.034 / 1.627,20 / 1.423,80 / 1.220,40; sin nominalizar 2.541,10; considerando IPC nov-26 1,5% + 2%; recalculo 1.966 (Res. 265/26) x 1,035 = 2.034,81, cuadro trunca centavos. Contraste iProfesional (consultado 31/12). Ene-26 1.260 (Res. 134/25) -> ene-27 2.034 = +61,43%; IPC INDEC serie_ipc_divisiones.csv nacional nov-25 10.121,3715 -> nov-26 12.980,678 = +31,90%; 1.260 a precios nov-26 = 1.661,93, real +22,4%. 40 viajes ene-27 $71.190 (ene-26 $44.100; dic-26 $68.810). Sin registrar ene +507,10 (+24,9%); feb propuesta +1.241,36 (+59,0%). Camino: documento oficial recalculado con contraste."
+    },
     {
       "id": "2026-12-31-plazo-fijo-dolar-inflacion-2026-ninguno-le-gano",
       "titulo": "En 2026, ni el plazo fijo ni el dólar le ganaron a la inflación",
