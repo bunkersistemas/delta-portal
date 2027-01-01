@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T21:01",
+  "generado": "2027-01-01T12:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
@@ -1661,96 +1661,6 @@
       "tipo": "hecho",
       "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - ACUERDO DE DISTRIBUCIÓN CON COMTRADE DISTRIBUTION",
       "url": "https://aif2.cnv.gov.ar/Presentations/publicview/861D9C44-00CA-46D1-9695-C1947FA8DE83"
-    },
-    {
-      "id": "cnv-3598831",
-      "fuente": "CNV",
-      "fecha": "2026-12-01T20:21",
-      "entidad": "YPF ENERGÍA ELÉCTRICA S.A",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - HECHO RELEVANTE - RENUNCIA DE DIRECTOR SUPLENTE",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/2D1C7B16-EA00-47E7-B9EF-FA8F68325475"
-    },
-    {
-      "id": "cnv-3598826",
-      "fuente": "CNV",
-      "fecha": "2026-12-01T20:10",
-      "entidad": "CENTRAL DOCK SUD SOCIEDAD ANONIMA",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - CENTRAL DOCK SUD S.A. APROBÓ LA DESAFECTACIÓN PARCIAL DE UNA RESERVA FACULTATIVA Y LA DISTRIBUCIÓN DE DIVIDENDOS EN EFECTIVO POR $23.738.629.000, IMPUTABLES AL EJERCICIO ECONÓMICO 2025.",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/6FBF4FD4-3543-4EB4-B698-374DD0CC89BD"
-    },
-    {
-      "id": "cnv-3598820",
-      "fuente": "CNV",
-      "fecha": "2026-12-01T19:40",
-      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS.",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/929A9227-E8E0-480E-A399-C97FA34BDAD3"
-    },
-    {
-      "id": "cnv-3598807",
-      "fuente": "CNV",
-      "fecha": "2026-12-01T18:42",
-      "entidad": "BANCO MACRO SA",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/9195C40A-966F-4AB5-B839-2E58136057DA"
-    },
-    {
-      "id": "cnv-3598684",
-      "fuente": "CNV",
-      "fecha": "2026-12-01T17:20",
-      "entidad": "REBA COMPAÑÍA FINANCIERA S.A",
-      "tipo": "financiamiento",
-      "descripcion": "INFORMACIÓN SOCIETARIA - EMISIÓN DE OBLIGACIONES NEGOCIABLES DE COLOCACIÓN PRIVADA",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/587EDFB8-AE36-4A26-9CA5-A458C867CD21"
-    },
-    {
-      "id": "cnv-3598655",
-      "fuente": "CNV",
-      "fecha": "2026-12-01T17:08",
-      "entidad": "TANGO ENERGY ARGENTINA S.A",
-      "tipo": "financiamiento",
-      "descripcion": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - SE ACLARA AL PÚBLICO INVERSOR QUE EL HECHO RELEVANTE PUBLICADO EL DÍA 30 DE NOVIEMBRE DE 2026 BAJO ID N° 3597736 SE REFIERE EXCLUSIVAMENTE A LAS OBLIGACIONES NEGOCIABLES CLASE VIII QUE NO FUERON CANJE",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/DA7F1835-992E-4696-962E-CEA5AECCEC3A"
-    },
-    {
-      "id": "cnv-3598388",
-      "fuente": "CNV",
-      "fecha": "2026-12-01T14:55",
-      "entidad": "BANCO MARIVA S.A",
-      "tipo": "judicial",
-      "descripcion": "INFORMACIÓN JUDICIAL - “BANCO MARIVA S.A. Y OTROS S/ INFRACCIÓN LEY 24.144” (EXPTE. N° 832/2024) Y LOS HECHOS RELEVANTES PUBLICADOS POR LA SOCIEDAD CON FECHAS 27 DE MARZO DE 2026 Y 1 DE ABRIL DE 2026",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/6433A0B4-3477-4749-AA7C-E8B7E11C616F"
-    },
-    {
-      "id": "cnv-3598245",
-      "fuente": "CNV",
-      "fecha": "2026-12-01T12:19",
-      "entidad": "DOMEC CIA. DE ARTEFACTOS DOMESTICOS",
-      "tipo": "hecho",
-      "descripcion": "HECHO RELEVANTE",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/242B0BD7-73C7-4988-81B4-2520105FDC9D"
-    },
-    {
-      "id": "cnv-3598238",
-      "fuente": "CNV",
-      "fecha": "2026-12-01T12:16",
-      "entidad": "CIA. DE TRANSPORTE DE ENERGIA ELECTRICA",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - HECHO RELEVANTE – MODIFICACIÓN DE LOS TÉRMINOS DEL PROGRAMA DE ADQUISICIÓN DE ACCIONES PROPIAS",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/A31C76BC-B54F-420E-A502-8DAB0B70A66A"
-    },
-    {
-      "id": "cnv-3598015",
-      "fuente": "CNV",
-      "fecha": "2026-12-01T10:04",
-      "entidad": "A3 MERCADOS S.A",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - 01.12.2026 - INFORME DIARIO PROGRAMA RECOMPRA DE ACCIONES PROPIAS",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/F88B6011-0344-429E-8811-BB21C3AFDE37"
     }
   ],
   "anuncios": [],
@@ -1779,8 +1689,6 @@
     "sec-0001034957-26-000090": "2026-12-14",
     "sec-0001034957-26-000093": "2026-12-18",
     "sec-0001034957-26-000095": "2026-12-22",
-    "sec-0001104659-26-133118": "2026-12-01",
-    "sec-0001104659-26-133407": "2026-12-01",
     "sec-0001104659-26-133856": "2026-12-02",
     "sec-0001104659-26-134379": "2026-12-03",
     "sec-0001104659-26-134846": "2026-12-04",
@@ -1808,7 +1716,6 @@
     "sec-0001104659-26-141393": "2026-12-29",
     "sec-0001104659-26-141745": "2026-12-31",
     "sec-0001114700-26-000091": "2026-12-04",
-    "sec-0001193125-26-482854": "2026-12-01",
     "sec-0001193125-26-484331": "2026-12-02",
     "sec-0001193125-26-485907": "2026-12-03",
     "sec-0001193125-26-487685": "2026-12-04",
@@ -1831,7 +1738,6 @@
     "sec-0001193125-26-513948": "2026-12-30",
     "sec-0001193125-26-515802": "2026-12-31",
     "sec-0001193125-26-516409": "2026-12-31",
-    "sec-0001292814-26-005442": "2026-12-01",
     "sec-0001292814-26-005454": "2026-12-03",
     "sec-0001292814-26-005482": "2026-12-10",
     "sec-0001292814-26-005556": "2026-12-15",
