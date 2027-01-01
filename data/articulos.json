@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2027-01-01T12:08:10-03:00",
+    "actualizado": "2027-01-01T17:07:34-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2027-01-01-agua-aysa-sube-mas-que-inflacion-sin-tope",
+      "titulo": "Sin el tope, el agua de AySA sube más rápido que la inflación",
+      "bajada": "Desde que el ente regulador dejó de limitar la suba a 3% mensual, la tarifa del agua subió 7,1% en tres meses, de agosto a noviembre, y los precios al consumidor, 5,7%. En diciembre volvió a subir 1,55%; la inflación de diciembre se conoce el 14 de enero.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "7,1%",
+      "numero_label": "subió la tarifa del agua de AySA de agosto a noviembre de 2026, contra 5,7% de los precios al consumidor",
+      "fecha": "2027-01-01",
+      "hora": "17:40",
+      "archivo": "articulos/2027-01-01-agua-aysa-sube-mas-que-inflacion-sin-tope.html",
+      "verificacion": "verificada",
+      "fuentes": 6,
+      "lectura": "30 seg → 5 min",
+      "numero_fuente": "ERAS, historial del coeficiente de modificación K (argentina.gob.ar/eras/historial-del-coeficiente-de-moficacion-k): agosto 2.272,2697, noviembre 2.432,5294, diciembre 2.470,2614; +7,05% agosto-noviembre. Res. ERAS 24/2026 (BO 03/07/2026): K julio 2.206,0871, agosto +3% (2.272,2697/2.206,0871 = 1,0300), desde septiembre variacion de la formula. INDEC serie_ipc_divisiones.csv, nivel general nacional: 12.276,766 (ago) a 12.980,678 (nov) = +5,73%. Contraste independiente: Infobae 23/12/2026 (2,37 / 2,17 / 2,35 / 1,55% mensuales sep-dic) coincide con el cociente de los K. No se usa el K del 1/1/2027 (2.510,0276) por no conciliar con la prensa."
+    },
     {
       "id": "2027-01-01-impuesto-nafta-subio-mas-que-inflacion-411-por-litro",
       "titulo": "El impuesto a la nafta subió más que la inflación: $411 por litro",
