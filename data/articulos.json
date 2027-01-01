@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2026-12-31T21:16:00-03:00",
+    "actualizado": "2027-01-01T07:05:08-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2027-01-01-personas-compraron-2026-mas-dolares-que-todo-2025",
+      "titulo": "Las personas ya compraron más dólares en 2026 que en todo 2025",
+      "bajada": "Entre enero y noviembre de 2026 las personas compraron US$26.229 millones en billetes, netos de lo que vendieron: 15% más que los US$22.717 millones de todo 2025, el año récord desde 2007. Noviembre pesó: US$3.666 millones netos, el mes más alto desde octubre de 2025. El BCRA estima que la mitad de lo que se compró ese mes pasó a activos fuera del sistema local.",
+      "titulo_busqueda": "",
+      "seccion": "MERCADOS",
+      "formato": "Anatomía de un dato",
+      "numero": "US$26.229 M",
+      "numero_label": "dólares que las personas compraron en billetes, netos de ventas, de enero a noviembre de 2026",
+      "fecha": "2027-01-01",
+      "hora": "07:00",
+      "archivo": "articulos/2027-01-01-personas-compraron-2026-mas-dolares-que-todo-2025.html",
+      "verificacion": "verificada",
+      "fuentes": 6,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "BCRA anexo estadistico mercado de cambios, hoja Datos Mercado de Cambios, sector Personas Humanas, Billetes-Egresos menos Billetes-Ingresos, ene-nov 2026 = 26.229 M US$ (recalculo reproduce informes BCRA nov-26 4.106/440, oct-26 3.020/472, sep-26 2.896/425, ene-26 2.613/410). 2025 completo 22.717. Nov-26 neto 3.666. Contraste: depositos USD sector privado BCRA API var 108, 30/10/26 42.880 -> 30/11/26 44.195 (+1.315) vs estimacion BCRA depositos locales nov 0,9 mil M; 28/11/25 35.740 -> 44.195 (+8.455) vs estimacion 9,9 dic-25 a nov-26."
+    },
     {
       "id": "2026-12-31-subte-sin-sube-registrada-propuesta-59-por-ciento-mas",
       "titulo": "La Ciudad propone que el subte sin SUBE registrada cueste 59% más que con ella",

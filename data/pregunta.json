@@ -1,14 +1,14 @@
 {
-  "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
-  "fecha": "2026-12-31",
-  "pregunta": "Un plazo fijo en pesos renovado cada 30 días rindió 21,7% entre el 30 de diciembre de 2025 y el 30 de noviembre de 2026, y el dólar mayorista subió 10,2%. Según el INDEC, ¿cuánto subieron los precios en esos once meses?",
-  "opciones": [
-    "21,7%, lo mismo que el plazo fijo.",
-    "28,3%, más que el plazo fijo y que el dólar.",
-    "10,2%, lo mismo que el dólar."
-  ],
-  "correcta": 1,
-  "explicacion": "Según el informe de prensa del IPC de noviembre de 2026 del INDEC, la inflación acumulada entre diciembre de 2025 y noviembre fue 28,3%. Con esa cifra, un millón de pesos puesto en un plazo fijo el 30 de diciembre valía en noviembre $948.823 de diciembre, y en dólares, $859.206: ninguna opción conservó su poder de compra. Es cálculo propio de Con Interés con series del BCRA.",
-  "nota": "articulos/2026-12-31-plazo-fijo-dolar-inflacion-2026-ninguno-le-gano.html",
-  "leccion": ""
+ "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
+ "fecha": "2027-01-01",
+ "pregunta": "El viaje en subte con la SUBE registrada costaba $1.966 en diciembre de 2026 y $2.034 en enero de 2027. La tarifa sube por una fórmula: 2% más la inflación del INDEC de dos meses antes, y para enero se usó la de noviembre, 1,5%. ¿Cuánto subió el viaje de diciembre a enero?",
+ "opciones": [
+  "1,5%, lo mismo que la inflación de noviembre.",
+  "3,5%, el 2% de la fórmula más la inflación de noviembre.",
+  "2%, el componente fijo de la fórmula."
+ ],
+ "correcta": 1,
+ "explicacion": "La fórmula suma un aumento fijo de 2% y la inflación de dos meses antes, y los dos porcentajes se suman: $1.966 por 1,035 (1 + 0,02 + 0,015) da $2.034,81, y el cuadro fija $2.034, sin los centavos. De ahí el 3,5% (3,46% sobre el valor redondeado). Por eso el boleto sube más que los precios: en doce meses, 61,4% contra 31,9% de inflación. Según la Resolución 276/SBASE/26 y el IPC de noviembre del INDEC.",
+ "nota": "articulos/2026-12-31-subte-sin-sube-registrada-propuesta-59-por-ciento-mas.html",
+ "leccion": ""
 }

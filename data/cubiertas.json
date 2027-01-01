@@ -12252,6 +12252,15 @@
       "estado": "descartada",
       "articulo_id": "",
       "motivo_descarte": "no probadas: paso la candidata del subte"
+    },
+    {
+      "fecha": "2027-01-01",
+      "estado": "en_cola",
+      "id": "2027-01-01-personas-compraron-2026-mas-dolares-que-todo-2025",
+      "seccion": "MERCADOS",
+      "archivo": "cola/2027-01-01-personas-compraron-2026-mas-dolares-que-todo-2025.html",
+      "tema": "compra neta de billetes de las personas humanas, enero-noviembre 2026 (BCRA informe nov-26, 31/12/2026; La Nacion 1/1 'compra de dolares: 1,8 millones de argentinos compraron US$4.106 millones'): 2026 ya supero a todo 2025",
+      "angulo": "Nov-26 neto 3.666 (max del anio, 4to mes mas alto desde 2007); acumulado 26.229 vs 22.717 de 2025 (+15,5%); ritmo mensual -6% (11 meses vs 9 libres); estimacion BCRA nov: 2,0 de 3,9 mil M a activos externos (51%), 0,9 depositos locales. Contraste depositos USD API BCRA var 108. Retoma la nota del 14/12 con el mes que cruzo el record."
     }
   ]
 }
