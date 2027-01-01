@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2027-01-01T07:05:08-03:00",
+    "actualizado": "2027-01-01T12:08:10-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2027-01-01-impuesto-nafta-subio-mas-que-inflacion-411-por-litro",
+      "titulo": "El impuesto a la nafta subió más que la inflación: $411 por litro",
+      "bajada": "Entre diciembre de 2025 y enero de 2027 los dos impuestos que pagan los combustibles pasaron de $312,11 a $411,45 por litro de nafta: 31,8% más, contra una inflación de 28,3% hasta noviembre. El Decreto 1525/2026 corrió de enero a febrero la suba que quedaba pendiente.",
+      "titulo_busqueda": "",
+      "seccion": "ECONOMÍA",
+      "formato": "Anatomía de un dato",
+      "numero": "$411,45",
+      "numero_label": "pesos por litro de nafta que suman el impuesto a los combustibles líquidos y el del dióxido de carbono en enero de 2027 (312,11 en diciembre de 2025)",
+      "fecha": "2027-01-01",
+      "hora": "12:30",
+      "archivo": "articulos/2027-01-01-impuesto-nafta-subio-mas-que-inflacion-411-por-litro.html",
+      "verificacion": "verificada",
+      "fuentes": 5,
+      "lectura": "30 seg → 5 min",
+      "numero_fuente": "ARCA cuadros legislativos ICL+dioxido de carbono, cuadro enero 2027 (id 46957): nafta hasta 92 RON 387,703 + 23,749 = 411,452 $/litro; dic-2025 (id 43000) 294,092 + 18,015 = 312,107; +31,83%. Recalculo sobre 14 cuadros mensuales. Contraste independiente: Decreto 929/2025 (BO 31/12/2025) incrementos enero 2026 17,291 / 1,059 (nafta) y 14,390 / 7,792 / 1,640 (gasoil) = diferencias exactas de los cuadros ARCA dic-25 a ene-26. IPC INDEC nov-2026 informe: acumulado 28,3%, interanual 31,9%, mensual 1,5%. Decreto 1525/2026 (BO 23/12/2026) pospone el remanente al 1/2/2027."
+    },
     {
       "id": "2027-01-01-personas-compraron-2026-mas-dolares-que-todo-2025",
       "titulo": "Las personas ya compraron más dólares en 2026 que en todo 2025",

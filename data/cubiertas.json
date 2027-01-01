@@ -12270,6 +12270,15 @@
       "archivo": "",
       "tema": "descartes de la corrida de redacción del 01/01/2027 12:00 (sin_tema, feriado). portadas: infobae, la nación, ámbito con webfetch.",
       "angulo": "sin nota: retenciones desde el 1/1 (publicada 29/12), aumentos de enero en colectivos/prepagas/alquileres (cubiertos 28/11, 04/12, 07/12, 31/12), compra de dólares (publicada hoy 07:00), peajes sin cobro manual (anuncio sin documento propio que aporte cuenta), hackeo a Prisma (sin dato oficial verificable), Edenor-Metrogas (frenada el 31/12, sin documento en BO), aerolíneas/TGS (sin cuenta para el lector), recompras y dividendos CNV (ya cubiertas 22/11). Calendario INDEC: nada hasta el 06/01."
+    },
+    {
+      "fecha": "2027-01-01",
+      "estado": "en_cola",
+      "id": "2027-01-01-impuesto-nafta-subio-mas-que-inflacion-411-por-litro",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2027-01-01-impuesto-nafta-subio-mas-que-inflacion-411-por-litro.html",
+      "tema": "impuesto sobre los combustibles liquidos + dioxido de carbono por litro de nafta y gasoil, dic-2025 a ene-2027 (ARCA cuadros mensuales + Decreto 1525/2026 que pospone el remanente al 1/2/2027): nafta 312,107 -> 411,452 (+31,8%) vs IPC dic-nov 28,3%; gasoil 236,998 -> 327,658 (+38,3%); quieto desde agosto (modo reserva, corrida 2 del 01/01/2027). Nota previa: 01/11/2026 (petroleo vs combustibles, menciona la postergacion).",
+      "angulo": "Cuenta propia: suma de ambos impuestos por litro mes a mes desde los 14 cuadros de ARCA, contrastada al milesimo con el Decreto 929/2025; el decreto no informa el tamano de la suba pendiente y la nota no lo estima."
     }
   ]
 }
