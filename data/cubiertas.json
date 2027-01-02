@@ -12306,6 +12306,15 @@
       "archivo": "",
       "tema": "corrida de redacción 01/01/2027 21:00: sin candidata que pase el filtro 2b",
       "angulo": "Sin nota. Portadas: infobae, La Nación, ámbito, El Cronista. Agenda: INDEC sin publicaciones hasta el 06/01; CNV sin balances (feriado). Candidatas: retenciones desde 1/1 (publicada 29/12), aumentos de enero (cubiertos), importaciones de China/autos (cubiertas en noviembre), peajes sin efectivo (sin documento propio), Edenor-Metrogas (frenada 31/12), AySA y nafta (publicadas hoy), SUAF/AUH enero (molde agotado, sin hallazgo), La Niña y dólar cosecha (sin dato primario propio), recompras CNV (cubiertas 22/11)."
+    },
+    {
+      "fecha": "2027-01-01",
+      "estado": "descartada",
+      "id": "",
+      "seccion": "MERCADOS",
+      "archivo": "",
+      "tema": "corrida de reserva 01/01/2027 21:01: reservas del BCRA en 2026 por factor de explicacion (retomable)",
+      "angulo": "Calculo propio de BCRA API v4 (vars 74, 78-82, 30/12/2025 a 24/12/2026): reservas +US$11.883 M (41.095 -> 52.978); compras de divisas +17.147,5; organismos internacionales -4.772,4; otras operaciones del sector publico -2.909,0; efectivo minimo +3.076,1; otros -658,9 (suman 11.883). Hallazgo: el BCRA compro US$17.100 M pero las reservas subieron 11.900 porque el sector publico y los organismos se llevaron 7.700 netos. Frena por: (A) debil, no toca directo el bolsillo; (B) sin contraste independiente de las compras (solo BCRA; informe monetario diario y balance semanal no se pudieron bajar), la identidad de factores es consistencia interna, no segunda fuente. Retomable si se consigue el contraste (balance semanal BCRA o Tesoro). Otras probadas: Molinos-Tia Maruca (CNV 30/12, el HR no informa precio), SMVM enero 2027 (molde agotado, nota 19/12), peajes/transporte enero (cubiertos, sin resolucion nacional). Script: _privado/reservas26/calc.py"
     }
   ]
 }
