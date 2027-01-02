@@ -12297,6 +12297,15 @@
       "archivo": "cola/2027-01-01-agua-aysa-sube-mas-que-inflacion-sin-tope.html",
       "tema": "tarifa del agua de AySA (coeficiente K del ERAS) contra el IPC, agosto-noviembre 2026, desde que termino el tope de 3% (Res. ERAS 24/2026); modo reserva, corrida 3 del 01/01/2027: tarifa que paga el lector, sin nota previa sobre AySA",
       "angulo": "Cuenta propia: cociente mensual de los K del ERAS contra los indices del IPC nacional; K +7,05% contra IPC +5,73% de agosto a noviembre, diciembre +1,55%. El K del 1/1/2027 (2.510,0276) figura en la pagina del ERAS pero la prensa dice que no hay aumento general en enero: no se usa."
+    },
+    {
+      "fecha": "2027-01-01",
+      "estado": "descartada",
+      "id": "2027-01-01-descartes-sin-tema-2100",
+      "seccion": "ECONOMÍA",
+      "archivo": "",
+      "tema": "corrida de redacción 01/01/2027 21:00: sin candidata que pase el filtro 2b",
+      "angulo": "Sin nota. Portadas: infobae, La Nación, ámbito, El Cronista. Agenda: INDEC sin publicaciones hasta el 06/01; CNV sin balances (feriado). Candidatas: retenciones desde 1/1 (publicada 29/12), aumentos de enero (cubiertos), importaciones de China/autos (cubiertas en noviembre), peajes sin efectivo (sin documento propio), Edenor-Metrogas (frenada 31/12), AySA y nafta (publicadas hoy), SUAF/AUH enero (molde agotado, sin hallazgo), La Niña y dólar cosecha (sin dato primario propio), recompras CNV (cubiertas 22/11)."
     }
   ]
 }
