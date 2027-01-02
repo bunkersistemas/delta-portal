@@ -12315,6 +12315,15 @@
       "archivo": "",
       "tema": "corrida de reserva 01/01/2027 21:01: reservas del BCRA en 2026 por factor de explicacion (retomable)",
       "angulo": "Calculo propio de BCRA API v4 (vars 74, 78-82, 30/12/2025 a 24/12/2026): reservas +US$11.883 M (41.095 -> 52.978); compras de divisas +17.147,5; organismos internacionales -4.772,4; otras operaciones del sector publico -2.909,0; efectivo minimo +3.076,1; otros -658,9 (suman 11.883). Hallazgo: el BCRA compro US$17.100 M pero las reservas subieron 11.900 porque el sector publico y los organismos se llevaron 7.700 netos. Frena por: (A) debil, no toca directo el bolsillo; (B) sin contraste independiente de las compras (solo BCRA; informe monetario diario y balance semanal no se pudieron bajar), la identidad de factores es consistencia interna, no segunda fuente. Retomable si se consigue el contraste (balance semanal BCRA o Tesoro). Otras probadas: Molinos-Tia Maruca (CNV 30/12, el HR no informa precio), SMVM enero 2027 (molde agotado, nota 19/12), peajes/transporte enero (cubiertos, sin resolucion nacional). Script: _privado/reservas26/calc.py"
+    },
+    {
+      "fecha": "2027-01-01",
+      "estado": "en_cola",
+      "id": "2027-01-01-bcra-compro-38-de-cada-100-llegaron-reservas",
+      "seccion": "MERCADOS",
+      "archivo": "cola/2027-01-01-bcra-compro-38-de-cada-100-llegaron-reservas.html",
+      "tema": "compras del BCRA contra suba de reservas, 30/12/2025-30/11/2026 (fin de mes a fin de mes) y diciembre al 24/12; modo reserva, corrida 3 del 01/01/2027: retoma el descarte retomable de las 21:01 con contraste (Ambito/La Nacion, FMI via FRED). Nota previa: 08/10 (reservas-bcra-compras-pagos-tesoro).",
+      "angulo": "38 de cada 100 dolares comprados llegaron a reservas; Tesoro 57; el efectivo minimo se anula midiendo fin de mes a fin de mes; el 24/12 (52.978) incluye el rebote de inicio de mes y el 30/12 cayo 2.619 segun prensa."
     }
   ]
 }

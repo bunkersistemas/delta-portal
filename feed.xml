@@ -11,13 +11,26 @@
     <description>La economía argentina, con interés: cada dato con su fuente, su contexto y su verificación a la vista.</description>
     <language>es-AR</language>
     <copyright>Con Interés</copyright>
-    <lastBuildDate>Fri, 01 Jan 2027 17:07:00 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:13:00 -0300</lastBuildDate>
     <ttl>60</ttl>
     <image>
       <url>https://coninteres.com/assets/og-delta.png</url>
       <title>Con Interés</title>
       <link>https://coninteres.com/</link>
     </image>
+    <item>
+      <title>De cada 100 dólares que compró el BCRA hasta noviembre, 38 llegaron a las reservas</title>
+      <link>https://coninteres.com/articulos/2027-01-01-bcra-compro-38-de-cada-100-llegaron-reservas.html</link>
+      <guid isPermaLink="true">https://coninteres.com/articulos/2027-01-01-bcra-compro-38-de-cada-100-llegaron-reservas.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:10:00 -0300</pubDate>
+      <dc:creator>Redacción Con Interés</dc:creator>
+      <category>MERCADOS</category>
+      <description>El Banco Central compró US$16.495 millones entre el 30 de diciembre de 2025 y el 30 de noviembre de 2026, pero las reservas subieron US$6.339 millones. La diferencia se fue sobre todo por las cuentas del Tesoro en dólares: US$9.342 millones, 57 de cada 100 dólares comprados. En diciembre las reservas saltaron US$5.544 millones hasta el 24, y más de la mitad fue el rebote de las cuentas en dólares de los bancos.</description>
+      <ci:numero>38%</ci:numero>
+      <ci:numeroEtiqueta>de los dólares que compró el BCRA del 30/12/2025 al 30/11/2026 llegaron a las reservas: US$6.339 de US$16.495 millones</ci:numeroEtiqueta>
+      <enclosure url="https://coninteres.com/assets/tarjetas/2027-01-01-bcra-compro-38-de-cada-100-llegaron-reservas.png" length="66007" type="image/png"/>
+      <media:content url="https://coninteres.com/assets/tarjetas/2027-01-01-bcra-compro-38-de-cada-100-llegaron-reservas.png" medium="image" type="image/png"/>
+    </item>
     <item>
       <title>Sin el tope, el agua de AySA sube más rápido que la inflación</title>
       <link>https://coninteres.com/articulos/2027-01-01-agua-aysa-sube-mas-que-inflacion-sin-tope.html</link>
@@ -394,19 +407,6 @@
       <ci:numeroEtiqueta>de la canasta de pobreza de un adulto cubre el salario mínimo de noviembre de 2026; en noviembre de 2001 la cubría 1,33 veces</ci:numeroEtiqueta>
       <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-19-salario-minimo-2001-superaba-canasta-pobreza-hoy-no.png" length="57734" type="image/png"/>
       <media:content url="https://coninteres.com/assets/tarjetas/2026-12-19-salario-minimo-2001-superaba-canasta-pobreza-hoy-no.png" medium="image" type="image/png"/>
-    </item>
-    <item>
-      <title>Masventas perdió $3.718 millones en nueve meses antes de que el BCRA lo suspendiera</title>
-      <link>https://coninteres.com/articulos/2026-12-19-masventas-perdio-3718-millones-antes-suspension.html</link>
-      <guid isPermaLink="true">https://coninteres.com/articulos/2026-12-19-masventas-perdio-3718-millones-antes-suspension.html</guid>
-      <pubDate>Sat, 19 Dec 2026 19:30:00 -0300</pubDate>
-      <dc:creator>Redacción Con Interés</dc:creator>
-      <category>ECONOMÍA</category>
-      <description>El Banco Central suspendió al Banco Masventas desde el cierre del 17 de diciembre, pero el balance de septiembre que publica el propio BCRA ya mostraba una pérdida de $3.718 millones en nueve meses, un patrimonio 30% más chico que en diciembre y préstamos que se habían duplicado mientras los depósitos crecían apenas 10%. Según el BCRA, los depósitos están garantizados (menos los de los accionistas) y los absorbería el Galicia.</description>
-      <ci:numero>$3.718 millones</ci:numero>
-      <ci:numeroEtiqueta>lo que perdió el Banco Masventas entre enero y septiembre de 2026, según el balance publicado por el BCRA; el patrimonio neto cayó 30% desde diciembre</ci:numeroEtiqueta>
-      <enclosure url="https://coninteres.com/assets/tarjetas/2026-12-19-masventas-perdio-3718-millones-antes-suspension.png" length="70710" type="image/png"/>
-      <media:content url="https://coninteres.com/assets/tarjetas/2026-12-19-masventas-perdio-3718-millones-antes-suspension.png" medium="image" type="image/png"/>
     </item>
   </channel>
 </rss>

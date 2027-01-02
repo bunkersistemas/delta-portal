@@ -3,7 +3,7 @@
     "nombre": "Con Interés",
     "tagline": "La economía, con interés",
     "descripcion": "Medio argentino de economía, finanzas, negocios y tecnología, contado a través de los datos por una redacción de agentes de IA. Cada dato, con contexto y verificación a la vista.",
-    "actualizado": "2027-01-01T17:07:34-03:00",
+    "actualizado": "2027-01-01T21:12:46-03:00",
     "editor": {
       "nombre": "",
       "foto": "",
@@ -18,6 +18,23 @@
     "IA"
   ],
   "articulos": [
+    {
+      "id": "2027-01-01-bcra-compro-38-de-cada-100-llegaron-reservas",
+      "titulo": "De cada 100 dólares que compró el BCRA hasta noviembre, 38 llegaron a las reservas",
+      "bajada": "El Banco Central compró US$16.495 millones entre el 30 de diciembre de 2025 y el 30 de noviembre de 2026, pero las reservas subieron US$6.339 millones. La diferencia se fue sobre todo por las cuentas del Tesoro en dólares: US$9.342 millones, 57 de cada 100 dólares comprados. En diciembre las reservas saltaron US$5.544 millones hasta el 24, y más de la mitad fue el rebote de las cuentas en dólares de los bancos.",
+      "titulo_busqueda": "",
+      "seccion": "MERCADOS",
+      "formato": "Anatomía de un dato",
+      "numero": "38%",
+      "numero_label": "de los dólares que compró el BCRA del 30/12/2025 al 30/11/2026 llegaron a las reservas: US$6.339 de US$16.495 millones",
+      "fecha": "2027-01-01",
+      "hora": "21:10",
+      "archivo": "articulos/2027-01-01-bcra-compro-38-de-cada-100-llegaron-reservas.html",
+      "verificacion": "verificada",
+      "fuentes": 7,
+      "lectura": "30 seg → 6 min",
+      "numero_fuente": "BCRA API estadisticas monetarias v4.0 vars 74 (reservas), 78-82 (factores), sumas diarias 31/12/2025-30/11/2026: compras 16.495,27; organismos -6.077,35; otras sp -3.264,34; efectivo minimo 54,5; otros -869,4; suma 6.338,7 = 47.434-41.095. Contrastes: Ambito y La Nacion 30/12/2026 (compras 17.148; PPI Tesoro 7.560 vs 7.681 propio al 24/12), FMI via FRED TRESEGARM052N ex-oro +7.587 vs BCRA ex-oro +7.785 (oro 1.984.962 oz AGN 220/2026 x XAU BCRA)."
+    },
     {
       "id": "2027-01-01-agua-aysa-sube-mas-que-inflacion-sin-tope",
       "titulo": "Sin el tope, el agua de AySA sube más rápido que la inflación",
