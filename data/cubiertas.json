@@ -12331,6 +12331,15 @@
       "fecha": "2027-01-02",
       "estado": "publicada",
       "articulo_id": "2026-10-24-dolar-seis-subas-techo-banda-mas-lejos"
+    },
+    {
+      "fecha": "2027-01-02",
+      "estado": "en_cola",
+      "id": "2027-01-02-casarse-provincia-buenos-aires-159-por-ciento-mas-2027",
+      "seccion": "ECONOMÍA",
+      "archivo": "cola/2027-01-02-casarse-provincia-buenos-aires-159-por-ciento-mas-2027.html",
+      "tema": "Ley Impositiva bonaerense 2027 (Ley 15.762, BO 30/12/2026) contra la de 2026 (Ley 15.558): tasas del Registro de las Personas en UT; matrimonio 16,80 -> 33,30 UT = $4.620 -> $11.988 (+159%) con UT $275 -> $360 (+30,9%); inmobiliario urbano edificado +31,0% exacto (coeficiente 11,41876 -> 14,95858, escalas y cuotas fijas x1,31) con tope IPC GBA nov/nov 32,1%; escala de patente de autos igual. Modo reserva, corrida 2 del 02/01/2027: retoma el descarte retomable del 19/12 (Ley Impositiva bonaerense 2027 sin texto).",
+      "angulo": "Cotejo de los dos textos de ley: la UT sube 30,9% pero la tasa de matrimonio se duplica en unidades; union convivencial igual en UT (16,80), lo que en 2026 costaba lo mismo que casarse. Limite declarado: no se hallo resolucion MECON que suba la UT en 2026."
     }
   ]
 }
