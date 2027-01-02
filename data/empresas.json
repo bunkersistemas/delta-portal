@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-01T21:00",
+  "generado": "2027-01-02T07:00",
   "fuentes": [
     "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
     "https://data.sec.gov/submissions/"
@@ -1634,33 +1634,6 @@
       "tipo": "hecho",
       "descripcion": "INFORMACIÓN SOCIETARIA - CAPITALIZACIÓN DE CRÉDITOS EN EDENOR INVERSIONES SAU",
       "url": "https://aif2.cnv.gov.ar/Presentations/publicview/AA629AB9-C0BB-4D71-B34F-F23237E49804"
-    },
-    {
-      "id": "cnv-3599450",
-      "fuente": "CNV",
-      "fecha": "2026-12-02T19:02",
-      "entidad": "BANCO MACRO SA",
-      "tipo": "hecho",
-      "descripcion": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/26506503-F211-45AD-AE7B-F1E77649960D"
-    },
-    {
-      "id": "cnv-3599440",
-      "fuente": "CNV",
-      "fecha": "2026-12-02T18:28",
-      "entidad": "BOLSAS Y MERCADOS ARGENTINOS SA",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS.",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/8C4F142A-83B8-4B0F-8D35-5113F5336156"
-    },
-    {
-      "id": "cnv-3599163",
-      "fuente": "CNV",
-      "fecha": "2026-12-02T14:30",
-      "entidad": "LONGVIE",
-      "tipo": "hecho",
-      "descripcion": "OTRA INFORMACIÓN DEL ADMINSITRADO - ACUERDO DE DISTRIBUCIÓN CON COMTRADE DISTRIBUTION",
-      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/861D9C44-00CA-46D1-9695-C1947FA8DE83"
     }
   ],
   "anuncios": [],
@@ -1689,7 +1662,6 @@
     "sec-0001034957-26-000090": "2026-12-14",
     "sec-0001034957-26-000093": "2026-12-18",
     "sec-0001034957-26-000095": "2026-12-22",
-    "sec-0001104659-26-133856": "2026-12-02",
     "sec-0001104659-26-134379": "2026-12-03",
     "sec-0001104659-26-134846": "2026-12-04",
     "sec-0001104659-26-135267": "2026-12-07",
@@ -1716,7 +1688,6 @@
     "sec-0001104659-26-141393": "2026-12-29",
     "sec-0001104659-26-141745": "2026-12-31",
     "sec-0001114700-26-000091": "2026-12-04",
-    "sec-0001193125-26-484331": "2026-12-02",
     "sec-0001193125-26-485907": "2026-12-03",
     "sec-0001193125-26-487685": "2026-12-04",
     "sec-0001193125-26-488888": "2026-12-07",

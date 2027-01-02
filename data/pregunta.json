@@ -1,14 +1,14 @@
 {
- "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
- "fecha": "2027-01-01",
- "pregunta": "El viaje en subte con la SUBE registrada costaba $1.966 en diciembre de 2026 y $2.034 en enero de 2027. La tarifa sube por una fórmula: 2% más la inflación del INDEC de dos meses antes, y para enero se usó la de noviembre, 1,5%. ¿Cuánto subió el viaje de diciembre a enero?",
- "opciones": [
-  "1,5%, lo mismo que la inflación de noviembre.",
-  "3,5%, el 2% de la fórmula más la inflación de noviembre.",
-  "2%, el componente fijo de la fórmula."
- ],
- "correcta": 1,
- "explicacion": "La fórmula suma un aumento fijo de 2% y la inflación de dos meses antes, y los dos porcentajes se suman: $1.966 por 1,035 (1 + 0,02 + 0,015) da $2.034,81, y el cuadro fija $2.034, sin los centavos. De ahí el 3,5% (3,46% sobre el valor redondeado). Por eso el boleto sube más que los precios: en doce meses, 61,4% contra 31,9% de inflación. Según la Resolución 276/SBASE/26 y el IPC de noviembre del INDEC.",
- "nota": "articulos/2026-12-31-subte-sin-sube-registrada-propuesta-59-por-ciento-mas.html",
- "leccion": ""
+  "descripcion": "La pregunta del día: la redacción la renueva una vez por día, derivada de la nota principal. Ver NEWSROOM.md.",
+  "fecha": "2027-01-02",
+  "pregunta": "El 30 de diciembre de 2026 el dólar mayorista valía $1.628,81 y el techo de la banda cambiaria del BCRA, $2.031,45. En el año, el dólar subió 10,8% y el techo 32,9%. ¿Cuánto tendría que subir el dólar para tocar el techo?",
+  "opciones": [
+    "10,8%, lo que subió el dólar en el año.",
+    "24,7%, lo que hay entre el dólar y el techo.",
+    "32,9%, lo que subió el techo en el año."
+  ],
+  "correcta": 1,
+  "explicacion": "La distancia se calcula dividiendo el techo por el dólar: $2.031,45 dividido $1.628,81 da 1,2472, es decir 24,7% más. No es lo que subió cada uno en el año: el techo subió más que el dólar, y esa diferencia es la que hizo crecer la distancia, de 4,0% en enero a 24,7%. Según la serie de bandas y la Comunicación \"A\" 3500 del BCRA.",
+  "nota": "articulos/2026-10-24-dolar-seis-subas-techo-banda-mas-lejos.html",
+  "leccion": ""
 }
